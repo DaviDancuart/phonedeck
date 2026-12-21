@@ -44,7 +44,7 @@ test('with Group by app the helpers of an app are one row with their summed coun
 });
 
 test('an app row opens its processes by name and ends them one at a time', async ({ page }) => {
-  await show(page, { groupByApp: true });
+  await show(page, { groupByApp: true, allowKill: true });
   await row(page, 'Google Chrome').click();
   await expect(page.locator('#pSheet')).toBeVisible();
   await expect(page.locator('#psTitle')).toHaveText('Google Chrome');

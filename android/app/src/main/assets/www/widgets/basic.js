@@ -2266,7 +2266,7 @@ W.github = {
 W.processes = {
   needs: ['procs', 'state'],
   create(box, { o }) {
-    const canKill = o.allowKill !== false;
+    const canKill = o.allowKill === true;
     const byApp = o.groupByApp === true; // one row per app; the sheet lists its processes (#1659)
     let sort = currentProcessesSort();
     const sum = h('span', 'p-sum');

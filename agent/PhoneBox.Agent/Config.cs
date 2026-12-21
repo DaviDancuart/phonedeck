@@ -343,7 +343,7 @@ public sealed class AgentConfig
 
     /// <summary>Ending processes is allowed when an enabled page has a processes widget that allows it.</summary>
     public bool AllowKill() => Widgets(enabledPagesOnly: true)
-        .Any(w => w.Type == "processes" && w.Bool("allowKill") != false);
+        .Any(w => w.Type == "processes" && w.Bool("allowKill") == true);
 
     /// <summary>True when an enabled page (including enabled Smart Stack children) shows the quota cost overview card.</summary>
     public bool ShowQuotaOverview() => Widgets(enabledPagesOnly: true)
