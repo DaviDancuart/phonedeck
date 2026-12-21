@@ -1973,7 +1973,7 @@ public sealed class ShortcutValue
 public sealed partial class ConfigStore(string path)
 {
     /// <summary>Pages a fresh install (or an empty page list) starts with.</summary>
-    public static readonly string[] DefaultPages = ["home", "ai", "work", "system", "procs", "deck"];
+    public static readonly string[] DefaultPages = ["home", "ai", "work", "system", "deck"];
 
     public static readonly TimeSpan DefaultStatInterval = TimeSpan.FromMilliseconds(500);
 

@@ -10484,9 +10484,9 @@ window.addEventListener('resize', fitLeads);
 // on the phone. It changes nothing in the agent: it reads /api/info and /api/phones, edits the page list the editor
 // already edits (it adds pages and switches others off, it never deletes or copies one) and saves with the ordinary Save.
 
-// The nine pages config.default*.json ships, in order, and whether each is on. A spec reads the three files and fails
+// The eight pages config.default*.json ships, in order, and whether each is on. A spec reads the three files and fails
 // when they stop agreeing with this list. A page's widgets come from templates.json, the file the agent expands them from.
-const SHIPPED_PAGES = [['home', true], ['ai', true], ['work', true], ['system', true], ['procs', true], ['deck', true], ['music', true], ['focus', false], ['world', false]];
+const SHIPPED_PAGES = [['home', true], ['ai', true], ['work', true], ['system', true], ['deck', true], ['music', true], ['focus', false], ['world', false]];
 // A look is a short list of templates (by id) whose pages come first. A spec checks every id is in templates.json.
 const GUIDE_LOOKS = [
   { id: 'desk', pages: ['home', 'system', 'music'] },
@@ -10516,7 +10516,7 @@ function guideLayoutSig(pages) {
   for (let i = 0; i < text.length; i++) { x ^= text.charCodeAt(i); x = Math.imul(x, 16777619); }
   return (x >>> 0).toString(36) + ':' + pages.length;
 }
-// the pages are the nine shipped ones: same order, same on/off, widgets as the templates have them
+// the pages are the eight shipped ones: same order, same on/off, widgets as the templates have them
 function guideShippedLayout(pages) {
   return pages.length === SHIPPED_PAGES.length && SHIPPED_PAGES.every(([id, on], i) => {
     const tpl = guideTemplate(id);

@@ -212,11 +212,11 @@ test('the USB way says what the phone is waiting for', async ({ page }) => {
 test('a look adds the pages it lacks once, deletes and copies none, and only turns the others off and reorders', async ({ page }) => {
   await open(page);
   const before = await shape(page);
-  expect(before).toHaveLength(9);
+  expect(before).toHaveLength(8);
   await page.locator('#guideLook-deck').click();
   let now = await shape(page);
-  // three pages added (Audio deck, Computer controls, Music deck); none of the nine is gone, copied or edited
-  expect(now).toHaveLength(12);
+  // three pages added (Audio deck, Computer controls, Music deck); none of the eight is gone, copied or edited
+  expect(now).toHaveLength(11);
   expect(now.slice(0, 3).map((p) => p.title)).toEqual(['Audio deck', 'Computer controls', 'Music deck']);
   expect(now.slice(0, 3).every((p) => p.enabled && p.id === '')).toBe(true);
   for (const old of before) {
@@ -233,22 +233,22 @@ test('a look adds the pages it lacks once, deletes and copies none, and only tur
   // another look names pages the page list already has: nothing is added, only the on/off and the order change
   await page.locator('#guideLook-desk').click();
   now = await shape(page);
-  expect(now).toHaveLength(12);
+  expect(now).toHaveLength(11);
   expect(now.slice(0, 3).map((p) => p.id)).toEqual(['home', 'system', 'music']);
   expect(now.filter((p) => p.enabled).map((p) => p.id)).toEqual(['home', 'system', 'music']);
   for (const old of before) expect(now.find((p) => p.id === old.id).widgets).toBe(old.widgets);
-  // the same look twice, and a look back to the first: still twelve pages
+  // the same look twice, and a look back to the first: still eleven pages
   await page.locator('#guideLook-desk').click();
   await page.locator('#guideLook-deck').click();
   now = await shape(page);
-  expect(now).toHaveLength(12);
+  expect(now).toHaveLength(11);
   expect(now.filter((p) => p.title === 'Audio deck')).toHaveLength(1);
   // Keep the standard pages brings the old list back, on and off as shipped, and puts the added pages after it, off
   await page.locator('#guideLook-standard').click();
   now = await shape(page);
-  expect(now.slice(0, 9).map((p) => [p.id, p.enabled])).toEqual(SHIPPED);
-  expect(now.slice(9).every((p) => !p.enabled)).toBe(true);
-  expect(now).toHaveLength(12);
+  expect(now.slice(0, 8).map((p) => [p.id, p.enabled])).toEqual(SHIPPED);
+  expect(now.slice(8).every((p) => !p.enabled)).toBe(true);
+  expect(now).toHaveLength(11);
   await expect(page.locator('#guideLook-standard')).toHaveAttribute('aria-pressed', 'true');
 });
 
@@ -265,11 +265,11 @@ test('after a Save the look is still the last change, and any other edit ends th
   await expect(page.locator('#guideLook-work')).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('#guideStep2')).toHaveAttribute('data-done', '1');
   // another look from here is still offered, and still never copies a page
-  expect(await page.evaluate(() => cfg.pages.length)).toBe(10); // the nine and the DevOps page the look added
+  expect(await page.evaluate(() => cfg.pages.length)).toBe(9); // the eight and the DevOps page the look added
   await page.locator('#guideLook-calm').click();
-  expect(await page.evaluate(() => cfg.pages.length)).toBe(13);
+  expect(await page.evaluate(() => cfg.pages.length)).toBe(12);
   await page.locator('#guideLook-work').click();
-  expect(await page.evaluate(() => cfg.pages.length)).toBe(13);
+  expect(await page.evaluate(() => cfg.pages.length)).toBe(12);
   // any other edit: the card open now says so and offers no looks; a new visit does not show it at all
   await page.evaluate(() => { cfg.pages[0].widgets.pop(); renderPages(); changed(); });
   await expect(page.locator('#guideLooks')).toHaveCount(0);
@@ -305,7 +305,7 @@ test('Wi-Fi pairing asks before it saves and restarts, then opens the pairing co
   await page.locator('#guideAskYes').click();
   // saved with Wi-Fi on, then restarted; the page reloads at the fragment and the pairing codes open
   // (the page reloads about a second and a half later, so a read can land in the reload: that is not an answer)
-  await expect.poll(() => calls(page).catch(() => null)).toEqual(['PUT /api/settings lan=true pages=9', 'POST /api/restart']);
+  await expect.poll(() => calls(page).catch(() => null)).toEqual(['PUT /api/settings lan=true pages=8', 'POST /api/restart']);
   await expect(page.locator('#modal .pair-qrs')).toBeVisible({ timeout: 15000 });
   expect(new URL(page.url()).hash).toBe('#pages');
   await expect(page.locator('#pages')).toHaveClass(/on/);
@@ -327,7 +327,7 @@ test('a failed save in the Wi-Fi step restarts nothing and says so', async ({ pa
   await page.locator('#guideWifi').click();
   await page.locator('#guideAskYes').click();
   await expect(page.locator('#guideStep1')).toContainText('Wi-Fi pairing was not turned on.');
-  expect(await calls(page)).toEqual(['PUT /api/settings lan=true pages=9']);
+  expect(await calls(page)).toEqual(['PUT /api/settings lan=true pages=8']);
 });
 
 test('#resume=pair is read at the start, cleared, and the pairing codes open', async ({ page }) => {

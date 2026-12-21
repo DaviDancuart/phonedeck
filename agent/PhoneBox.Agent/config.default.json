@@ -219,7 +219,6 @@
     { "template": "ai" },
     { "template": "work" },
     { "template": "system" },
-    { "template": "procs" },
     { "template": "deck" },
     { "template": "music" },
     { "template": "focus", "enabled": false },
