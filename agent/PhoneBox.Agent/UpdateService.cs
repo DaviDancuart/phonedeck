@@ -104,6 +104,9 @@ public sealed class UpdateService(ConfigStore cfg, AdbReverse adb, IHostApplicat
             _lastCheck, _state, _error);
     }
 
+    // desativado no PhoneDeck: o ciclo automático não consulta o GitHub, não baixa o APK e não aplica atualização
+    private static readonly bool AutoUpdateDisabled = true;
+
     protected override async Task ExecuteAsync(CancellationToken ct)
     {
         _http.DefaultRequestHeaders.UserAgent.ParseAdd("PhoneBox/" + AppPaths.Version);
@@ -117,6 +120,7 @@ public sealed class UpdateService(ConfigStore cfg, AdbReverse adb, IHostApplicat
             if (RunningInBundle) CleanupBundleLeftovers(BundleDir(AppContext.BaseDirectory)!);
             if (RunningInstalled) RemoveFrameworkDependentLeftovers(InstallDir, SingleFile);
         }
+        if (AutoUpdateDisabled) return; // desativado no PhoneDeck
         await Task.Delay(TimeSpan.FromSeconds(20), ct);
         var nextCheck = DateTime.MinValue;
         while (!ct.IsCancellationRequested)

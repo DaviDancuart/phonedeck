@@ -842,7 +842,7 @@ public sealed class LanConfig
 public sealed class UpdateConfig
 {
     /// <summary>Install new GitHub releases automatically (phone app over USB, agent in place).</summary>
-    public bool Auto { get; set; } = true;
+    public bool Auto { get; set; } = false; // desativado no PhoneDeck
     public string Repo { get; set; } = "ersinkoc/phonebox";
 }
 
