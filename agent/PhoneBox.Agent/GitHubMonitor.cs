@@ -103,8 +103,12 @@ public sealed class GitHubMonitor(ILogger<GitHubMonitor> log, ConfigStore? confi
              w.Bool("countNeedsMe") == true || w.Bool("countCiFailed") == true ||
              w.Bool("countMentions") == true)) == true;
 
+    // desativado no PhoneDeck: o monitor não consulta o GitHub pelo gh
+    private static readonly bool MonitorDisabled = true;
+
     protected override async Task ExecuteAsync(CancellationToken ct)
     {
+        if (MonitorDisabled) return; // desativado no PhoneDeck
         await Task.Delay(3000, ct);
         while (!ct.IsCancellationRequested)
         {
