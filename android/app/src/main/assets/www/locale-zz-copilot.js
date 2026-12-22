@@ -3,9 +3,9 @@
 window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData || {}, {
   "en": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot is off by default. Sign in with gh auth login. PhoneBox sends that token only to api.github.com, at most every 5 minutes and only when Copilot is checked here and an enabled page shows its quotas.",
+      "s.quotas.copilotHint": "Copilot is off by default. Sign in with gh auth login. PhoneDeck sends that token only to api.github.com, at most every 5 minutes and only when Copilot is checked here and an enabled page shows its quotas.",
       "s.copilot.title": "GitHub Copilot sessions",
-      "s.copilot.hint": "Show GitHub Copilot app and CLI sessions on the AI sessions widget (off by default). PhoneBox reads session metadata only, never prompts or replies. On Windows, watching WSL reads running distributions only. Copilot quotas are configured with the other AI quota providers.",
+      "s.copilot.hint": "Show GitHub Copilot app and CLI sessions on the AI sessions widget (off by default). PhoneDeck reads session metadata only, never prompts or replies. On Windows, watching WSL reads running distributions only. Copilot quotas are configured with the other AI quota providers.",
       "s.copilot.sessions": "Show GitHub Copilot sessions on this computer",
       "s.copilot.watchWsl": "Watch GitHub Copilot sessions in running WSL distributions (Windows only; works without the host switch; a stopped distribution is never started)",
       "s.copilot.shareSessionTitles": "Show GitHub Copilot session titles on the phone (off by default)"
@@ -16,9 +16,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "tr": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot varsayılan olarak kapalıdır. gh auth login ile oturum açın. PhoneBox bu belirteci yalnızca api.github.com adresine, en sık 5 dakikada bir ve ancak Copilot burada seçiliyken etkin bir sayfa kotalarını gösteriyorsa gönderir.",
+      "s.quotas.copilotHint": "Copilot varsayılan olarak kapalıdır. gh auth login ile oturum açın. PhoneDeck bu belirteci yalnızca api.github.com adresine, en sık 5 dakikada bir ve ancak Copilot burada seçiliyken etkin bir sayfa kotalarını gösteriyorsa gönderir.",
       "s.copilot.title": "GitHub Copilot oturumları",
-      "s.copilot.hint": "GitHub Copilot uygulama ve CLI oturumlarını yapay zekâ oturumları widget'ında göster (varsayılan olarak kapalı). PhoneBox yalnızca oturum meta verilerini okur; istemleri veya yanıtları asla okumaz. Windows'ta WSL izleme yalnızca çalışan dağıtımları okur. Copilot kotaları diğer yapay zekâ kota sağlayıcılarıyla yapılandırılır.",
+      "s.copilot.hint": "GitHub Copilot uygulama ve CLI oturumlarını yapay zekâ oturumları widget'ında göster (varsayılan olarak kapalı). PhoneDeck yalnızca oturum meta verilerini okur; istemleri veya yanıtları asla okumaz. Windows'ta WSL izleme yalnızca çalışan dağıtımları okur. Copilot kotaları diğer yapay zekâ kota sağlayıcılarıyla yapılandırılır.",
       "s.copilot.sessions": "Bu bilgisayardaki GitHub Copilot oturumlarını göster",
       "s.copilot.watchWsl": "Çalışan WSL dağıtımlarındaki GitHub Copilot oturumlarını izle (yalnızca Windows; ana makine anahtarı olmadan çalışır; durdurulmuş bir dağıtım asla başlatılmaz)",
       "s.copilot.shareSessionTitles": "GitHub Copilot oturum başlıklarını telefonda göster (varsayılan olarak kapalı)"
@@ -38,9 +38,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "de": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot ist standardmäßig aus. Melde dich mit gh auth login an. PhoneBox sendet das Token nur an api.github.com, höchstens alle 5 Minuten und nur, wenn Copilot hier aktiviert ist und eine aktive Seite seine Kontingente zeigt.",
+      "s.quotas.copilotHint": "Copilot ist standardmäßig aus. Melde dich mit gh auth login an. PhoneDeck sendet das Token nur an api.github.com, höchstens alle 5 Minuten und nur, wenn Copilot hier aktiviert ist und eine aktive Seite seine Kontingente zeigt.",
       "s.copilot.title": "GitHub Copilot-Sitzungen",
-      "s.copilot.hint": "GitHub Copilot App- und CLI-Sitzungen im Widget für KI-Sitzungen anzeigen (standardmäßig aus). PhoneBox liest nur Sitzungsmetadaten, niemals Prompts oder Antworten. Unter Windows liest die WSL-Überwachung nur laufende Distributionen. Copilot-Kontingente werden mit den anderen KI-Kontingentanbietern eingerichtet.",
+      "s.copilot.hint": "GitHub Copilot App- und CLI-Sitzungen im Widget für KI-Sitzungen anzeigen (standardmäßig aus). PhoneDeck liest nur Sitzungsmetadaten, niemals Prompts oder Antworten. Unter Windows liest die WSL-Überwachung nur laufende Distributionen. Copilot-Kontingente werden mit den anderen KI-Kontingentanbietern eingerichtet.",
       "s.copilot.sessions": "GitHub Copilot-Sitzungen auf diesem Computer anzeigen",
       "s.copilot.watchWsl": "GitHub Copilot-Sitzungen in laufenden WSL-Distributionen überwachen (nur Windows; funktioniert ohne den Host-Schalter; eine gestoppte Distribution wird nie gestartet)",
       "s.copilot.shareSessionTitles": "Titel der GitHub Copilot-Sitzungen auf dem Telefon anzeigen (standardmäßig aus)"
@@ -60,9 +60,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "fr": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot est désactivé par défaut. Connectez-vous avec gh auth login. PhoneBox envoie ce jeton uniquement à api.github.com, au plus toutes les 5 minutes, et seulement si Copilot est coché ici et qu’une page active affiche ses quotas.",
+      "s.quotas.copilotHint": "Copilot est désactivé par défaut. Connectez-vous avec gh auth login. PhoneDeck envoie ce jeton uniquement à api.github.com, au plus toutes les 5 minutes, et seulement si Copilot est coché ici et qu’une page active affiche ses quotas.",
       "s.copilot.title": "Sessions GitHub Copilot",
-      "s.copilot.hint": "Afficher les sessions GitHub Copilot de l'app et de la CLI dans le widget Sessions IA (désactivé par défaut). PhoneBox lit uniquement les métadonnées des sessions, jamais les prompts ni les réponses. Sous Windows, la surveillance WSL lit uniquement les distributions en cours d'exécution. Les quotas Copilot se configurent avec les autres fournisseurs de quotas IA.",
+      "s.copilot.hint": "Afficher les sessions GitHub Copilot de l'app et de la CLI dans le widget Sessions IA (désactivé par défaut). PhoneDeck lit uniquement les métadonnées des sessions, jamais les prompts ni les réponses. Sous Windows, la surveillance WSL lit uniquement les distributions en cours d'exécution. Les quotas Copilot se configurent avec les autres fournisseurs de quotas IA.",
       "s.copilot.sessions": "Afficher les sessions GitHub Copilot sur cet ordinateur",
       "s.copilot.watchWsl": "Surveiller les sessions GitHub Copilot dans les distributions WSL en cours d'exécution (Windows uniquement ; fonctionne sans l'interrupteur de l'hôte ; une distribution arrêtée n'est jamais démarrée)",
       "s.copilot.shareSessionTitles": "Afficher les titres des sessions GitHub Copilot sur le téléphone (désactivé par défaut)"
@@ -82,9 +82,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "es": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot está desactivado por defecto. Inicia sesión con gh auth login. PhoneBox solo envía ese token a api.github.com, como máximo cada 5 minutos y únicamente si Copilot está marcado aquí y una página activa muestra sus cuotas.",
+      "s.quotas.copilotHint": "Copilot está desactivado por defecto. Inicia sesión con gh auth login. PhoneDeck solo envía ese token a api.github.com, como máximo cada 5 minutos y únicamente si Copilot está marcado aquí y una página activa muestra sus cuotas.",
       "s.copilot.title": "Sesiones de GitHub Copilot",
-      "s.copilot.hint": "Muestra las sesiones de la app y la CLI de GitHub Copilot en el widget de sesiones de IA (desactivado por defecto). PhoneBox solo lee metadatos de sesión, nunca prompts ni respuestas. En Windows, la vigilancia de WSL lee solo las distribuciones en ejecución. Las cuotas de Copilot se configuran con los demás proveedores de cuotas de IA.",
+      "s.copilot.hint": "Muestra las sesiones de la app y la CLI de GitHub Copilot en el widget de sesiones de IA (desactivado por defecto). PhoneDeck solo lee metadatos de sesión, nunca prompts ni respuestas. En Windows, la vigilancia de WSL lee solo las distribuciones en ejecución. Las cuotas de Copilot se configuran con los demás proveedores de cuotas de IA.",
       "s.copilot.sessions": "Mostrar las sesiones de GitHub Copilot en este equipo",
       "s.copilot.watchWsl": "Vigilar las sesiones de GitHub Copilot en las distribuciones WSL en ejecución (solo Windows; funciona sin el interruptor del host; nunca se inicia una distribución detenida)",
       "s.copilot.shareSessionTitles": "Mostrar los títulos de las sesiones de GitHub Copilot en el teléfono (desactivado por defecto)"
@@ -104,9 +104,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "it": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot è disattivato per impostazione predefinita. Accedi con gh auth login. PhoneBox invia il token solo ad api.github.com, al massimo ogni 5 minuti e solo se Copilot è selezionato qui e una pagina attiva mostra le sue quote.",
+      "s.quotas.copilotHint": "Copilot è disattivato per impostazione predefinita. Accedi con gh auth login. PhoneDeck invia il token solo ad api.github.com, al massimo ogni 5 minuti e solo se Copilot è selezionato qui e una pagina attiva mostra le sue quote.",
       "s.copilot.title": "Sessioni di GitHub Copilot",
-      "s.copilot.hint": "Mostra le sessioni dell'app e della CLI di GitHub Copilot nel widget delle sessioni IA (disattivato per impostazione predefinita). PhoneBox legge solo i metadati delle sessioni, mai prompt o risposte. In Windows, il monitoraggio WSL legge solo le distribuzioni in esecuzione. Le quote di Copilot si configurano con gli altri provider di quote IA.",
+      "s.copilot.hint": "Mostra le sessioni dell'app e della CLI di GitHub Copilot nel widget delle sessioni IA (disattivato per impostazione predefinita). PhoneDeck legge solo i metadati delle sessioni, mai prompt o risposte. In Windows, il monitoraggio WSL legge solo le distribuzioni in esecuzione. Le quote di Copilot si configurano con gli altri provider di quote IA.",
       "s.copilot.sessions": "Mostra le sessioni di GitHub Copilot su questo computer",
       "s.copilot.watchWsl": "Monitora le sessioni di GitHub Copilot nelle distribuzioni WSL in esecuzione (solo Windows; funziona senza l'interruttore dell'host; una distribuzione ferma non viene mai avviata)",
       "s.copilot.shareSessionTitles": "Mostra i titoli delle sessioni di GitHub Copilot sul telefono (disattivato per impostazione predefinita)"
@@ -126,9 +126,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pt": {
     "strings": {
-      "s.quotas.copilotHint": "O Copilot está desligado por omissão. Inicie sessão com gh auth login. O PhoneBox envia esse token apenas para api.github.com, no máximo a cada 5 minutos e só se o Copilot estiver selecionado aqui e uma página ativa mostrar as suas quotas.",
+      "s.quotas.copilotHint": "O Copilot está desligado por omissão. Inicie sessão com gh auth login. O PhoneDeck envia esse token apenas para api.github.com, no máximo a cada 5 minutos e só se o Copilot estiver selecionado aqui e uma página ativa mostrar as suas quotas.",
       "s.copilot.title": "Sessões do GitHub Copilot",
-      "s.copilot.hint": "Mostra as sessões da app e da CLI do GitHub Copilot no widget de sessões de IA (desativado por predefinição). O PhoneBox lê apenas metadados das sessões, nunca prompts ou respostas. No Windows, a monitorização WSL lê apenas as distribuições em execução. As quotas do Copilot configuram-se com os outros fornecedores de quotas de IA.",
+      "s.copilot.hint": "Mostra as sessões da app e da CLI do GitHub Copilot no widget de sessões de IA (desativado por predefinição). O PhoneDeck lê apenas metadados das sessões, nunca prompts ou respostas. No Windows, a monitorização WSL lê apenas as distribuições em execução. As quotas do Copilot configuram-se com os outros fornecedores de quotas de IA.",
       "s.copilot.sessions": "Mostrar as sessões do GitHub Copilot neste computador",
       "s.copilot.watchWsl": "Monitorizar as sessões do GitHub Copilot nas distribuições WSL em execução (apenas Windows; funciona sem o interruptor do anfitrião; uma distribuição parada nunca é iniciada)",
       "s.copilot.shareSessionTitles": "Mostrar os títulos das sessões do GitHub Copilot no telefone (desativado por predefinição)"
@@ -148,9 +148,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pt-BR": {
     "strings": {
-      "s.quotas.copilotHint": "O Copilot vem desativado. Entre com gh auth login. O PhoneBox envia esse token apenas para api.github.com, no máximo a cada 5 minutos e só se o Copilot estiver marcado aqui e uma página ativa exibir as cotas dele.",
+      "s.quotas.copilotHint": "O Copilot vem desativado. Entre com gh auth login. O PhoneDeck envia esse token apenas para api.github.com, no máximo a cada 5 minutos e só se o Copilot estiver marcado aqui e uma página ativa exibir as cotas dele.",
       "s.copilot.title": "Sessões do GitHub Copilot",
-      "s.copilot.hint": "Mostra as sessões do app e da CLI do GitHub Copilot no widget de sessões de IA (desativado por padrão). O PhoneBox lê apenas metadados das sessões, nunca prompts ou respostas. No Windows, o monitoramento WSL lê apenas as distribuições em execução. As cotas do Copilot são configuradas com os outros provedores de cotas de IA.",
+      "s.copilot.hint": "Mostra as sessões do app e da CLI do GitHub Copilot no widget de sessões de IA (desativado por padrão). O PhoneDeck lê apenas metadados das sessões, nunca prompts ou respostas. No Windows, o monitoramento WSL lê apenas as distribuições em execução. As cotas do Copilot são configuradas com os outros provedores de cotas de IA.",
       "s.copilot.sessions": "Mostrar as sessões do GitHub Copilot neste computador",
       "s.copilot.watchWsl": "Monitorar as sessões do GitHub Copilot nas distribuições WSL em execução (apenas Windows; funciona sem o interruptor do host; uma distribuição parada nunca é iniciada)",
       "s.copilot.shareSessionTitles": "Mostrar os títulos das sessões do GitHub Copilot no telefone (desativado por padrão)"
@@ -170,9 +170,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ro": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot este dezactivat implicit. Autentifică-te cu gh auth login. PhoneBox trimite acel token doar la api.github.com, cel mult o dată la 5 minute și numai dacă ai bifat Copilot aici și o pagină activă îi afișează cotele.",
+      "s.quotas.copilotHint": "Copilot este dezactivat implicit. Autentifică-te cu gh auth login. PhoneDeck trimite acel token doar la api.github.com, cel mult o dată la 5 minute și numai dacă ai bifat Copilot aici și o pagină activă îi afișează cotele.",
       "s.copilot.title": "Sesiuni GitHub Copilot",
-      "s.copilot.hint": "Afișează sesiunile aplicației și CLI-ului GitHub Copilot în widgetul de sesiuni IA (dezactivat implicit). PhoneBox citește doar metadatele sesiunilor, niciodată prompturile sau răspunsurile. În Windows, monitorizarea WSL citește doar distribuțiile care rulează. Cotele Copilot se configurează cu ceilalți furnizori de cote IA.",
+      "s.copilot.hint": "Afișează sesiunile aplicației și CLI-ului GitHub Copilot în widgetul de sesiuni IA (dezactivat implicit). PhoneDeck citește doar metadatele sesiunilor, niciodată prompturile sau răspunsurile. În Windows, monitorizarea WSL citește doar distribuțiile care rulează. Cotele Copilot se configurează cu ceilalți furnizori de cote IA.",
       "s.copilot.sessions": "Afișează sesiunile GitHub Copilot de pe acest computer",
       "s.copilot.watchWsl": "Monitorizează sesiunile GitHub Copilot în distribuțiile WSL care rulează (doar Windows; funcționează fără comutatorul gazdă; o distribuție oprită nu este pornită niciodată)",
       "s.copilot.shareSessionTitles": "Afișează titlurile sesiunilor GitHub Copilot pe telefon (dezactivat implicit)"
@@ -192,9 +192,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "nl": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot staat standaard uit. Meld je aan met gh auth login. PhoneBox verzendt dat token alleen naar api.github.com, hoogstens eens per 5 minuten en alleen als Copilot hier is aangevinkt en een ingeschakelde pagina de quota toont.",
+      "s.quotas.copilotHint": "Copilot staat standaard uit. Meld je aan met gh auth login. PhoneDeck verzendt dat token alleen naar api.github.com, hoogstens eens per 5 minuten en alleen als Copilot hier is aangevinkt en een ingeschakelde pagina de quota toont.",
       "s.copilot.title": "GitHub Copilot-sessies",
-      "s.copilot.hint": "Toon GitHub Copilot-app- en CLI-sessies in de AI-sessiewidget (standaard uit). PhoneBox leest alleen sessiemetagegevens, nooit prompts of antwoorden. Op Windows leest WSL-bewaking alleen actieve distributies. Copilot-quota worden ingesteld bij de andere AI-quotaproviders.",
+      "s.copilot.hint": "Toon GitHub Copilot-app- en CLI-sessies in de AI-sessiewidget (standaard uit). PhoneDeck leest alleen sessiemetagegevens, nooit prompts of antwoorden. Op Windows leest WSL-bewaking alleen actieve distributies. Copilot-quota worden ingesteld bij de andere AI-quotaproviders.",
       "s.copilot.sessions": "GitHub Copilot-sessies op deze computer tonen",
       "s.copilot.watchWsl": "GitHub Copilot-sessies in actieve WSL-distributies volgen (alleen Windows; werkt zonder de schakelaar van de host; een gestopte distributie wordt nooit gestart)",
       "s.copilot.shareSessionTitles": "Titels van GitHub Copilot-sessies op de telefoon tonen (standaard uit)"
@@ -214,9 +214,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pl": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot jest domyślnie wyłączony. Zaloguj się poleceniem gh auth login. PhoneBox wysyła ten token tylko do api.github.com, najwyżej raz na 5 minut i tylko gdy Copilot jest tu zaznaczony, a włączona strona wyświetla jego limity.",
+      "s.quotas.copilotHint": "Copilot jest domyślnie wyłączony. Zaloguj się poleceniem gh auth login. PhoneDeck wysyła ten token tylko do api.github.com, najwyżej raz na 5 minut i tylko gdy Copilot jest tu zaznaczony, a włączona strona wyświetla jego limity.",
       "s.copilot.title": "Sesje GitHub Copilot",
-      "s.copilot.hint": "Pokaż sesje aplikacji i CLI GitHub Copilot w widżecie sesji AI (domyślnie wyłączone). PhoneBox odczytuje tylko metadane sesji, nigdy monitów ani odpowiedzi. W systemie Windows obserwacja WSL odczytuje tylko uruchomione dystrybucje. Limity Copilot konfiguruje się razem z innymi dostawcami limitów AI.",
+      "s.copilot.hint": "Pokaż sesje aplikacji i CLI GitHub Copilot w widżecie sesji AI (domyślnie wyłączone). PhoneDeck odczytuje tylko metadane sesji, nigdy monitów ani odpowiedzi. W systemie Windows obserwacja WSL odczytuje tylko uruchomione dystrybucje. Limity Copilot konfiguruje się razem z innymi dostawcami limitów AI.",
       "s.copilot.sessions": "Pokaż sesje GitHub Copilot na tym komputerze",
       "s.copilot.watchWsl": "Obserwuj sesje GitHub Copilot w uruchomionych dystrybucjach WSL (tylko Windows; działa bez przełącznika hosta; zatrzymana dystrybucja nigdy nie jest uruchamiana)",
       "s.copilot.shareSessionTitles": "Pokaż tytuły sesji GitHub Copilot na telefonie (domyślnie wyłączone)"
@@ -236,9 +236,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ru": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot по умолчанию выключен. Войдите с помощью команды gh auth login. PhoneBox отправляет этот токен только на api.github.com, не чаще раза в 5 минут и только если здесь выбран Copilot и его квоты показаны на включённой странице.",
+      "s.quotas.copilotHint": "Copilot по умолчанию выключен. Войдите с помощью команды gh auth login. PhoneDeck отправляет этот токен только на api.github.com, не чаще раза в 5 минут и только если здесь выбран Copilot и его квоты показаны на включённой странице.",
       "s.copilot.title": "Сессии GitHub Copilot",
-      "s.copilot.hint": "Показывать сессии приложения и CLI GitHub Copilot в виджете сессий ИИ (по умолчанию выключено). PhoneBox читает только метаданные сессий и никогда не читает запросы или ответы. В Windows отслеживание WSL читает только запущенные дистрибутивы. Квоты Copilot настраиваются вместе с другими поставщиками квот ИИ.",
+      "s.copilot.hint": "Показывать сессии приложения и CLI GitHub Copilot в виджете сессий ИИ (по умолчанию выключено). PhoneDeck читает только метаданные сессий и никогда не читает запросы или ответы. В Windows отслеживание WSL читает только запущенные дистрибутивы. Квоты Copilot настраиваются вместе с другими поставщиками квот ИИ.",
       "s.copilot.sessions": "Показывать сессии GitHub Copilot на этом компьютере",
       "s.copilot.watchWsl": "Отслеживать сессии GitHub Copilot в запущенных дистрибутивах WSL (только Windows; работает без переключателя хоста; остановленный дистрибутив никогда не запускается)",
       "s.copilot.shareSessionTitles": "Показывать заголовки сессий GitHub Copilot на телефоне (по умолчанию выключено)"
@@ -258,9 +258,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "el": {
     "strings": {
-      "s.quotas.copilotHint": "Το Copilot είναι απενεργοποιημένο από προεπιλογή. Συνδεθείτε με gh auth login. Το PhoneBox στέλνει το διακριτικό μόνο στο api.github.com, το πολύ κάθε 5 λεπτά και μόνο αν το Copilot είναι επιλεγμένο εδώ και μια ενεργή σελίδα δείχνει τα όριά του.",
+      "s.quotas.copilotHint": "Το Copilot είναι απενεργοποιημένο από προεπιλογή. Συνδεθείτε με gh auth login. Το PhoneDeck στέλνει το διακριτικό μόνο στο api.github.com, το πολύ κάθε 5 λεπτά και μόνο αν το Copilot είναι επιλεγμένο εδώ και μια ενεργή σελίδα δείχνει τα όριά του.",
       "s.copilot.title": "Συνεδρίες GitHub Copilot",
-      "s.copilot.hint": "Εμφάνιση συνεδριών εφαρμογής και CLI του GitHub Copilot στο γραφικό στοιχείο συνεδριών AI (απενεργοποιημένο από προεπιλογή). Το PhoneBox διαβάζει μόνο μεταδεδομένα συνεδριών, ποτέ προτροπές ή απαντήσεις. Στα Windows, η παρακολούθηση WSL διαβάζει μόνο ενεργές διανομές. Τα όρια Copilot ρυθμίζονται με τους άλλους παρόχους ορίων AI.",
+      "s.copilot.hint": "Εμφάνιση συνεδριών εφαρμογής και CLI του GitHub Copilot στο γραφικό στοιχείο συνεδριών AI (απενεργοποιημένο από προεπιλογή). Το PhoneDeck διαβάζει μόνο μεταδεδομένα συνεδριών, ποτέ προτροπές ή απαντήσεις. Στα Windows, η παρακολούθηση WSL διαβάζει μόνο ενεργές διανομές. Τα όρια Copilot ρυθμίζονται με τους άλλους παρόχους ορίων AI.",
       "s.copilot.sessions": "Εμφάνιση συνεδριών GitHub Copilot σε αυτόν τον υπολογιστή",
       "s.copilot.watchWsl": "Παρακολούθηση συνεδριών GitHub Copilot στις ενεργές διανομές WSL (μόνο Windows; λειτουργεί χωρίς τον διακόπτη του κεντρικού υπολογιστή· μια σταματημένη διανομή δεν ξεκινά ποτέ)",
       "s.copilot.shareSessionTitles": "Εμφάνιση τίτλων συνεδριών GitHub Copilot στο τηλέφωνο (απενεργοποιημένο από προεπιλογή)"
@@ -280,9 +280,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "vi": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot mặc định tắt. Hãy đăng nhập bằng gh auth login. PhoneBox chỉ gửi mã đó đến api.github.com, tối đa một lần mỗi 5 phút và chỉ khi bật Copilot tại đây và có trang đang bật hiển thị hạn mức của Copilot.",
+      "s.quotas.copilotHint": "Copilot mặc định tắt. Hãy đăng nhập bằng gh auth login. PhoneDeck chỉ gửi mã đó đến api.github.com, tối đa một lần mỗi 5 phút và chỉ khi bật Copilot tại đây và có trang đang bật hiển thị hạn mức của Copilot.",
       "s.copilot.title": "Phiên GitHub Copilot",
-      "s.copilot.hint": "Hiển thị các phiên ứng dụng và CLI GitHub Copilot trên tiện ích phiên AI (tắt theo mặc định). PhoneBox chỉ đọc siêu dữ liệu phiên, không bao giờ đọc lời nhắc hoặc phản hồi. Trên Windows, theo dõi WSL chỉ đọc các bản phân phối đang chạy. Hạn mức Copilot được cấu hình cùng các nhà cung cấp hạn mức AI khác.",
+      "s.copilot.hint": "Hiển thị các phiên ứng dụng và CLI GitHub Copilot trên tiện ích phiên AI (tắt theo mặc định). PhoneDeck chỉ đọc siêu dữ liệu phiên, không bao giờ đọc lời nhắc hoặc phản hồi. Trên Windows, theo dõi WSL chỉ đọc các bản phân phối đang chạy. Hạn mức Copilot được cấu hình cùng các nhà cung cấp hạn mức AI khác.",
       "s.copilot.sessions": "Hiển thị các phiên GitHub Copilot trên máy tính này",
       "s.copilot.watchWsl": "Theo dõi các phiên GitHub Copilot trong các bản phân phối WSL đang chạy (chỉ Windows; hoạt động không cần công tắc máy chủ; bản phân phối đã dừng không bao giờ được khởi động)",
       "s.copilot.shareSessionTitles": "Hiển thị tiêu đề phiên GitHub Copilot trên điện thoại (tắt theo mặc định)"
@@ -302,9 +302,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "zh": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot 默认关闭。请使用 gh auth login 登录。PhoneBox 仅在此处勾选 Copilot 且已启用的页面显示其配额时，才会将令牌发送到 api.github.com，间隔至少 5 分钟。",
+      "s.quotas.copilotHint": "Copilot 默认关闭。请使用 gh auth login 登录。PhoneDeck 仅在此处勾选 Copilot 且已启用的页面显示其配额时，才会将令牌发送到 api.github.com，间隔至少 5 分钟。",
       "s.copilot.title": "GitHub Copilot 会话",
-      "s.copilot.hint": "在 AI 会话小组件中显示 GitHub Copilot 应用和 CLI 会话（默认关闭）。PhoneBox 只读取会话元数据，绝不读取提示或回复。在 Windows 上，WSL 监视只读取正在运行的发行版。Copilot 配额与其他 AI 配额提供程序一起配置。",
+      "s.copilot.hint": "在 AI 会话小组件中显示 GitHub Copilot 应用和 CLI 会话（默认关闭）。PhoneDeck 只读取会话元数据，绝不读取提示或回复。在 Windows 上，WSL 监视只读取正在运行的发行版。Copilot 配额与其他 AI 配额提供程序一起配置。",
       "s.copilot.sessions": "显示此计算机上的 GitHub Copilot 会话",
       "s.copilot.watchWsl": "监视正在运行的 WSL 发行版中的 GitHub Copilot 会话（仅限 Windows；无需开启主机开关即可使用；绝不会启动已停止的发行版）",
       "s.copilot.shareSessionTitles": "在手机上显示 GitHub Copilot 会话标题（默认关闭）"
@@ -324,9 +324,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ja": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot は既定でオフです。gh auth login でサインインしてください。ここで Copilot がオンで、有効なページに使用枠が表示されている場合に限り、PhoneBox はトークンを api.github.com にのみ、最短 5 分間隔で送信します。",
+      "s.quotas.copilotHint": "Copilot は既定でオフです。gh auth login でサインインしてください。ここで Copilot がオンで、有効なページに使用枠が表示されている場合に限り、PhoneDeck はトークンを api.github.com にのみ、最短 5 分間隔で送信します。",
       "s.copilot.title": "GitHub Copilot セッション",
-      "s.copilot.hint": "GitHub Copilot アプリと CLI のセッションを AI セッションウィジェットに表示します（既定ではオフ）。PhoneBox はセッションのメタデータのみを読み取り、プロンプトや応答は読み取りません。Windows では、WSL の監視は実行中のディストリビューションのみを読み取ります。Copilot のクォータは他の AI クォータプロバイダーと一緒に設定します。",
+      "s.copilot.hint": "GitHub Copilot アプリと CLI のセッションを AI セッションウィジェットに表示します（既定ではオフ）。PhoneDeck はセッションのメタデータのみを読み取り、プロンプトや応答は読み取りません。Windows では、WSL の監視は実行中のディストリビューションのみを読み取ります。Copilot のクォータは他の AI クォータプロバイダーと一緒に設定します。",
       "s.copilot.sessions": "このコンピューターの GitHub Copilot セッションを表示",
       "s.copilot.watchWsl": "実行中の WSL ディストリビューションの GitHub Copilot セッションを監視（Windows のみ。ホストのスイッチなしで動作し、停止したディストリビューションは起動しません）",
       "s.copilot.shareSessionTitles": "GitHub Copilot セッションのタイトルをスマートフォンに表示（既定ではオフ）"
@@ -346,9 +346,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ko": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot은 기본적으로 꺼져 있습니다. gh auth login으로 로그인하세요. 여기서 Copilot을 켜고 활성화된 페이지에 할당량이 표시될 때만 PhoneBox가 토큰을 api.github.com에 최소 5분 간격으로 보냅니다.",
+      "s.quotas.copilotHint": "Copilot은 기본적으로 꺼져 있습니다. gh auth login으로 로그인하세요. 여기서 Copilot을 켜고 활성화된 페이지에 할당량이 표시될 때만 PhoneDeck가 토큰을 api.github.com에 최소 5분 간격으로 보냅니다.",
       "s.copilot.title": "GitHub Copilot 세션",
-      "s.copilot.hint": "AI 세션 위젯에 GitHub Copilot 앱 및 CLI 세션을 표시합니다(기본적으로 꺼짐). PhoneBox는 세션 메타데이터만 읽으며 프롬프트나 응답은 읽지 않습니다. Windows에서는 WSL 감시가 실행 중인 배포판만 읽습니다. Copilot 할당량은 다른 AI 할당량 제공자와 함께 구성합니다.",
+      "s.copilot.hint": "AI 세션 위젯에 GitHub Copilot 앱 및 CLI 세션을 표시합니다(기본적으로 꺼짐). PhoneDeck는 세션 메타데이터만 읽으며 프롬프트나 응답은 읽지 않습니다. Windows에서는 WSL 감시가 실행 중인 배포판만 읽습니다. Copilot 할당량은 다른 AI 할당량 제공자와 함께 구성합니다.",
       "s.copilot.sessions": "이 컴퓨터의 GitHub Copilot 세션 표시",
       "s.copilot.watchWsl": "실행 중인 WSL 배포판의 GitHub Copilot 세션 감시(Windows 전용, 호스트 스위치 없이 작동, 중지된 배포판은 시작하지 않음)",
       "s.copilot.shareSessionTitles": "휴대폰에 GitHub Copilot 세션 제목 표시(기본적으로 꺼짐)"
@@ -368,9 +368,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "id": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot nonaktif secara bawaan. Masuk dengan gh auth login. PhoneBox hanya mengirim token itu ke api.github.com, paling sering setiap 5 menit dan hanya jika Copilot dicentang di sini dan halaman yang aktif menampilkan kuotanya.",
+      "s.quotas.copilotHint": "Copilot nonaktif secara bawaan. Masuk dengan gh auth login. PhoneDeck hanya mengirim token itu ke api.github.com, paling sering setiap 5 menit dan hanya jika Copilot dicentang di sini dan halaman yang aktif menampilkan kuotanya.",
       "s.copilot.title": "Sesi GitHub Copilot",
-      "s.copilot.hint": "Tampilkan sesi aplikasi dan CLI GitHub Copilot di widget sesi AI (nonaktif secara bawaan). PhoneBox hanya membaca metadata sesi, tidak pernah membaca prompt atau balasan. Di Windows, pemantauan WSL hanya membaca distribusi yang sedang berjalan. Kuota Copilot dikonfigurasi bersama penyedia kuota AI lainnya.",
+      "s.copilot.hint": "Tampilkan sesi aplikasi dan CLI GitHub Copilot di widget sesi AI (nonaktif secara bawaan). PhoneDeck hanya membaca metadata sesi, tidak pernah membaca prompt atau balasan. Di Windows, pemantauan WSL hanya membaca distribusi yang sedang berjalan. Kuota Copilot dikonfigurasi bersama penyedia kuota AI lainnya.",
       "s.copilot.sessions": "Tampilkan sesi GitHub Copilot di komputer ini",
       "s.copilot.watchWsl": "Pantau sesi GitHub Copilot di distribusi WSL yang sedang berjalan (khusus Windows; berfungsi tanpa sakelar host; distribusi yang dihentikan tidak pernah dijalankan)",
       "s.copilot.shareSessionTitles": "Tampilkan judul sesi GitHub Copilot di ponsel (nonaktif secara bawaan)"
@@ -390,9 +390,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "th": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot ปิดไว้โดยค่าเริ่มต้น ลงชื่อเข้าใช้ด้วย gh auth login โดย PhoneBox จะส่งโทเค็นนั้นไปยัง api.github.com เท่านั้น ไม่เกินหนึ่งครั้งในทุก 5 นาที และจะส่งก็ต่อเมื่อเลือก Copilot ที่นี่และมีหน้าที่เปิดใช้งานแสดงโควตา",
+      "s.quotas.copilotHint": "Copilot ปิดไว้โดยค่าเริ่มต้น ลงชื่อเข้าใช้ด้วย gh auth login โดย PhoneDeck จะส่งโทเค็นนั้นไปยัง api.github.com เท่านั้น ไม่เกินหนึ่งครั้งในทุก 5 นาที และจะส่งก็ต่อเมื่อเลือก Copilot ที่นี่และมีหน้าที่เปิดใช้งานแสดงโควตา",
       "s.copilot.title": "เซสชัน GitHub Copilot",
-      "s.copilot.hint": "แสดงเซสชันแอปและ CLI ของ GitHub Copilot ในวิดเจ็ตเซสชัน AI (ปิดตามค่าเริ่มต้น) PhoneBox อ่านเฉพาะข้อมูลเมตาของเซสชัน ไม่เคยอ่านพรอมต์หรือคำตอบ บน Windows การเฝ้าดู WSL อ่านเฉพาะดิสโทรที่กำลังทำงานเท่านั้น กำหนดโควตาของ Copilot ร่วมกับผู้ให้บริการโควตา AI อื่น ๆ",
+      "s.copilot.hint": "แสดงเซสชันแอปและ CLI ของ GitHub Copilot ในวิดเจ็ตเซสชัน AI (ปิดตามค่าเริ่มต้น) PhoneDeck อ่านเฉพาะข้อมูลเมตาของเซสชัน ไม่เคยอ่านพรอมต์หรือคำตอบ บน Windows การเฝ้าดู WSL อ่านเฉพาะดิสโทรที่กำลังทำงานเท่านั้น กำหนดโควตาของ Copilot ร่วมกับผู้ให้บริการโควตา AI อื่น ๆ",
       "s.copilot.sessions": "แสดงเซสชัน GitHub Copilot บนคอมพิวเตอร์นี้",
       "s.copilot.watchWsl": "เฝ้าดูเซสชัน GitHub Copilot ในดิสโทร WSL ที่กำลังทำงาน (เฉพาะ Windows ทำงานได้โดยไม่ต้องเปิดสวิตช์ของโฮสต์ ดิสโทรที่หยุดไว้จะไม่ถูกเริ่มต้น)",
       "s.copilot.shareSessionTitles": "แสดงชื่อเซสชัน GitHub Copilot บนโทรศัพท์ (ปิดตามค่าเริ่มต้น)"
@@ -412,9 +412,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "uk": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot вимкнено за замовчуванням. Увійдіть за допомогою gh auth login. PhoneBox надсилає цей токен лише на api.github.com, не частіше ніж раз на 5 хвилин і лише якщо тут вибрано Copilot і ввімкнена сторінка показує його квоти.",
+      "s.quotas.copilotHint": "Copilot вимкнено за замовчуванням. Увійдіть за допомогою gh auth login. PhoneDeck надсилає цей токен лише на api.github.com, не частіше ніж раз на 5 хвилин і лише якщо тут вибрано Copilot і ввімкнена сторінка показує його квоти.",
       "s.copilot.title": "Сесії GitHub Copilot",
-      "s.copilot.hint": "Показувати сесії застосунку та CLI GitHub Copilot у віджеті сесій ШІ (типово вимкнено). PhoneBox читає лише метадані сесій, ніколи не читає запити чи відповіді. У Windows відстеження WSL читає лише запущені дистрибутиви. Квоти Copilot налаштовуються разом з іншими постачальниками квот ШІ.",
+      "s.copilot.hint": "Показувати сесії застосунку та CLI GitHub Copilot у віджеті сесій ШІ (типово вимкнено). PhoneDeck читає лише метадані сесій, ніколи не читає запити чи відповіді. У Windows відстеження WSL читає лише запущені дистрибутиви. Квоти Copilot налаштовуються разом з іншими постачальниками квот ШІ.",
       "s.copilot.sessions": "Показувати сесії GitHub Copilot на цьому комп’ютері",
       "s.copilot.watchWsl": "Відстежувати сесії GitHub Copilot у запущених дистрибутивах WSL (лише Windows; працює без перемикача хоста; зупинений дистрибутив ніколи не запускається)",
       "s.copilot.shareSessionTitles": "Показувати заголовки сесій GitHub Copilot на телефоні (типово вимкнено)"
@@ -434,9 +434,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "hi": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot डिफ़ॉल्ट रूप से बंद है। gh auth login से साइन इन करें। PhoneBox वह टोकन सिर्फ़ api.github.com को भेजता है, अधिकतम हर 5 मिनट में एक बार, और तभी जब यहाँ Copilot चुना हो और कोई सक्षम पेज उसका कोटा दिखाता हो।",
+      "s.quotas.copilotHint": "Copilot डिफ़ॉल्ट रूप से बंद है। gh auth login से साइन इन करें। PhoneDeck वह टोकन सिर्फ़ api.github.com को भेजता है, अधिकतम हर 5 मिनट में एक बार, और तभी जब यहाँ Copilot चुना हो और कोई सक्षम पेज उसका कोटा दिखाता हो।",
       "s.copilot.title": "GitHub Copilot सत्र",
-      "s.copilot.hint": "GitHub Copilot ऐप और CLI सत्रों को AI सत्र विजेट में दिखाएँ (डिफ़ॉल्ट रूप से बंद)। PhoneBox केवल सत्र मेटाडेटा पढ़ता है, प्रॉम्प्ट या उत्तर कभी नहीं। Windows पर WSL निगरानी केवल चल रहे डिस्ट्रिब्यूशन पढ़ती है। Copilot कोटा अन्य AI कोटा प्रदाताओं के साथ कॉन्फ़िगर किए जाते हैं।",
+      "s.copilot.hint": "GitHub Copilot ऐप और CLI सत्रों को AI सत्र विजेट में दिखाएँ (डिफ़ॉल्ट रूप से बंद)। PhoneDeck केवल सत्र मेटाडेटा पढ़ता है, प्रॉम्प्ट या उत्तर कभी नहीं। Windows पर WSL निगरानी केवल चल रहे डिस्ट्रिब्यूशन पढ़ती है। Copilot कोटा अन्य AI कोटा प्रदाताओं के साथ कॉन्फ़िगर किए जाते हैं।",
       "s.copilot.sessions": "इस कंप्यूटर पर GitHub Copilot सत्र दिखाएँ",
       "s.copilot.watchWsl": "चल रहे WSL डिस्ट्रिब्यूशन में GitHub Copilot सत्रों की निगरानी करें (केवल Windows; होस्ट स्विच के बिना काम करता है; रुका हुआ डिस्ट्रिब्यूशन कभी शुरू नहीं होता)",
       "s.copilot.shareSessionTitles": "फ़ोन पर GitHub Copilot सत्र शीर्षक दिखाएँ (डिफ़ॉल्ट रूप से बंद)"
@@ -456,9 +456,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "cs": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot je ve výchozím nastavení vypnutý. Přihlaste se pomocí gh auth login. PhoneBox posílá tento token pouze na api.github.com, nejvýše jednou za 5 minut a pouze pokud je zde Copilot zaškrtnutý a povolená stránka zobrazuje jeho kvóty.",
+      "s.quotas.copilotHint": "Copilot je ve výchozím nastavení vypnutý. Přihlaste se pomocí gh auth login. PhoneDeck posílá tento token pouze na api.github.com, nejvýše jednou za 5 minut a pouze pokud je zde Copilot zaškrtnutý a povolená stránka zobrazuje jeho kvóty.",
       "s.copilot.title": "Relace GitHub Copilot",
-      "s.copilot.hint": "Zobrazit relace aplikace a CLI GitHub Copilot v widgetu relací AI (ve výchozím nastavení vypnuto). PhoneBox čte jen metadata relací, nikdy výzvy ani odpovědi. Ve Windows sledování WSL čte jen spuštěné distribuce. Kvóty Copilot se nastavují spolu s ostatními poskytovateli kvót AI.",
+      "s.copilot.hint": "Zobrazit relace aplikace a CLI GitHub Copilot v widgetu relací AI (ve výchozím nastavení vypnuto). PhoneDeck čte jen metadata relací, nikdy výzvy ani odpovědi. Ve Windows sledování WSL čte jen spuštěné distribuce. Kvóty Copilot se nastavují spolu s ostatními poskytovateli kvót AI.",
       "s.copilot.sessions": "Zobrazit relace GitHub Copilot na tomto počítači",
       "s.copilot.watchWsl": "Sledovat relace GitHub Copilot ve spuštěných distribucích WSL (jen Windows; funguje bez přepínače hostitele; zastavená distribuce se nikdy nespustí)",
       "s.copilot.shareSessionTitles": "Zobrazit názvy relací GitHub Copilot na telefonu (ve výchozím nastavení vypnuto)"
@@ -478,9 +478,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ar": {
     "strings": {
-      "s.quotas.copilotHint": "يكون Copilot متوقفًا افتراضيًا. سجّل الدخول باستخدام gh auth login. يرسل PhoneBox الرمز إلى api.github.com فقط، وبحد أقصى مرة كل 5 دقائق، وفقط عند تحديد Copilot هنا وعرض حصصه في صفحة مفعّلة.",
+      "s.quotas.copilotHint": "يكون Copilot متوقفًا افتراضيًا. سجّل الدخول باستخدام gh auth login. يرسل PhoneDeck الرمز إلى api.github.com فقط، وبحد أقصى مرة كل 5 دقائق، وفقط عند تحديد Copilot هنا وعرض حصصه في صفحة مفعّلة.",
       "s.copilot.title": "جلسات GitHub Copilot",
-      "s.copilot.hint": "إظهار جلسات تطبيق وCLI الخاصة بـ GitHub Copilot في أداة جلسات الذكاء الاصطناعي (معطّل افتراضيًا). يقرأ PhoneBox معلومات الجلسات فقط، ولا يقرأ المطالبات أو الردود أبدًا. على Windows، تقرأ مراقبة WSL التوزيعات قيد التشغيل فقط. يتم ضبط حصص Copilot مع موفري حصص الذكاء الاصطناعي الآخرين.",
+      "s.copilot.hint": "إظهار جلسات تطبيق وCLI الخاصة بـ GitHub Copilot في أداة جلسات الذكاء الاصطناعي (معطّل افتراضيًا). يقرأ PhoneDeck معلومات الجلسات فقط، ولا يقرأ المطالبات أو الردود أبدًا. على Windows، تقرأ مراقبة WSL التوزيعات قيد التشغيل فقط. يتم ضبط حصص Copilot مع موفري حصص الذكاء الاصطناعي الآخرين.",
       "s.copilot.sessions": "إظهار جلسات GitHub Copilot على هذا الكمبيوتر",
       "s.copilot.watchWsl": "مراقبة جلسات GitHub Copilot في توزيعات WSL قيد التشغيل (Windows فقط؛ يعمل دون مفتاح المضيف؛ لا يبدأ التوزيع المتوقف أبدًا)",
       "s.copilot.shareSessionTitles": "إظهار عناوين جلسات GitHub Copilot على الهاتف (معطّل افتراضيًا)"
@@ -500,9 +500,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "zh-Hant": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot 預設關閉。請使用 gh auth login 登入。只有在此處勾選 Copilot 且啟用的頁面顯示其配額時，PhoneBox 才會將權杖傳送到 api.github.com，間隔至少 5 分鐘。",
+      "s.quotas.copilotHint": "Copilot 預設關閉。請使用 gh auth login 登入。只有在此處勾選 Copilot 且啟用的頁面顯示其配額時，PhoneDeck 才會將權杖傳送到 api.github.com，間隔至少 5 分鐘。",
       "s.copilot.title": "GitHub Copilot 工作階段",
-      "s.copilot.hint": "在 AI 工作階段小工具中顯示 GitHub Copilot 應用程式與 CLI 工作階段（預設關閉）。PhoneBox 只讀取工作階段中繼資料，絕不讀取提示或回覆。在 Windows 上，WSL 監視只讀取執行中的發行版。Copilot 配額與其他 AI 配額提供者一起設定。",
+      "s.copilot.hint": "在 AI 工作階段小工具中顯示 GitHub Copilot 應用程式與 CLI 工作階段（預設關閉）。PhoneDeck 只讀取工作階段中繼資料，絕不讀取提示或回覆。在 Windows 上，WSL 監視只讀取執行中的發行版。Copilot 配額與其他 AI 配額提供者一起設定。",
       "s.copilot.sessions": "顯示此電腦上的 GitHub Copilot 工作階段",
       "s.copilot.watchWsl": "監視執行中的 WSL 發行版中的 GitHub Copilot 工作階段（僅限 Windows；無需開啟主機開關即可使用；絕不會啟動已停止的發行版）",
       "s.copilot.shareSessionTitles": "在手機上顯示 GitHub Copilot 工作階段標題（預設關閉）"
@@ -522,9 +522,9 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "fa": {
     "strings": {
-      "s.quotas.copilotHint": "Copilot به‌طور پیش‌فرض خاموش است. با gh auth login وارد شوید. PhoneBox این توکن را فقط به api.github.com می‌فرستد، حداکثر هر 5 دقیقه یک‌بار و تنها وقتی که Copilot اینجا انتخاب شده باشد و صفحه‌ای فعال سهمیه‌هایش را نشان دهد.",
+      "s.quotas.copilotHint": "Copilot به‌طور پیش‌فرض خاموش است. با gh auth login وارد شوید. PhoneDeck این توکن را فقط به api.github.com می‌فرستد، حداکثر هر 5 دقیقه یک‌بار و تنها وقتی که Copilot اینجا انتخاب شده باشد و صفحه‌ای فعال سهمیه‌هایش را نشان دهد.",
       "s.copilot.title": "نشست‌های GitHub Copilot",
-      "s.copilot.hint": "نمایش نشست‌های برنامه و CLI مربوط به GitHub Copilot در ویجت نشست‌های هوش مصنوعی (به‌طور پیش‌فرض خاموش). PhoneBox فقط فراداده نشست‌ها را می‌خواند و هرگز درخواست‌ها یا پاسخ‌ها را نمی‌خواند. در Windows، پایش WSL فقط توزیع‌های در حال اجرا را می‌خواند. سهمیه‌های Copilot همراه با سایر ارائه‌دهندگان سهمیه هوش مصنوعی پیکربندی می‌شوند.",
+      "s.copilot.hint": "نمایش نشست‌های برنامه و CLI مربوط به GitHub Copilot در ویجت نشست‌های هوش مصنوعی (به‌طور پیش‌فرض خاموش). PhoneDeck فقط فراداده نشست‌ها را می‌خواند و هرگز درخواست‌ها یا پاسخ‌ها را نمی‌خواند. در Windows، پایش WSL فقط توزیع‌های در حال اجرا را می‌خواند. سهمیه‌های Copilot همراه با سایر ارائه‌دهندگان سهمیه هوش مصنوعی پیکربندی می‌شوند.",
       "s.copilot.sessions": "نمایش نشست‌های GitHub Copilot روی این رایانه",
       "s.copilot.watchWsl": "پایش نشست‌های GitHub Copilot در توزیع‌های WSL در حال اجرا (فقط Windows؛ بدون کلید میزبان کار می‌کند؛ توزیع متوقف هرگز اجرا نمی‌شود)",
       "s.copilot.shareSessionTitles": "نمایش عنوان‌های نشست‌های GitHub Copilot روی تلفن (به‌طور پیش‌فرض خاموش)"

@@ -7,7 +7,7 @@
 // translations.spec.js checks that each note still names a text of the interface.
 window.PhoneBoxTranslationNotes = Object.freeze({
   'panel.graphics': 'The button that picks how this phone draws the panel (its graphics mode), followed by the mode. Not the graphics card.',
-  's.cd.notConnected': 'The Spotify account, in Settings: PhoneBox is not connected to it yet.',
+  's.cd.notConnected': 'The Spotify account, in Settings: PhoneDeck is not connected to it yet.',
   's.conn.wifiState.off': 'A phone remembered for wireless debugging, in Settings: the computer is not connected to it at the moment.',
   'tc:Clock': 'The name of the Clock widget in the widget list: a clock that shows the time and the date.',
   'tp:Clear': 'A button on the Notifications and Clipboard widgets: it empties the list. Not the weather.',

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PhoneBox Settings</title>
+<title>PhoneDeck Settings</title>
 <link rel="icon" href="/favicon.ico">
 <script>
 // Apply the saved color scheme before the first paint so the page doesn't flash the wrong one.
@@ -785,7 +785,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
 <body>
 <header id="hdr">
   <img src="/favicon.ico" alt="" width="28" height="28">
-  <h1>PhoneBox</h1><span class="ver" id="ver"></span>
+  <h1>PhoneDeck</h1><span class="ver" id="ver"></span>
   <span class="pill" id="phone"><i></i><span data-i18n="s.phoneStatus">Phone…</span></span>
   <button class="btn sm upd-top" id="updTop" hidden></button>
   <div class="spacer"></div>
@@ -861,7 +861,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
               <input id="lhmPort" type="number" min="1" max="65535" required data-bind="libreHardwareMonitorPort">
             </div>
             <div class="row" style="margin:12px 0 4px"><label class="switch"><input type="checkbox" data-bind="nvidiaSmi" aria-labelledby="nvidiaSmiLabel"><span></span></label> <span id="nvidiaSmiLabel" data-i18n="s.gpu.nvidiaSmi">Read NVIDIA cards with nvidia-smi</span></div>
-            <p class="hint" data-i18n="s.gpu.nvidiaSmiHint">Turn this off if your screens go black for a moment while PhoneBox runs. nvidia-smi is then never started, and LibreHardwareMonitor (or Windows) supplies the GPU readings.</p>
+            <p class="hint" data-i18n="s.gpu.nvidiaSmiHint">Turn this off if your screens go black for a moment while PhoneDeck runs. nvidia-smi is then never started, and LibreHardwareMonitor (or Windows) supplies the GPU readings.</p>
           </div>
         </div>
       </div>
@@ -958,7 +958,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <p class="hint" style="margin:0 0 12px" data-i18n-html="s.cal.hint">For the <b>Agenda</b> widget and calendar rules. Paste an iCalendar (ICS) address:
           Google Calendar › Settings › your calendar › <i>Secret address in iCal format</i>; Outlook › Settings › Calendar › Shared calendars ›
           <i>Publish a calendar</i> (ICS link); iCloud › share as a public calendar (<code>webcal://</code> works). The addresses stay on this computer.</p>
-        <p class="hint" id="calMacHint" style="margin:0 0 12px;display:none" data-i18n="s.cal.macHint">On this Mac you can also add the calendars of the Calendar app, including ones that cannot publish an ICS address (such as a work Exchange calendar). PhoneBox only reads them.</p>
+        <p class="hint" id="calMacHint" style="margin:0 0 12px;display:none" data-i18n="s.cal.macHint">On this Mac you can also add the calendars of the Calendar app, including ones that cannot publish an ICS address (such as a work Exchange calendar). PhoneDeck only reads them.</p>
         <div id="calList"></div>
         <div id="calMacPick" hidden></div>
         <button class="btn sm" id="calAdd" data-i18n="s.calendars.add">＋ Add a calendar</button>
@@ -976,7 +976,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
           <label class="check"><input type="checkbox" data-bind="photos.subfolders"> <span data-i18n="s.photos.subfolders">Include subfolders</span></label>
         </div>
         <div id="photosImmichBox" hidden>
-          <p class="hint" style="margin:0 0 12px" data-i18n="s.photos.immichHint">PhoneBox reads the album from your Immich server and shows the preview-size pictures Immich makes. A read-only API key is enough: it needs the album.read, asset.read and asset.view permissions (Immich › Account Settings › API Keys). The address and key stay on this computer; only this server is contacted.</p>
+          <p class="hint" style="margin:0 0 12px" data-i18n="s.photos.immichHint">PhoneDeck reads the album from your Immich server and shows the preview-size pictures Immich makes. A read-only API key is enough: it needs the album.read, asset.read and asset.view permissions (Immich › Account Settings › API Keys). The address and key stay on this computer; only this server is contacted.</p>
           <div class="field"><label data-i18n="s.photos.immichUrl">Immich address</label>
             <input type="text" data-bind="photos.immichUrl" placeholder="http://192.168.1.10:2283" spellcheck="false" autocomplete="off"></div>
           <div class="field"><label data-i18n="s.photos.immichKey">API key</label>
@@ -1001,7 +1001,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
           <label for="mediaArtworkOrigin" data-i18n="s.mediaArt.origin">Trusted artwork server</label>
           <input id="mediaArtworkOrigin" type="url" data-bind="mediaArtworkOrigin" placeholder="http://localhost:8096" aria-describedby="mediaArtworkHint" spellcheck="false" autocomplete="off">
         </div>
-        <p class="hint" id="mediaArtworkHint" data-i18n="s.mediaArt.hint">Allow PhoneBox to fetch the artwork your player reports from this server. Enter its scheme, host and port. Leave empty to allow only public HTTP(S) sources.</p>
+        <p class="hint" id="mediaArtworkHint" data-i18n="s.mediaArt.hint">Allow PhoneDeck to fetch the artwork your player reports from this server. Enter its scheme, host and port. Leave empty to allow only public HTTP(S) sources.</p>
       </div>
 
       <div class="card" data-area="data">
@@ -1019,7 +1019,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
             <button class="btn sm" id="cameraAddScreen" data-i18n="s.camera.addScreen">＋ Add this computer’s screen</button>
             <button class="btn sm" id="cameraAddTab" data-i18n="s.camera.addTab">＋ Add a browser tab</button>
           </div>
-          <p class="hint" style="margin:8px 0 0" data-i18n="s.camera.tabHint">A browser tab shows only the tab you pick, and it can stay behind other windows. A PhoneBox page sends its picture, so keep that page open in Chrome or Edge on this computer. The tab’s sound keeps playing here.</p>
+          <p class="hint" style="margin:8px 0 0" data-i18n="s.camera.tabHint">A browser tab shows only the tab you pick, and it can stay behind other windows. A PhoneDeck page sends its picture, so keep that page open in Chrome or Edge on this computer. The tab’s sound keeps playing here.</p>
           <div class="field" style="margin:12px 0 0"><label for="cameraExtensions" data-i18n="s.camera.extensions">Browser extensions allowed to send a tab (one ID per line)</label>
             <textarea id="cameraExtensions" data-bind="cameras.extensions" data-type="lines" rows="2" spellcheck="false" autocomplete="off" placeholder="abcdefghijklmnopabcdefghijklmnop"></textarea></div>
           <p class="hint" style="margin:4px 0 0" data-i18n="s.camera.extensionsHint">Empty unless you add one. An extension listed by its ID (as chrome://extensions shows it) may send pictures to browser-tab cameras and read their names, on this computer only, and nothing else: not the settings, the other cameras or the phone. List only an extension you installed and trust; clear the line to shut it out.</p>
@@ -1030,7 +1030,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <h3 data-i18n="s.console.title">App console</h3>
         <p class="hint" style="margin:0 0 12px" data-i18n="s.console.hint">Keys and a dial for the App console widget, per app: the widget shows the keys of the app in front on this computer and sends them only to that app. Apps are process names, as in Task Manager's Details tab (photoshop, gimp-2.10). One key per line, a label then the keys: Undo = ctrl+z. Windows only; the keys stay on this computer.</p>
         <div class="row" style="margin:0 0 4px"><label class="switch"><input type="checkbox" data-bind="console.gameMode" aria-labelledby="consoleGameModeLabel"><span></span></label> <span id="consoleGameModeLabel" data-i18n="s.console.gameMode">Game mode: send hardware scan codes</span></div>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.console.gameModeHint">Turn this on when a game ignores the keys: some games read the keyboard by scan code and miss ordinary key events. Every key is held for a moment either way. A game running as administrator blocks input from a normal program (Windows UIPI), so PhoneBox has to run as administrator too.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.console.gameModeHint">Turn this on when a game ignores the keys: some games read the keyboard by scan code and miss ordinary key events. Every key is held for a moment either way. A game running as administrator blocks input from a normal program (Windows UIPI), so PhoneDeck has to run as administrator too.</p>
         <div id="consoleList"></div>
         <button class="btn sm" id="consoleAdd" data-i18n="s.console.add">＋ Add an app</button>
       </div>
@@ -1091,7 +1091,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
       <div class="card" data-status="discord.enabled" data-area="connections">
         <h3 data-i18n="s.discord.title">Discord</h3>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="discord.enabled"><span></span></label> <span data-i18n="s.discord.enable">Connect to the Discord app on this PC (for the Discord widget)</span></div>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.discord.hint">Create an application at discord.com/developers/applications, add the redirect http://127.0.0.1 under OAuth2, and copy its client ID and secret here. Discord asks you to approve PhoneBox once. If it refuses the login, add your account under the application's App Testers. Step by step: docs/DISCORD.md.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.discord.hint">Create an application at discord.com/developers/applications, add the redirect http://127.0.0.1 under OAuth2, and copy its client ID and secret here. Discord asks you to approve PhoneDeck once. If it refuses the login, add your account under the application's App Testers. Step by step: docs/DISCORD.md.</p>
         <div class="grid2">
           <div class="field"><label data-i18n="s.discord.clientId">Client ID</label><input type="text" data-bind="discord.clientId" autocomplete="off" spellcheck="false"></div>
           <div class="field"><label data-i18n="s.discord.clientSecret">Client secret</label><input type="password" data-bind="discord.clientSecret" autocomplete="off"></div>
@@ -1099,9 +1099,9 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <div class="row" style="margin:12px 0 4px"><label class="switch"><input type="checkbox" data-bind="discord.allowControl" aria-labelledby="discordAllowControlLabel"><span></span></label> <span id="discordAllowControlLabel" data-i18n="s.discord.allowControl">Let shortcuts and custom widgets control Discord, without a Discord widget</span></div>
         <p class="hint" style="margin:0" data-i18n="s.discord.allowControlHint">For the agent's /api/discord actions: mute, deafen, input mode, leave and join. Off: they work only while a Discord widget with Control on is on an enabled page. On: they work without one. Either way, anything that can call the agent can use them, not only the widget: the paired phone (USB or Wi-Fi) and programs on this computer.</p>
         <div class="row" style="margin:12px 0 4px"><label class="switch"><input type="checkbox" data-bind="discord.screenShare" aria-labelledby="discordScreenShareLabel"><span></span></label> <span id="discordScreenShareLabel" data-i18n="s.discord.screenShare">Start and stop Discord screen shares from the phone</span></div>
-        <p class="hint" style="margin:0" data-i18n="s.discord.screenShareHint">Asks Discord for permission to start screen shares, so Discord asks you to approve PhoneBox once more. While the share view is open on the phone, PhoneBox lists the apps with a window on this computer (names only). Discord decides what it can share directly; for anything else use its picker on the computer. Also needs a Discord widget with Control on.</p>
+        <p class="hint" style="margin:0" data-i18n="s.discord.screenShareHint">Asks Discord for permission to start screen shares, so Discord asks you to approve PhoneDeck once more. While the share view is open on the phone, PhoneDeck lists the apps with a window on this computer (names only). Discord decides what it can share directly; for anything else use its picker on the computer. Also needs a Discord widget with Control on.</p>
         <div class="row" style="margin:12px 0 4px"><label class="switch"><input type="checkbox" data-bind="discord.chat" aria-labelledby="discordChatLabel"><span></span></label> <span id="discordChatLabel" data-i18n="s.discord.chat">Show Discord chat and new-message dots on the phone (read-only)</span></div>
-        <p class="hint" style="margin:0" data-i18n="s.discord.chatHint">Sends the text of the channels you open in the Discord widget — and, while a Discord quick view widget is on screen, the chosen chat or your active voice channel or call — to the phone. Asks Discord for permission to read messages, so Discord asks you to approve PhoneBox once more. The text stays in memory only (never in a file or the log) and is gone when Discord disconnects or this is turned off. If you decline, only the chat stays off.</p>
+        <p class="hint" style="margin:0" data-i18n="s.discord.chatHint">Sends the text of the channels you open in the Discord widget — and, while a Discord quick view widget is on screen, the chosen chat or your active voice channel or call — to the phone. Asks Discord for permission to read messages, so Discord asks you to approve PhoneDeck once more. The text stays in memory only (never in a file or the log) and is gone when Discord disconnects or this is turned off. If you decline, only the chat stays off.</p>
       </div>
 
       <div class="card" data-status="steam.enabled" data-area="connections">
@@ -1305,9 +1305,9 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
           <select data-bind="display.orientation"><option value="landscape" data-i18n="s.display.orientation.landscape">Landscape</option><option value="portrait" data-i18n="s.display.orientation.portrait">Portrait</option><option value="auto" data-i18n="s.display.orientation.auto">Follow the phone</option></select>
           <span class="hint" data-i18n="s.display.orientationHint">You design pages in landscape; in portrait the panel arranges the widgets by itself, top to bottom. Tablets use the same pages, just bigger.</span></div>
         <label class="check"><input type="checkbox" data-bind="display.tabletRows" id="tabletRowsOpt"> <span data-i18n="s.display.tabletRows">More rows on a tablet</span></label>
-        <span class="hint" style="display:block;margin:-4px 0 10px" data-i18n="s.display.tabletRowsHint">A landscape tablet keeps the 12 columns and gets more rows (about 8 to 10, from its screen), so a page holds more widgets; upright, it packs 12 across. Widgets below the top 6 rows show only on a tablet: a phone leaves them out without a sign. Update the PhoneBox app on the tablet first, as an older app squeezes those widgets onto extra rows.</span>
+        <span class="hint" style="display:block;margin:-4px 0 10px" data-i18n="s.display.tabletRowsHint">A landscape tablet keeps the 12 columns and gets more rows (about 8 to 10, from its screen), so a page holds more widgets; upright, it packs 12 across. Widgets below the top 6 rows show only on a tablet: a phone leaves them out without a sign. Update the PhoneDeck app on the tablet first, as an older app squeezes those widgets onto extra rows.</span>
         <label class="check"><input type="checkbox" data-bind="display.phoneCardEdit" id="phoneCardEditOpt"> <span data-i18n="s.display.phoneCardEdit">Resize cards on the phone</span></label>
-        <span class="hint" style="display:block;margin:-4px 0 10px" data-i18n="s.display.phoneCardEditHint">Hold a card on the landscape panel, then drag its corner to resize it. The new size is saved on this computer, so every phone shows it. Off by default, so a stray touch on a wall panel cannot change cards. Update the PhoneBox app on the phone first.</span>
+        <span class="hint" style="display:block;margin:-4px 0 10px" data-i18n="s.display.phoneCardEditHint">Hold a card on the landscape panel, then drag its corner to resize it. The new size is saved on this computer, so every phone shows it. Off by default, so a stray touch on a wall panel cannot change cards. Update the PhoneDeck app on the phone first.</span>
         <div class="field" style="max-width:420px"><label for="weekStart" data-i18n="s.display.weekStart">First day of the week</label>
           <select id="weekStart" data-bind="display.weekStart"><option value="monday" data-i18n="s.display.weekStart.monday">Monday</option><option value="sunday" data-i18n="s.display.weekStart.sunday">Sunday</option><option value="auto" data-i18n="s.display.weekStart.auto">Follow the display language</option></select></div>
           <div class="field" style="max-width:460px">
@@ -1317,7 +1317,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
               <option value="power" data-i18n="s.display.standby.power">Sleep when USB charge is cut</option>
               <option value="data" data-i18n="s.display.standby.data">Sleep when the agent stops answering</option>
             </select>
-            <span class="hint" data-i18n="s.display.standbyHint">When the computer comes back, PhoneBox wakes the phone and opens the panel. A swipe-only lock screen is dismissed automatically. If the phone is protected by a PIN or pattern, you must still unlock it yourself. While standby is on, PhoneBox turns off Android's stay-awake-while-charging setting and restores it when standby is turned off. Standby only acts on the phone named under Phone connection › Phone to use; with no phone chosen it does nothing.</span>
+            <span class="hint" data-i18n="s.display.standbyHint">When the computer comes back, PhoneDeck wakes the phone and opens the panel. A swipe-only lock screen is dismissed automatically. If the phone is protected by a PIN or pattern, you must still unlock it yourself. While standby is on, PhoneDeck turns off Android's stay-awake-while-charging setting and restores it when standby is turned off. Standby only acts on the phone named under Phone connection › Phone to use; with no phone chosen it does nothing.</span>
           </div>
           <div class="field" style="max-width:170px">
             <label data-i18n="s.display.standbyGrace">Standby grace (s)</label>
@@ -1446,16 +1446,16 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <label class="check"><input type="checkbox" data-bind="display.pin"> <span data-i18n="s.kiosk.pin">Pin the panel: Home and Recents stay on it (Android asks once; hold Back and Overview together to unpin)</span></label>
         <label class="check"><input type="checkbox" data-bind="display.homeScreen"> <span data-i18n="s.kiosk.homeScreen">Use the panel as the phone's home screen: it starts after a reboot and Home returns to it (turn off to get your launcher back)</span></label>
         <label class="check"><input type="checkbox" data-bind="display.keepAwake"> <span data-i18n="s.kiosk.keepAwake">Keep the phone awake: turn off Android's screen saver (it starts on the charger) and keep the screen on while plugged in (set over USB)</span></label>
-        <label class="check"><input type="checkbox" data-bind="display.openOnConnect"> <span data-i18n="s.kiosk.openOnConnect">Open PhoneBox when the phone is plugged in: wake the phone and bring the panel to the front whenever it connects over USB (turn off to open it yourself, for a phone you also use for app testing)</span></label>
-        <label class="check"><input type="checkbox" data-bind="display.wakeOnUnlock"> <span data-i18n="s.kiosk.wakeOnUnlock">Wake and unlock: when PhoneBox opens over USB, step over a swipe-only lock screen (a PIN, pattern or password is never passed)</span></label>
-        <label class="check" id="followComputerLockOption" style="display:none"><input type="checkbox" data-bind="display.followComputerLock"> <span data-i18n="s.kiosk.followLock">Follow the computer lock: turn the phone screen off when macOS locks; wake it and open PhoneBox when macOS unlocks (ADB required; unlock phones secured by a PIN or password manually)</span></label>
-        <label class="check" id="followWindowsLockOption" style="display:none"><input type="checkbox" data-bind="windowsSession.follow"> <span data-i18n="s.kiosk.followWindowsLock">Follow the computer lock, sleep and resume: turn the phone screen off when Windows locks or goes to sleep; wake it and open PhoneBox when Windows unlocks or wakes up (ADB required; only the phone chosen in Phone to use; a lock screen with a PIN, pattern or password still asks you)</span></label>
+        <label class="check"><input type="checkbox" data-bind="display.openOnConnect"> <span data-i18n="s.kiosk.openOnConnect">Open PhoneDeck when the phone is plugged in: wake the phone and bring the panel to the front whenever it connects over USB (turn off to open it yourself, for a phone you also use for app testing)</span></label>
+        <label class="check"><input type="checkbox" data-bind="display.wakeOnUnlock"> <span data-i18n="s.kiosk.wakeOnUnlock">Wake and unlock: when PhoneDeck opens over USB, step over a swipe-only lock screen (a PIN, pattern or password is never passed)</span></label>
+        <label class="check" id="followComputerLockOption" style="display:none"><input type="checkbox" data-bind="display.followComputerLock"> <span data-i18n="s.kiosk.followLock">Follow the computer lock: turn the phone screen off when macOS locks; wake it and open PhoneDeck when macOS unlocks (ADB required; unlock phones secured by a PIN or password manually)</span></label>
+        <label class="check" id="followWindowsLockOption" style="display:none"><input type="checkbox" data-bind="windowsSession.follow"> <span data-i18n="s.kiosk.followWindowsLock">Follow the computer lock, sleep and resume: turn the phone screen off when Windows locks or goes to sleep; wake it and open PhoneDeck when Windows unlocks or wakes up (ADB required; only the phone chosen in Phone to use; a lock screen with a PIN, pattern or password still asks you)</span></label>
         <label class="check"><input type="checkbox" data-bind="display.lockPhoneWithShortcut"> <span data-i18n="s.kiosk.lockPhoneWithShortcut">Sleep the phone with the Lock shortcut: also turn the phone screen off whenever the Lock shortcut is run (ADB required)</span></label>
       </div>
 
       <div class="card" data-status="charge.enabled" data-area="device">
         <h3 data-i18n="s.battery.title">Battery care</h3>
-        <p class="hint" style="margin:0 0 12px"><span data-i18n="s.battery.leadHead">A phone that is plugged in all the time wears its battery out. PhoneBox can keep it between two</span>
+        <p class="hint" style="margin:0 0 12px"><span data-i18n="s.battery.leadHead">A phone that is plugged in all the time wears its battery out. PhoneDeck can keep it between two</span>
           <span data-i18n="s.battery.leadMid">levels by switching the phone's power on and off. Phones cannot stop charging by themselves without root, so the power is switched</span>
           <span data-i18n-html="s.battery.leadTail">where it comes from: a <b>smart plug in Home Assistant</b> (the phone on its own charger), or two <b>shortcuts</b>, for example
           <code>uhubctl</code> for a USB hub with switchable ports. Without USB power the panel keeps running over Wi-Fi.</span></p>
@@ -1479,13 +1479,13 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
       <div class="card" data-status="batteries.corsair,batteries.sonix,batteries.vgn,batteries.logitech,batteries.linuxReceivers" data-area="device" id="deviceBatteriesCard">
         <h3 data-i18n="s.devBatteries.title">Device batteries</h3>
         <div id="windowsBatteries">
-          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.corsairHint">Show Corsair wireless headsets, mice and keyboards on the Device batteries widget (off by default). PhoneBox then asks their USB receiver, or the device on its cable, for the battery level and charging state. Nothing is changed on the device, and iCUE keeps working.</p>
+          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.corsairHint">Show Corsair wireless headsets, mice and keyboards on the Device batteries widget (off by default). PhoneDeck then asks their USB receiver, or the device on its cable, for the battery level and charging state. Nothing is changed on the device, and iCUE keeps working.</p>
           <div class="row" style="margin-bottom:12px"><label class="switch"><input type="checkbox" data-bind="batteries.corsair" aria-labelledby="corsairBatteriesLabel"><span></span></label> <span id="corsairBatteriesLabel" data-i18n="s.devBatteries.corsair">Read Corsair device batteries</span></div>
-          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.sonixHint">Show AULA and AJAZZ wireless keyboards on the Device batteries widget (off by default). PhoneBox then asks their 2.4 GHz dongle for the battery level. Nothing is changed on the keyboard, and it answers only while it is switched to 2.4 GHz mode.</p>
+          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.sonixHint">Show AULA and AJAZZ wireless keyboards on the Device batteries widget (off by default). PhoneDeck then asks their 2.4 GHz dongle for the battery level. Nothing is changed on the keyboard, and it answers only while it is switched to 2.4 GHz mode.</p>
           <div class="row"><label class="switch"><input type="checkbox" data-bind="batteries.sonix" aria-labelledby="sonixBatteriesLabel"><span></span></label> <span id="sonixBatteriesLabel" data-i18n="s.devBatteries.sonix">Read AULA and AJAZZ keyboard batteries</span></div>
-          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.vgnHint">Show VGN wireless mice on the Device batteries widget (off by default). PhoneBox then asks their 2.4 GHz dongle for the battery level. Nothing is changed on the mouse, and it answers only while it is switched on.</p>
+          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.vgnHint">Show VGN wireless mice on the Device batteries widget (off by default). PhoneDeck then asks their 2.4 GHz dongle for the battery level. Nothing is changed on the mouse, and it answers only while it is switched on.</p>
           <div class="row"><label class="switch"><input type="checkbox" data-bind="batteries.vgn" aria-labelledby="vgnBatteriesLabel"><span></span></label> <span id="vgnBatteriesLabel" data-i18n="s.devBatteries.vgn">Read VGN device batteries</span></div>
-          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.logitechHint">Show Logitech wireless mice, keyboards and headsets on the Device batteries widget (off by default). PhoneBox then asks their USB receiver, or the device on its cable, for the battery level and charging state. Nothing is changed on the device, and G HUB keeps working.</p>
+          <p class="hint" style="margin:0 0 12px" data-i18n="s.devBatteries.logitechHint">Show Logitech wireless mice, keyboards and headsets on the Device batteries widget (off by default). PhoneDeck then asks their USB receiver, or the device on its cable, for the battery level and charging state. Nothing is changed on the device, and G HUB keeps working.</p>
           <div class="row"><label class="switch"><input type="checkbox" data-bind="batteries.logitech" aria-labelledby="logitechBatteriesLabel"><span></span></label> <span id="logitechBatteriesLabel" data-i18n="s.devBatteries.logitech">Read Logitech device batteries</span></div>
         </div>
         <div id="linuxBatteries" hidden>
@@ -1570,7 +1570,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
 
       <div class="card" data-status="copilot.sessions,copilot.watchWsl" data-area="ai">
         <h3 data-i18n="s.copilot.title">GitHub Copilot sessions</h3>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.copilot.hint">Show GitHub Copilot app and CLI sessions on the AI sessions widget (off by default). PhoneBox reads session metadata only, never prompts or replies. On Windows, watching WSL reads running distributions only. Copilot quotas are configured with the other AI quota providers.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.copilot.hint">Show GitHub Copilot app and CLI sessions on the AI sessions widget (off by default). PhoneDeck reads session metadata only, never prompts or replies. On Windows, watching WSL reads running distributions only. Copilot quotas are configured with the other AI quota providers.</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="copilot.sessions" aria-labelledby="copilotSessionsLabel"><span></span></label> <span id="copilotSessionsLabel" data-i18n="s.copilot.sessions">Show GitHub Copilot sessions on this computer</span></div>
         <label class="check" id="copilotWatchWslOption" hidden><input type="checkbox" data-bind="copilot.watchWsl"> <span data-i18n="s.copilot.watchWsl">Watch GitHub Copilot sessions in running WSL distributions (Windows only; works without the host switch; a stopped distribution is never started)</span></label>
         <label class="check"><input type="checkbox" data-bind="copilot.shareSessionTitles"> <span data-i18n="s.copilot.shareSessionTitles">Show GitHub Copilot session titles on the phone (off by default)</span></label>
@@ -1578,9 +1578,9 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
 
       <div class="card" data-area="device" id="bridgeCard" style="display:none">
         <h3 data-i18n="s.bridge.title">Phone bridge</h3>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.bridge.hint">Share what you copy between this Mac and the paired phone (off by default). The text goes only to your own phone over the PhoneBox link and is not stored. The PhoneBox app has its own Phone bridge switch, and both must be on.</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.bridge.hint">Share what you copy between this Mac and the paired phone (off by default). The text goes only to your own phone over the PhoneDeck link and is not stored. The PhoneDeck app has its own Phone bridge switch, and both must be on.</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="bridge.clipboard" aria-labelledby="bridgeClipboardLabel"><span></span></label> <span id="bridgeClipboardLabel" data-i18n="s.bridge.clipboard">Share the clipboard with the phone (plain text, both ways)</span></div>
-        <p id="bridgeRefused" hidden style="margin:4px 0 8px;font-size:13px;color:var(--warn)" data-i18n="s.bridge.refused">macOS gave PhoneBox no text from the clipboard, so what you copy is not reaching the phone. Allow PhoneBox to paste in System Settings › Privacy &amp; Security.</p>
+        <p id="bridgeRefused" hidden style="margin:4px 0 8px;font-size:13px;color:var(--warn)" data-i18n="s.bridge.refused">macOS gave PhoneDeck no text from the clipboard, so what you copy is not reaching the phone. Allow PhoneDeck to paste in System Settings › Privacy &amp; Security.</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" id="bridgeNotifications" data-bind="bridge.notifications" aria-labelledby="bridgeNotificationsLabel"><span></span></label> <span id="bridgeNotificationsLabel" data-i18n="s.bridge.notifications">Show phone notifications on this Mac (calls, messages and the apps you choose on the phone)</span></div>
         <label class="check"><input type="checkbox" id="bridgeCopyCodes" data-bind="bridge.copyCodes"> <span data-i18n="s.bridge.copyCodes">Copy one-time codes from messages to this Mac's clipboard</span></label>
         <div class="row" style="margin-top:8px"><button class="btn sm" id="bridgeTest" onclick="bridgeTest()" data-i18n="s.bridge.test">Send a test notification</button></div>
@@ -1588,7 +1588,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
 
       <div class="card" data-area="device" id="computerNotificationsCard" style="display:none">
         <h3 data-i18n="s.computerNotifications.title">Computer system notifications</h3>
-        <p class="hint" style="margin:0 0 12px" data-i18n="s.computerNotifications.hint">Mirror the Linux desktop notifications from the applications you choose. The notifications are sent only to your paired phone over the PhoneBox link, shown for the session, and never stored on the phone. Turn on the switch below, then add the applications you want in the allow-list (one app name per line, exact match, case-insensitive).</p>
+        <p class="hint" style="margin:0 0 12px" data-i18n="s.computerNotifications.hint">Mirror the Linux desktop notifications from the applications you choose. The notifications are sent only to your paired phone over the PhoneDeck link, shown for the session, and never stored on the phone. Turn on the switch below, then add the applications you want in the allow-list (one app name per line, exact match, case-insensitive).</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="computerNotifications.enabled" aria-labelledby="computerNotificationsLabel"><span></span></label> <span id="computerNotificationsLabel" data-i18n="s.computerNotifications.enable">Mirror notifications from this computer</span></div>
         <div class="field" style="margin-bottom:12px"><label data-i18n="s.computerNotifications.apps" for="computerNotificationsApps">Allow-list (app names, one per line)</label><textarea id="computerNotificationsApps" data-bind="computerNotifications.apps" data-type="lines" placeholder="Firefox&#10;Thunderbird" spellcheck="false"></textarea></div>
         <div class="row" style="margin-bottom:8px"><label class="check"><input type="checkbox" id="computerNotificationsTitleOnly" data-bind="computerNotifications.titleOnly"> <span data-i18n="s.computerNotifications.titleOnly">Title only (no message body)</span></label></div>
@@ -1606,7 +1606,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
         <p class="hint" style="margin:0 0 12px" data-i18n-html="s.approvals.hint">When Codex or Claude Code asks for permission, the phone shows the request with <b>Allow</b> and <b>Deny</b>. Install the hook for each agent you use; existing hook files are preserved and backed up.</p>
         <label class="check"><input type="checkbox" data-bind="display.confirmHighRiskSecondTap"> <span data-i18n="s.approvals.confirmHighRiskSecondTap">Confirm high-risk Allow with a second tap</span></label>
         <div class="row" style="margin-bottom:8px"><b style="min-width:92px" data-i18n="s.approvals.codex">Codex</b><button class="btn" id="codexHookBtn" data-i18n="s.claude.installHook">Install hook</button><span class="hint" id="codexHookState"></span></div>
-        <p class="hint" id="codexHookTrust" style="display:none;margin:-2px 0 12px 100px" data-i18n-html="s.approvals.codexTrust">Required once: start a new Codex session, then trust the PhoneBox hook in <b>Settings › Hooks</b> (desktop) or <code>/hooks</code> (CLI).</p>
+        <p class="hint" id="codexHookTrust" style="display:none;margin:-2px 0 12px 100px" data-i18n-html="s.approvals.codexTrust">Required once: start a new Codex session, then trust the PhoneDeck hook in <b>Settings › Hooks</b> (desktop) or <code>/hooks</code> (CLI).</p>
         <div id="codexMcp" hidden>
           <label class="check"><input type="checkbox" data-bind="claude.codexQuestions"> <span data-i18n="s.codex.questions">Allow local apps to ask questions via ask_on_phone. Enable phone prompts and save first.</span></label>
           <div id="codexQuestionDetails" hidden>
@@ -1625,7 +1625,7 @@ body.solo #general > h2, body.solo #general > .lead { display: none; }
             </div>
             <p class="hint" data-i18n="s.codex.cli">Install adds phonebox to your Codex CLI profile. Codex reads the key from PHONEBOX_MCP_KEY.</p>
             <div id="codexMcpLaunch" hidden>
-              <p class="hint" data-i18n="s.codex.launch">With the default PhoneBox config, start Codex in a new PowerShell window.</p>
+              <p class="hint" data-i18n="s.codex.launch">With the default PhoneDeck config, start Codex in a new PowerShell window.</p>
               <pre dir="ltr" style="white-space:pre-wrap;overflow-wrap:anywhere;user-select:all">$env:PHONEBOX_MCP_KEY = Get-Content -Raw -LiteralPath "$env:APPDATA\PhoneDeck\codex-mcp.key"
 codex</pre>
             </div>
@@ -1693,7 +1693,7 @@ codex</pre>
         <p class="hint" style="margin:4px 0 0" data-i18n="s.vibe.timeoutReinstall">Changing this takes effect for new prompts; existing prompts use the value when they appeared.</p>
 
         <div class="row" style="margin:14px 0 8px"><b style="min-width:92px">Pi</b><button class="btn" id="piHookBtn" data-i18n="s.claude.installHook">Install hook</button><span class="hint" id="piHookState"></span></div>
-        <p class="hint" style="margin:-2px 0 12px" data-i18n="s.pi.approvalsHint">Every bash, write and edit tool call reaches the phone, a read-only command like pwd included. With no phone, no answer, or PhoneBox closed, the call goes ahead as usual. Install hook writes a small Pi extension into each agent folder it finds; Remove hook deletes it.</p>
+        <p class="hint" style="margin:-2px 0 12px" data-i18n="s.pi.approvalsHint">Every bash, write and edit tool call reaches the phone, a read-only command like pwd included. With no phone, no answer, or PhoneDeck closed, the call goes ahead as usual. Install hook writes a small Pi extension into each agent folder it finds; Remove hook deletes it.</p>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="pi.phoneApprovals" aria-labelledby="piAskOnPhoneLabel"><span></span></label> <span id="piAskOnPhoneLabel" data-i18n="s.pi.askOnPhone">Ask on the phone for Pi</span></div>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="gentleShell.phoneApprovals" aria-labelledby="gentleShellAskOnPhoneLabel"><span></span></label> <span id="gentleShellAskOnPhoneLabel" data-i18n="s.gentleShell.askOnPhone">Ask on the phone for Gentle Shell</span></div>
       </div>
@@ -1721,15 +1721,15 @@ codex</pre>
             <label class="check"><input type="checkbox" id="cb_kilo"> Kilo</label>
           </div>
           <span class="hint" data-i18n="s.quotas.sharedHint">Clock, AI quotas and CodexBar widgets follow this list unless a widget has its own Providers list. The Quota ring picker offers only these (plus Cursor), and a ring keeps the provider it already shows.</span>
-          <span class="hint" data-i18n="s.quotas.copilotHint">Copilot is off by default. Sign in with gh auth login. PhoneBox sends that token only to api.github.com, at most every 5 minutes and only when Copilot is checked here and an enabled page shows its quotas.</span>
-          <span class="hint" data-i18n="s.quotas.grokHint">Grok uses the Grok CLI sign-in on this computer (grok login). PhoneBox reads that token without refreshing it, and asks Grok only while an enabled page shows Grok quotas.</span>
-          <span class="hint" data-i18n="s.quotas.vibeHint">Mistral Vibe uses the Vibe CLI sign-in on this computer (vibe --setup or MISTRAL_API_KEY). PhoneBox reads that key without refreshing it, and asks api.mistral.ai only while an enabled page shows Vibe quotas.</span>
-          <span class="hint" data-i18n="s.quotas.clineHint">Cline (off by default) uses the sign-in of the Cline CLI on this computer (cline auth). PhoneBox reads that token without refreshing it, and asks api.cline.bot only while an enabled page shows Cline quotas.</span>
-          <span class="hint" data-i18n="s.quotas.ollamaHint">Ollama (off by default) needs an API key: create one at ollama.com/settings/keys and paste it below, or set the OLLAMA_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneBox asks ollama.com only while an enabled page shows Ollama quotas, and never sends the key to the phone or the log.</span>
-          <span class="hint" data-i18n="s.quotas.zaiHint">Z.ai (off by default) needs an API key: create one at z.ai and paste it below, or set the ZAI_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneBox asks api.z.ai only while an enabled page shows Z.ai quotas, and never sends the key to the phone or the log.</span>
-          <span class="hint" data-i18n="s.quotas.minimaxHint">MiniMax (off by default) needs a Token Plan subscription key (a pay-as-you-go API key is refused): create one at platform.minimax.io and paste it below, or set the MINIMAX_API_KEY environment variable (MINIMAX_CN_API_KEY for the China site). The key is write-only: this page never shows it again. PhoneBox asks minimax.io (minimaxi.com for a China key) only while an enabled page shows MiniMax quotas, and never sends the key to the phone or the log.</span>
-          <span class="hint" data-i18n="s.quotas.opencodeGoHint">OpenCode Go (off by default) needs the API key of your plan: paste it below, or set the OPENCODE_GO_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneBox asks opencode.ai only while an enabled page shows OpenCode Go quotas, and never sends the key to the phone or the log.</span>
-          <span class="hint" data-i18n="s.quotas.kimiHint">Kimi for Coding (off by default) needs a Kimi Code API key: paste it below, or set the KIMI_CODE_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneBox asks api.kimi.com only while an enabled page shows Kimi quotas, and never sends the key to the phone or the log.</span>
+          <span class="hint" data-i18n="s.quotas.copilotHint">Copilot is off by default. Sign in with gh auth login. PhoneDeck sends that token only to api.github.com, at most every 5 minutes and only when Copilot is checked here and an enabled page shows its quotas.</span>
+          <span class="hint" data-i18n="s.quotas.grokHint">Grok uses the Grok CLI sign-in on this computer (grok login). PhoneDeck reads that token without refreshing it, and asks Grok only while an enabled page shows Grok quotas.</span>
+          <span class="hint" data-i18n="s.quotas.vibeHint">Mistral Vibe uses the Vibe CLI sign-in on this computer (vibe --setup or MISTRAL_API_KEY). PhoneDeck reads that key without refreshing it, and asks api.mistral.ai only while an enabled page shows Vibe quotas.</span>
+          <span class="hint" data-i18n="s.quotas.clineHint">Cline (off by default) uses the sign-in of the Cline CLI on this computer (cline auth). PhoneDeck reads that token without refreshing it, and asks api.cline.bot only while an enabled page shows Cline quotas.</span>
+          <span class="hint" data-i18n="s.quotas.ollamaHint">Ollama (off by default) needs an API key: create one at ollama.com/settings/keys and paste it below, or set the OLLAMA_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneDeck asks ollama.com only while an enabled page shows Ollama quotas, and never sends the key to the phone or the log.</span>
+          <span class="hint" data-i18n="s.quotas.zaiHint">Z.ai (off by default) needs an API key: create one at z.ai and paste it below, or set the ZAI_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneDeck asks api.z.ai only while an enabled page shows Z.ai quotas, and never sends the key to the phone or the log.</span>
+          <span class="hint" data-i18n="s.quotas.minimaxHint">MiniMax (off by default) needs a Token Plan subscription key (a pay-as-you-go API key is refused): create one at platform.minimax.io and paste it below, or set the MINIMAX_API_KEY environment variable (MINIMAX_CN_API_KEY for the China site). The key is write-only: this page never shows it again. PhoneDeck asks minimax.io (minimaxi.com for a China key) only while an enabled page shows MiniMax quotas, and never sends the key to the phone or the log.</span>
+          <span class="hint" data-i18n="s.quotas.opencodeGoHint">OpenCode Go (off by default) needs the API key of your plan: paste it below, or set the OPENCODE_GO_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneDeck asks opencode.ai only while an enabled page shows OpenCode Go quotas, and never sends the key to the phone or the log.</span>
+          <span class="hint" data-i18n="s.quotas.kimiHint">Kimi for Coding (off by default) needs a Kimi Code API key: paste it below, or set the KIMI_CODE_API_KEY environment variable. The key is write-only: this page never shows it again. PhoneDeck asks api.kimi.com only while an enabled page shows Kimi quotas, and never sends the key to the phone or the log.</span>
         </div>
         <div class="grid2" style="margin-top:8px">
           <div class="field"><label for="ollamaKey" data-i18n="s.quotas.ollamaKey">Ollama API key</label><input id="ollamaKey" type="password" autocomplete="new-password" spellcheck="false">
@@ -1745,7 +1745,7 @@ codex</pre>
         </div>
         <div class="field" style="margin-top:10px">
           <label data-i18n="s.quotas.accountsTitle">Other accounts</label>
-          <span class="hint" data-i18n="s.quotas.accountsHint">Z.ai, Ollama and MiniMax can have more than one account. Each one gets a card of its own on the AI quotas widget, next to the card of the provider's own key. The keys are write-only: this page never shows them again, and PhoneBox asks a provider only while an enabled page shows its quotas.</span>
+          <span class="hint" data-i18n="s.quotas.accountsHint">Z.ai, Ollama and MiniMax can have more than one account. Each one gets a card of its own on the AI quotas widget, next to the card of the provider's own key. The keys are write-only: this page never shows them again, and PhoneDeck asks a provider only while an enabled page shows its quotas.</span>
           <span class="hint" data-i18n="s.quotas.accountsMoreHint">OpenCode Go and Kimi for Coding are added with their API keys; Cline with its data folder (the one holding settings/providers.json) or its providers.json; Command Code with its app-state.json or the folder that holds it.</span>
           <div id="quotaAccountList"></div>
           <button class="btn sm" id="quotaAccountAdd" data-i18n="s.quotas.addAccount">＋ Add an account</button>
@@ -1769,7 +1769,7 @@ codex</pre>
       <div class="card" data-area="system">
         <h3 data-i18n="s.conn.title">Phone connection</h3>
         <div id="usbUntrusted" role="group" aria-labelledby="usbUntrustedHint" hidden style="margin:0 0 12px">
-          <p class="hint" id="usbUntrustedHint" style="margin:0 0 6px;color:var(--warn)" data-i18n="s.conn.untrustedHint">PhoneBox leaves a phone plugged in over USB alone until you trust it here, so a phone someone else plugs in gets nothing. Trust only your own phone.</p>
+          <p class="hint" id="usbUntrustedHint" style="margin:0 0 6px;color:var(--warn)" data-i18n="s.conn.untrustedHint">PhoneDeck leaves a phone plugged in over USB alone until you trust it here, so a phone someone else plugs in gets nothing. Trust only your own phone.</p>
           <div id="usbUntrustedList"></div>
         </div>
         <div class="grid2">
@@ -8913,7 +8913,7 @@ async function loadInfo() {
     $('adbUnauthorized').replaceChildren(...(i.unauthorized?.length ? [icon('warn', 'm'), t('s.conn.unauthorized', { serials: i.unauthorized.join(', ') })] : []));
     $('webviewProblem').hidden = !i.webviewProblem;
     $('webviewProblem').replaceChildren(...(i.webviewProblem ? [icon('warn', 'm'), i.webviewProblem] : []));
-    if (i.appMissing?.length) $('appMissingText').textContent = tcv('{names} has no PhoneBox app yet', { names: i.appMissing.join(', ') });
+    if (i.appMissing?.length) $('appMissingText').textContent = tcv('{names} has no PhoneDeck app yet', { names: i.appMissing.join(', ') });
     const sel = $('serial');
     const cur = cfg.deviceSerial || '';
     // one entry per phone, with its name (the name set on the phone, else its model): an agent without the list gets one per serial
@@ -10442,7 +10442,7 @@ loadBrowsers();
 loadPlugins(false); // the page reads the catalog itself while it loads
 $('modal').onclick = (e) => { if (e.target.id === 'modal') closeModal(); };
 const whTry = (fn, ok) => async () => { try { await fn(); toast(tc(ok)); loadPushed(); } catch (e) { toast(e.message, true); } };
-$('whNotify').onclick = whTry(() => postJson('/api/notify', { title: 'PhoneBox', text: tc('Hello from the settings page'), level: 'ok' }), 'Sent — look at the phone');
+$('whNotify').onclick = whTry(() => postJson('/api/notify', { title: 'PhoneDeck', text: tc('Hello from the settings page'), level: 'ok' }), 'Sent — look at the phone');
 $('whPush').onclick = whTry(() => postJson('/api/push/demo', { value: Math.round(Math.random() * 100), unit: '%', sub: tc('sent ') + new Date().toLocaleTimeString() }), 'Pushed "demo"');
 $('whRefresh').onclick = whTry(() => postJson('/api/refresh'), 'The panel refreshes');
 $('whReload').onclick = whTry(() => postJson('/api/refresh?reload=1'), 'The panel reloads');

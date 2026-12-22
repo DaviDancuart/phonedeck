@@ -3,7 +3,7 @@
 window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData || {}, {
   "en": {
     "strings": {
-      "s.guide.title": "Set up PhoneBox",
+      "s.guide.title": "Set up PhoneDeck",
       "s.guide.lead": "Three short steps get your phone showing your pages. You can skip any of them, and nothing is deleted.",
       "s.guide.row": "Setup guide",
       "s.guide.skip": "Skip",
@@ -15,7 +15,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "No phone seen over USB yet.",
       "s.guide.usbSeen": "Phone found. Waiting for the panel to open.",
       "s.guide.usbAllow": "The phone is waiting: tap Allow on its USB debugging question.",
-      "s.guide.appMissing": "The phone has no PhoneBox app yet.",
+      "s.guide.appMissing": "The phone has no PhoneDeck app yet.",
       "s.guide.installing": "Installing the phone app. Allow it on the phone if it asks.",
       "s.guide.usbSteps": "On the phone: tap Build number seven times in Settings › About phone, turn on USB debugging in Developer options, then plug it in with a data cable and tap Allow. Xiaomi, Redmi and POCO phones need two more switches and a restart (see SETUP.md).",
       "s.guide.wifiText": "Install the app on the phone from the first QR code, then scan the second one (or use Paste a pairing link in the app). Wi-Fi pairing has to be on first.",
@@ -45,7 +45,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "tr": {
     "strings": {
-      "s.guide.title": "PhoneBox kurulumu",
+      "s.guide.title": "PhoneDeck kurulumu",
       "s.guide.lead": "Üç kısa adımda telefonunuz sayfalarınızı göstermeye başlar. İstediğiniz adımı atlayabilirsiniz; hiçbir şey silinmez.",
       "s.guide.row": "Kurulum rehberi",
       "s.guide.skip": "Atla",
@@ -57,7 +57,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "USB üzerinden henüz telefon görülmedi.",
       "s.guide.usbSeen": "Telefon bulundu. Panelin açılması bekleniyor.",
       "s.guide.usbAllow": "Telefon sizi bekliyor: USB hata ayıklama sorusunda İzin ver'e dokunun.",
-      "s.guide.appMissing": "Telefonda henüz PhoneBox uygulaması yok.",
+      "s.guide.appMissing": "Telefonda henüz PhoneDeck uygulaması yok.",
       "s.guide.installing": "Telefon uygulaması yükleniyor. Telefon sorarsa izin verin.",
       "s.guide.usbSteps": "Telefonda: Ayarlar › Telefon hakkında bölümünde Derleme numarasına yedi kez dokunun, Geliştirici seçenekleri'nde USB hata ayıklamayı açın, sonra veri kablosuyla takıp İzin ver'e dokunun. Xiaomi, Redmi ve POCO telefonlarda iki anahtar daha ve bir yeniden başlatma gerekir (SETUP.md'ye bakın).",
       "s.guide.wifiText": "Uygulamayı telefona ilk QR koduyla yükleyin, sonra ikincisini tarayın (ya da uygulamada eşleştirme bağlantısını yapıştırın). Önce Wi-Fi eşleştirmesi açık olmalıdır.",
@@ -87,7 +87,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "de": {
     "strings": {
-      "s.guide.title": "PhoneBox einrichten",
+      "s.guide.title": "PhoneDeck einrichten",
       "s.guide.lead": "In drei kurzen Schritten zeigt Ihr Telefon Ihre Seiten an. Sie können jeden Schritt überspringen, und nichts wird gelöscht.",
       "s.guide.row": "Einrichtungsassistent",
       "s.guide.skip": "Überspringen",
@@ -99,7 +99,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Über USB wurde noch kein Telefon gesehen.",
       "s.guide.usbSeen": "Telefon gefunden. Warten, bis sich das Panel öffnet.",
       "s.guide.usbAllow": "Das Telefon wartet: Tippen Sie bei der Frage zum USB-Debugging auf Zulassen.",
-      "s.guide.appMissing": "Auf dem Telefon ist noch keine PhoneBox-App.",
+      "s.guide.appMissing": "Auf dem Telefon ist noch keine PhoneDeck-App.",
       "s.guide.installing": "Die Telefon-App wird installiert. Erlauben Sie es auf dem Telefon, falls es fragt.",
       "s.guide.usbSteps": "Auf dem Telefon: Tippen Sie unter Einstellungen › Über das Telefon siebenmal auf die Build-Nummer, schalten Sie in den Entwickleroptionen das USB-Debugging ein, verbinden Sie es dann mit einem Datenkabel und tippen Sie auf Zulassen. Xiaomi-, Redmi- und POCO-Telefone brauchen zwei weitere Schalter und einen Neustart (siehe SETUP.md).",
       "s.guide.wifiText": "Installieren Sie die App mit dem ersten QR-Code auf dem Telefon und scannen Sie dann den zweiten (oder nutzen Sie in der App „Kopplungslink einfügen“). Die WLAN-Kopplung muss zuerst eingeschaltet sein.",
@@ -129,7 +129,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "fr": {
     "strings": {
-      "s.guide.title": "Configurer PhoneBox",
+      "s.guide.title": "Configurer PhoneDeck",
       "s.guide.lead": "Trois courtes étapes suffisent pour que votre téléphone affiche vos pages. Vous pouvez ignorer n'importe laquelle d'entre elles, et rien n'est supprimé.",
       "s.guide.row": "Guide de configuration",
       "s.guide.skip": "Ignorer",
@@ -141,7 +141,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Aucun téléphone vu en USB pour le moment.",
       "s.guide.usbSeen": "Téléphone trouvé. En attente de l'ouverture du panneau.",
       "s.guide.usbAllow": "Le téléphone attend : touchez Autoriser à la question sur le débogage USB.",
-      "s.guide.appMissing": "Le téléphone n'a pas encore l'application PhoneBox.",
+      "s.guide.appMissing": "Le téléphone n'a pas encore l'application PhoneDeck.",
       "s.guide.installing": "Installation de l'application sur le téléphone. Autorisez-la sur le téléphone s'il le demande.",
       "s.guide.usbSteps": "Sur le téléphone : touchez sept fois Numéro de build dans Paramètres › À propos du téléphone, activez le débogage USB dans les Options pour les développeurs, puis branchez-le avec un câble de données et touchez Autoriser. Les téléphones Xiaomi, Redmi et POCO demandent deux réglages de plus et un redémarrage (voir SETUP.md).",
       "s.guide.wifiText": "Installez l'application sur le téléphone avec le premier QR code, puis scannez le second (ou utilisez « Coller un lien d'appairage » dans l'application). Le jumelage Wi-Fi doit d'abord être activé.",
@@ -171,7 +171,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "es": {
     "strings": {
-      "s.guide.title": "Configurar PhoneBox",
+      "s.guide.title": "Configurar PhoneDeck",
       "s.guide.lead": "Tres pasos breves y tu teléfono muestra tus páginas. Puedes omitir cualquiera, y no se borra nada.",
       "s.guide.row": "Guía de configuración",
       "s.guide.skip": "Omitir",
@@ -183,7 +183,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Aún no se ha visto ningún teléfono por USB.",
       "s.guide.usbSeen": "Teléfono encontrado. Esperando a que se abra el panel.",
       "s.guide.usbAllow": "El teléfono espera: toca Permitir en su pregunta sobre la depuración USB.",
-      "s.guide.appMissing": "El teléfono aún no tiene la app de PhoneBox.",
+      "s.guide.appMissing": "El teléfono aún no tiene la app de PhoneDeck.",
       "s.guide.installing": "Instalando la app en el teléfono. Permítelo en el teléfono si lo pide.",
       "s.guide.usbSteps": "En el teléfono: toca siete veces Número de compilación en Ajustes › Acerca del teléfono, activa la depuración USB en Opciones de desarrollador, luego conéctalo con un cable de datos y toca Permitir. Los teléfonos Xiaomi, Redmi y POCO necesitan dos interruptores más y un reinicio (consulta SETUP.md).",
       "s.guide.wifiText": "Instala la app en el teléfono con el primer código QR y escanea después el segundo (o usa Pegar enlace de emparejamiento en la app). Primero hay que activar el emparejamiento por Wi-Fi.",
@@ -213,7 +213,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "it": {
     "strings": {
-      "s.guide.title": "Configura PhoneBox",
+      "s.guide.title": "Configura PhoneDeck",
       "s.guide.lead": "Tre brevi passaggi e il telefono mostra le tue pagine. Puoi saltarne qualcuno e non viene eliminato nulla.",
       "s.guide.row": "Guida alla configurazione",
       "s.guide.skip": "Salta",
@@ -225,7 +225,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Nessun telefono rilevato via USB finora.",
       "s.guide.usbSeen": "Telefono trovato. In attesa che il pannello si apra.",
       "s.guide.usbAllow": "Il telefono è in attesa: tocca Consenti alla domanda sul debug USB.",
-      "s.guide.appMissing": "Il telefono non ha ancora l'app PhoneBox.",
+      "s.guide.appMissing": "Il telefono non ha ancora l'app PhoneDeck.",
       "s.guide.installing": "Installazione dell'app sul telefono. Consentila sul telefono se lo chiede.",
       "s.guide.usbSteps": "Sul telefono: tocca sette volte Numero build in Impostazioni › Informazioni sul telefono, attiva il debug USB in Opzioni sviluppatore, poi collegalo con un cavo dati e tocca Consenti. I telefoni Xiaomi, Redmi e POCO richiedono altri due interruttori e un riavvio (vedi SETUP.md).",
       "s.guide.wifiText": "Installa l'app sul telefono con il primo codice QR, poi inquadra il secondo (o usa Incolla link di associazione nell'app). L'associazione Wi-Fi deve essere attiva prima.",
@@ -255,7 +255,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pt": {
     "strings": {
-      "s.guide.title": "Configurar o PhoneBox",
+      "s.guide.title": "Configurar o PhoneDeck",
       "s.guide.lead": "Três passos curtos e o seu telefone mostra as suas páginas. Pode saltar qualquer um e não se apaga nada.",
       "s.guide.row": "Guia de configuração",
       "s.guide.skip": "Saltar",
@@ -267,7 +267,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Ainda não foi visto nenhum telefone por USB.",
       "s.guide.usbSeen": "Telefone encontrado. A aguardar que o painel abra.",
       "s.guide.usbAllow": "O telefone está à espera: toque em Permitir na pergunta sobre a depuração USB.",
-      "s.guide.appMissing": "O telefone ainda não tem a app PhoneBox.",
+      "s.guide.appMissing": "O telefone ainda não tem a app PhoneDeck.",
       "s.guide.installing": "A instalar a app no telefone. Permita no telefone, se perguntar.",
       "s.guide.usbSteps": "No telefone: toque sete vezes em Número da compilação em Definições › Acerca do telefone, ative a depuração USB em Opções do programador, ligue-o depois com um cabo de dados e toque em Permitir. Os telefones Xiaomi, Redmi e POCO precisam de mais dois interruptores e de um reinício (veja SETUP.md).",
       "s.guide.wifiText": "Instale a app no telefone com o primeiro código QR e leia depois o segundo (ou use Colar ligação de emparelhamento na app). O emparelhamento por Wi-Fi tem de estar ativo primeiro.",
@@ -297,7 +297,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pt-BR": {
     "strings": {
-      "s.guide.title": "Configurar o PhoneBox",
+      "s.guide.title": "Configurar o PhoneDeck",
       "s.guide.lead": "Três passos rápidos e o seu telefone mostra as suas páginas. Você pode pular qualquer um, e nada é apagado.",
       "s.guide.row": "Guia de configuração",
       "s.guide.skip": "Pular",
@@ -309,7 +309,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Nenhum telefone foi visto por USB ainda.",
       "s.guide.usbSeen": "Telefone encontrado. Aguardando o painel abrir.",
       "s.guide.usbAllow": "O telefone está esperando: toque em Permitir na pergunta sobre a depuração USB.",
-      "s.guide.appMissing": "O telefone ainda não tem o app PhoneBox.",
+      "s.guide.appMissing": "O telefone ainda não tem o app PhoneDeck.",
       "s.guide.installing": "Instalando o app no telefone. Permita no telefone, se ele perguntar.",
       "s.guide.usbSteps": "No telefone: toque sete vezes em Número da versão em Configurações › Sobre o telefone, ative a depuração USB em Opções do desenvolvedor, depois conecte-o com um cabo de dados e toque em Permitir. Telefones Xiaomi, Redmi e POCO precisam de mais duas chaves e de uma reinicialização (veja SETUP.md).",
       "s.guide.wifiText": "Instale o app no telefone com o primeiro QR code e depois leia o segundo (ou use Colar link de pareamento no app). O pareamento por Wi-Fi precisa estar ativado primeiro.",
@@ -339,7 +339,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ro": {
     "strings": {
-      "s.guide.title": "Configurează PhoneBox",
+      "s.guide.title": "Configurează PhoneDeck",
       "s.guide.lead": "În trei pași scurți telefonul tău îți arată paginile. Poți sări peste oricare, iar nimic nu se șterge.",
       "s.guide.row": "Ghid de configurare",
       "s.guide.skip": "Omite",
@@ -351,7 +351,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Încă nu s-a văzut niciun telefon prin USB.",
       "s.guide.usbSeen": "Telefon găsit. Se așteaptă deschiderea panoului.",
       "s.guide.usbAllow": "Telefonul așteaptă: atinge Permite la întrebarea despre depanarea USB.",
-      "s.guide.appMissing": "Telefonul nu are încă aplicația PhoneBox.",
+      "s.guide.appMissing": "Telefonul nu are încă aplicația PhoneDeck.",
       "s.guide.installing": "Se instalează aplicația pe telefon. Permite pe telefon, dacă întreabă.",
       "s.guide.usbSteps": "Pe telefon: atinge de șapte ori Număr de build în Setări › Despre telefon, activează depanarea USB în Opțiuni dezvoltator, apoi conectează-l cu un cablu de date și atinge Permite. Telefoanele Xiaomi, Redmi și POCO au nevoie de încă două comutatoare și de o repornire (vezi SETUP.md).",
       "s.guide.wifiText": "Instalează aplicația pe telefon cu primul cod QR, apoi scanează-l pe al doilea (sau folosește Lipește linkul de asociere în aplicație). Asocierea prin Wi-Fi trebuie pornită mai întâi.",
@@ -381,7 +381,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "nl": {
     "strings": {
-      "s.guide.title": "PhoneBox instellen",
+      "s.guide.title": "PhoneDeck instellen",
       "s.guide.lead": "In drie korte stappen toont je telefoon je pagina's. Je kunt elke stap overslaan en er wordt niets verwijderd.",
       "s.guide.row": "Installatiegids",
       "s.guide.skip": "Overslaan",
@@ -393,7 +393,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Er is nog geen telefoon gezien via USB.",
       "s.guide.usbSeen": "Telefoon gevonden. Wachten tot het paneel opent.",
       "s.guide.usbAllow": "De telefoon wacht: tik op Toestaan bij de vraag over USB-foutopsporing.",
-      "s.guide.appMissing": "De telefoon heeft de PhoneBox-app nog niet.",
+      "s.guide.appMissing": "De telefoon heeft de PhoneDeck-app nog niet.",
       "s.guide.installing": "De telefoon-app wordt geïnstalleerd. Sta het toe op de telefoon als daarom wordt gevraagd.",
       "s.guide.usbSteps": "Op de telefoon: tik zeven keer op Buildnummer in Instellingen › Over de telefoon, zet USB-foutopsporing aan bij Ontwikkelaarsopties, sluit hem aan met een datakabel en tik op Toestaan. Xiaomi-, Redmi- en POCO-telefoons hebben nog twee schakelaars en een herstart nodig (zie SETUP.md).",
       "s.guide.wifiText": "Installeer de app op de telefoon met de eerste QR-code en scan daarna de tweede (of gebruik Koppellink plakken in de app). Wi-Fi-koppelen moet eerst aanstaan.",
@@ -423,7 +423,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pl": {
     "strings": {
-      "s.guide.title": "Konfiguracja PhoneBox",
+      "s.guide.title": "Konfiguracja PhoneDeck",
       "s.guide.lead": "Trzy krótkie kroki i telefon pokazuje Twoje strony. Każdy krok możesz pominąć, a nic nie zostanie usunięte.",
       "s.guide.row": "Kreator konfiguracji",
       "s.guide.skip": "Pomiń",
@@ -435,7 +435,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Przez USB nie widziano jeszcze żadnego telefonu.",
       "s.guide.usbSeen": "Znaleziono telefon. Czekam na otwarcie panelu.",
       "s.guide.usbAllow": "Telefon czeka: dotknij Zezwól przy pytaniu o debugowanie USB.",
-      "s.guide.appMissing": "Telefon nie ma jeszcze aplikacji PhoneBox.",
+      "s.guide.appMissing": "Telefon nie ma jeszcze aplikacji PhoneDeck.",
       "s.guide.installing": "Instaluję aplikację na telefonie. Jeśli telefon zapyta, zezwól.",
       "s.guide.usbSteps": "Na telefonie: dotknij siedem razy Numer kompilacji w Ustawienia › Informacje o telefonie, włącz debugowanie USB w Opcjach programisty, potem podłącz go kablem do przesyłu danych i dotknij Zezwól. Telefony Xiaomi, Redmi i POCO wymagają jeszcze dwóch przełączników i restartu (zobacz SETUP.md).",
       "s.guide.wifiText": "Zainstaluj aplikację na telefonie z pierwszego kodu QR, potem zeskanuj drugi (albo użyj w aplikacji opcji Wklej link parowania). Najpierw musi być włączone parowanie przez Wi-Fi.",
@@ -465,7 +465,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ru": {
     "strings": {
-      "s.guide.title": "Настройка PhoneBox",
+      "s.guide.title": "Настройка PhoneDeck",
       "s.guide.lead": "Три коротких шага, и телефон покажет ваши страницы. Любой шаг можно пропустить, ничего не удаляется.",
       "s.guide.row": "Мастер настройки",
       "s.guide.skip": "Пропустить",
@@ -477,7 +477,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Телефон по USB пока не виден.",
       "s.guide.usbSeen": "Телефон найден. Ждём открытия панели.",
       "s.guide.usbAllow": "Телефон ждёт: нажмите «Разрешить» в вопросе об отладке по USB.",
-      "s.guide.appMissing": "На телефоне ещё нет приложения PhoneBox.",
+      "s.guide.appMissing": "На телефоне ещё нет приложения PhoneDeck.",
       "s.guide.installing": "Устанавливаем приложение на телефон. Если телефон спросит, разрешите.",
       "s.guide.usbSteps": "На телефоне: семь раз нажмите «Номер сборки» в Настройки › О телефоне, включите отладку по USB в параметрах разработчика, затем подключите телефон кабелем для передачи данных и нажмите «Разрешить». Телефонам Xiaomi, Redmi и POCO нужны ещё два переключателя и перезагрузка (см. SETUP.md).",
       "s.guide.wifiText": "Установите приложение на телефон по первому QR-коду, затем отсканируйте второй (или вставьте ссылку для привязки в приложении). Сначала должна быть включена привязка по Wi-Fi.",
@@ -507,7 +507,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "el": {
     "strings": {
-      "s.guide.title": "Ρύθμιση του PhoneBox",
+      "s.guide.title": "Ρύθμιση του PhoneDeck",
       "s.guide.lead": "Με τρία σύντομα βήματα το τηλέφωνό σας δείχνει τις σελίδες σας. Μπορείτε να παραλείψετε όποιο θέλετε και τίποτα δεν διαγράφεται.",
       "s.guide.row": "Οδηγός ρύθμισης",
       "s.guide.skip": "Παράλειψη",
@@ -519,7 +519,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Δεν έχει εντοπιστεί ακόμη τηλέφωνο μέσω USB.",
       "s.guide.usbSeen": "Βρέθηκε τηλέφωνο. Αναμονή για το άνοιγμα του πάνελ.",
       "s.guide.usbAllow": "Το τηλέφωνο περιμένει: πατήστε Να επιτρέπεται στην ερώτηση για τον εντοπισμό σφαλμάτων USB.",
-      "s.guide.appMissing": "Το τηλέφωνο δεν έχει ακόμη την εφαρμογή PhoneBox.",
+      "s.guide.appMissing": "Το τηλέφωνο δεν έχει ακόμη την εφαρμογή PhoneDeck.",
       "s.guide.installing": "Γίνεται εγκατάσταση της εφαρμογής στο τηλέφωνο. Επιτρέψτε την στο τηλέφωνο αν ρωτήσει.",
       "s.guide.usbSteps": "Στο τηλέφωνο: πατήστε επτά φορές τον Αριθμό έκδοσης στις Ρυθμίσεις › Πληροφορίες τηλεφώνου, ενεργοποιήστε τον εντοπισμό σφαλμάτων USB στις Επιλογές προγραμματιστή, μετά συνδέστε το με καλώδιο δεδομένων και πατήστε Να επιτρέπεται. Τα τηλέφωνα Xiaomi, Redmi και POCO χρειάζονται δύο ακόμη διακόπτες και επανεκκίνηση (δείτε το SETUP.md).",
       "s.guide.wifiText": "Εγκαταστήστε την εφαρμογή στο τηλέφωνο από τον πρώτο κωδικό QR και σαρώστε μετά τον δεύτερο (ή χρησιμοποιήστε την επικόλληση συνδέσμου σύζευξης στην εφαρμογή). Πρώτα πρέπει να είναι ενεργή η σύζευξη μέσω Wi-Fi.",
@@ -549,7 +549,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "vi": {
     "strings": {
-      "s.guide.title": "Thiết lập PhoneBox",
+      "s.guide.title": "Thiết lập PhoneDeck",
       "s.guide.lead": "Ba bước ngắn là điện thoại của bạn hiển thị các trang. Bạn có thể bỏ qua bất kỳ bước nào và không có gì bị xóa.",
       "s.guide.row": "Hướng dẫn thiết lập",
       "s.guide.skip": "Bỏ qua",
@@ -561,7 +561,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Chưa thấy điện thoại nào qua USB.",
       "s.guide.usbSeen": "Đã tìm thấy điện thoại. Đang chờ bảng điều khiển mở.",
       "s.guide.usbAllow": "Điện thoại đang chờ: nhấn Cho phép ở câu hỏi về gỡ lỗi USB.",
-      "s.guide.appMissing": "Điện thoại chưa có ứng dụng PhoneBox.",
+      "s.guide.appMissing": "Điện thoại chưa có ứng dụng PhoneDeck.",
       "s.guide.installing": "Đang cài ứng dụng điện thoại. Hãy cho phép trên điện thoại nếu được hỏi.",
       "s.guide.usbSteps": "Trên điện thoại: nhấn bảy lần vào Số hiệu bản dựng trong Cài đặt › Giới thiệu điện thoại, bật gỡ lỗi USB trong Tùy chọn nhà phát triển, rồi cắm bằng cáp dữ liệu và nhấn Cho phép. Điện thoại Xiaomi, Redmi và POCO cần thêm hai công tắc và một lần khởi động lại (xem SETUP.md).",
       "s.guide.wifiText": "Cài ứng dụng lên điện thoại bằng mã QR đầu tiên, rồi quét mã thứ hai (hoặc dùng Dán liên kết ghép nối trong ứng dụng). Cần bật ghép nối qua Wi-Fi trước.",
@@ -591,7 +591,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "zh": {
     "strings": {
-      "s.guide.title": "设置 PhoneBox",
+      "s.guide.title": "设置 PhoneDeck",
       "s.guide.lead": "三个简短步骤，让手机显示你的页面。任何一步都可以跳过，也不会删除任何内容。",
       "s.guide.row": "设置向导",
       "s.guide.skip": "跳过",
@@ -603,7 +603,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "尚未通过 USB 发现手机。",
       "s.guide.usbSeen": "已找到手机。正在等待面板打开。",
       "s.guide.usbAllow": "手机在等你：请在 USB 调试提示上点按“允许”。",
-      "s.guide.appMissing": "手机上还没有 PhoneBox 应用。",
+      "s.guide.appMissing": "手机上还没有 PhoneDeck 应用。",
       "s.guide.installing": "正在安装手机应用。如果手机询问，请允许。",
       "s.guide.usbSteps": "在手机上：在“设置 › 关于手机”中连续点按七次“版本号”，在“开发者选项”中打开 USB 调试，然后用数据线连接并点按“允许”。小米、红米和 POCO 手机还需要再打开两个开关并重启（见 SETUP.md）。",
       "s.guide.wifiText": "用第一个二维码在手机上安装应用，然后扫描第二个（或在应用中使用“粘贴配对链接”）。需要先开启 Wi-Fi 配对。",
@@ -633,7 +633,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ja": {
     "strings": {
-      "s.guide.title": "PhoneBox のセットアップ",
+      "s.guide.title": "PhoneDeck のセットアップ",
       "s.guide.lead": "3 つの短い手順で、スマートフォンにページが表示されます。どの手順もスキップでき、何も削除されません。",
       "s.guide.row": "セットアップガイド",
       "s.guide.skip": "スキップ",
@@ -645,7 +645,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "USB ではまだスマートフォンが見つかっていません。",
       "s.guide.usbSeen": "スマートフォンが見つかりました。パネルが開くのを待っています。",
       "s.guide.usbAllow": "スマートフォンが待っています。USB デバッグの確認で「許可」をタップしてください。",
-      "s.guide.appMissing": "スマートフォンにはまだ PhoneBox アプリがありません。",
+      "s.guide.appMissing": "スマートフォンにはまだ PhoneDeck アプリがありません。",
       "s.guide.installing": "スマートフォンにアプリをインストールしています。確認された場合は許可してください。",
       "s.guide.usbSteps": "スマートフォンで、「設定 › デバイス情報」の「ビルド番号」を 7 回タップし、「開発者向けオプション」で USB デバッグをオンにしてから、データ通信対応のケーブルで接続して「許可」をタップします。Xiaomi、Redmi、POCO のスマートフォンは、さらにスイッチ 2 つと再起動が必要です（SETUP.md を参照）。",
       "s.guide.wifiText": "1 つ目の QR コードでスマートフォンにアプリをインストールし、2 つ目をスキャンします（アプリの「ペア設定リンクを貼り付け」でも可）。先に Wi-Fi ペア設定をオンにしておく必要があります。",
@@ -675,7 +675,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ko": {
     "strings": {
-      "s.guide.title": "PhoneBox 설정",
+      "s.guide.title": "PhoneDeck 설정",
       "s.guide.lead": "짧은 세 단계로 휴대폰에 페이지가 표시됩니다. 어느 단계든 건너뛸 수 있으며 아무것도 삭제되지 않습니다.",
       "s.guide.row": "설정 가이드",
       "s.guide.skip": "건너뛰기",
@@ -687,7 +687,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "USB로 연결된 휴대폰이 아직 보이지 않습니다.",
       "s.guide.usbSeen": "휴대폰을 찾았습니다. 패널이 열리기를 기다리는 중입니다.",
       "s.guide.usbAllow": "휴대폰이 기다리고 있습니다. USB 디버깅 질문에서 허용을 누르세요.",
-      "s.guide.appMissing": "휴대폰에 아직 PhoneBox 앱이 없습니다.",
+      "s.guide.appMissing": "휴대폰에 아직 PhoneDeck 앱이 없습니다.",
       "s.guide.installing": "휴대폰 앱을 설치하는 중입니다. 휴대폰에서 물으면 허용하세요.",
       "s.guide.usbSteps": "휴대폰에서 설정 › 휴대전화 정보의 빌드 번호를 일곱 번 누르고, 개발자 옵션에서 USB 디버깅을 켠 다음, 데이터 케이블로 연결하고 허용을 누르세요. Xiaomi, Redmi, POCO 휴대폰은 스위치 두 개를 더 켜고 다시 시작해야 합니다(SETUP.md 참고).",
       "s.guide.wifiText": "첫 번째 QR 코드로 휴대폰에 앱을 설치한 뒤 두 번째 코드를 스캔하세요(또는 앱에서 페어링 링크 붙여넣기를 사용하세요). 먼저 Wi-Fi 페어링을 켜야 합니다.",
@@ -717,7 +717,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "id": {
     "strings": {
-      "s.guide.title": "Siapkan PhoneBox",
+      "s.guide.title": "Siapkan PhoneDeck",
       "s.guide.lead": "Tiga langkah singkat membuat ponsel Anda menampilkan halaman Anda. Anda boleh melewati langkah mana pun, dan tidak ada yang dihapus.",
       "s.guide.row": "Panduan penyiapan",
       "s.guide.skip": "Lewati",
@@ -729,7 +729,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Belum ada ponsel yang terlihat lewat USB.",
       "s.guide.usbSeen": "Ponsel ditemukan. Menunggu panel terbuka.",
       "s.guide.usbAllow": "Ponsel menunggu: ketuk Izinkan pada pertanyaan debugging USB.",
-      "s.guide.appMissing": "Ponsel belum punya aplikasi PhoneBox.",
+      "s.guide.appMissing": "Ponsel belum punya aplikasi PhoneDeck.",
       "s.guide.installing": "Memasang aplikasi ponsel. Izinkan di ponsel jika ditanya.",
       "s.guide.usbSteps": "Di ponsel: ketuk Nomor build tujuh kali di Setelan › Tentang ponsel, aktifkan debugging USB di Opsi pengembang, lalu colokkan dengan kabel data dan ketuk Izinkan. Ponsel Xiaomi, Redmi, dan POCO memerlukan dua sakelar lagi dan mulai ulang (lihat SETUP.md).",
       "s.guide.wifiText": "Pasang aplikasi di ponsel dengan kode QR pertama, lalu pindai yang kedua (atau gunakan Tempel tautan pemasangan di aplikasi). Pemasangan lewat Wi-Fi harus diaktifkan lebih dulu.",
@@ -759,7 +759,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "th": {
     "strings": {
-      "s.guide.title": "ตั้งค่า PhoneBox",
+      "s.guide.title": "ตั้งค่า PhoneDeck",
       "s.guide.lead": "สามขั้นตอนสั้น ๆ ก็ทำให้โทรศัพท์แสดงหน้าของคุณ ข้ามขั้นตอนใดก็ได้ และจะไม่มีอะไรถูกลบ",
       "s.guide.row": "คู่มือการตั้งค่า",
       "s.guide.skip": "ข้าม",
@@ -771,7 +771,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "ยังไม่พบโทรศัพท์ผ่าน USB",
       "s.guide.usbSeen": "พบโทรศัพท์แล้ว กำลังรอให้แผงเปิด",
       "s.guide.usbAllow": "โทรศัพท์กำลังรอ: แตะอนุญาตที่คำถามเรื่องการแก้จุดบกพร่อง USB",
-      "s.guide.appMissing": "โทรศัพท์ยังไม่มีแอป PhoneBox",
+      "s.guide.appMissing": "โทรศัพท์ยังไม่มีแอป PhoneDeck",
       "s.guide.installing": "กำลังติดตั้งแอปบนโทรศัพท์ หากโทรศัพท์ถาม ให้อนุญาต",
       "s.guide.usbSteps": "บนโทรศัพท์: แตะหมายเลขบิลด์เจ็ดครั้งใน การตั้งค่า › เกี่ยวกับโทรศัพท์ เปิดการแก้จุดบกพร่อง USB ในตัวเลือกสำหรับนักพัฒนา จากนั้นเสียบสายข้อมูลแล้วแตะอนุญาต โทรศัพท์ Xiaomi, Redmi และ POCO ต้องเปิดสวิตช์เพิ่มอีกสองตัวและรีสตาร์ต (ดู SETUP.md)",
       "s.guide.wifiText": "ติดตั้งแอปบนโทรศัพท์จากคิวอาร์โค้ดแรก แล้วสแกนอันที่สอง (หรือใช้วางลิงก์จับคู่ในแอป) ต้องเปิดการจับคู่ผ่าน Wi-Fi ก่อน",
@@ -801,7 +801,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "uk": {
     "strings": {
-      "s.guide.title": "Налаштування PhoneBox",
+      "s.guide.title": "Налаштування PhoneDeck",
       "s.guide.lead": "Три короткі кроки, і телефон покаже ваші сторінки. Будь-який крок можна пропустити, нічого не видаляється.",
       "s.guide.row": "Майстер налаштування",
       "s.guide.skip": "Пропустити",
@@ -813,7 +813,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Телефон через USB поки не видно.",
       "s.guide.usbSeen": "Телефон знайдено. Чекаємо на відкриття панелі.",
       "s.guide.usbAllow": "Телефон чекає: торкніться «Дозволити» у запитанні про налагодження через USB.",
-      "s.guide.appMissing": "На телефоні ще немає застосунку PhoneBox.",
+      "s.guide.appMissing": "На телефоні ще немає застосунку PhoneDeck.",
       "s.guide.installing": "Встановлюємо застосунок на телефон. Якщо телефон запитає, дозвольте.",
       "s.guide.usbSteps": "На телефоні: сім разів торкніться «Номер збірки» в Налаштування › Про телефон, увімкніть налагодження через USB у параметрах розробника, потім підключіть телефон кабелем для передавання даних і торкніться «Дозволити». Телефонам Xiaomi, Redmi і POCO потрібні ще два перемикачі та перезапуск (див. SETUP.md).",
       "s.guide.wifiText": "Встановіть застосунок на телефон за першим QR-кодом, потім скануйте другий (або вставте посилання для прив'язки в застосунку). Спершу має бути ввімкнена прив'язка через Wi-Fi.",
@@ -843,7 +843,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "hi": {
     "strings": {
-      "s.guide.title": "PhoneBox सेट अप करें",
+      "s.guide.title": "PhoneDeck सेट अप करें",
       "s.guide.lead": "तीन छोटे चरणों में आपका फ़ोन आपके पेज दिखाने लगता है। आप कोई भी चरण छोड़ सकते हैं, और कुछ भी हटाया नहीं जाता।",
       "s.guide.row": "सेटअप गाइड",
       "s.guide.skip": "छोड़ें",
@@ -855,7 +855,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "USB पर अभी तक कोई फ़ोन नहीं दिखा।",
       "s.guide.usbSeen": "फ़ोन मिल गया। पैनल खुलने का इंतज़ार है।",
       "s.guide.usbAllow": "फ़ोन इंतज़ार कर रहा है: USB डीबगिंग वाले सवाल पर अनुमति दें पर टैप करें।",
-      "s.guide.appMissing": "फ़ोन में अभी PhoneBox ऐप नहीं है।",
+      "s.guide.appMissing": "फ़ोन में अभी PhoneDeck ऐप नहीं है।",
       "s.guide.installing": "फ़ोन ऐप इंस्टॉल हो रहा है। फ़ोन पूछे तो अनुमति दें।",
       "s.guide.usbSteps": "फ़ोन पर: सेटिंग › फ़ोन के बारे में में बिल्ड नंबर पर सात बार टैप करें, डेवलपर विकल्प में USB डीबगिंग चालू करें, फिर डेटा केबल से जोड़ें और अनुमति दें पर टैप करें। Xiaomi, Redmi और POCO फ़ोन में दो और स्विच और एक रीस्टार्ट चाहिए (SETUP.md देखें)।",
       "s.guide.wifiText": "पहले QR कोड से फ़ोन पर ऐप इंस्टॉल करें, फिर दूसरा स्कैन करें (या ऐप में पेयरिंग लिंक चिपकाएँ का उपयोग करें)। पहले Wi-Fi पेयरिंग चालू होनी चाहिए।",
@@ -885,7 +885,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "cs": {
     "strings": {
-      "s.guide.title": "Nastavení PhoneBoxu",
+      "s.guide.title": "Nastavení PhoneDecku",
       "s.guide.lead": "Ve třech krátkých krocích začne telefon zobrazovat vaše stránky. Kterýkoli krok můžete přeskočit a nic se nesmaže.",
       "s.guide.row": "Průvodce nastavením",
       "s.guide.skip": "Přeskočit",
@@ -897,7 +897,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "Přes USB zatím nebyl vidět žádný telefon.",
       "s.guide.usbSeen": "Telefon nalezen. Čeká se na otevření panelu.",
       "s.guide.usbAllow": "Telefon čeká: u otázky na ladění USB klepněte na Povolit.",
-      "s.guide.appMissing": "Telefon zatím nemá aplikaci PhoneBox.",
+      "s.guide.appMissing": "Telefon zatím nemá aplikaci PhoneDeck.",
       "s.guide.installing": "Instaluje se aplikace do telefonu. Pokud se telefon zeptá, povolte to.",
       "s.guide.usbSteps": "V telefonu: sedmkrát klepněte na Číslo sestavení v Nastavení › O telefonu, v Možnostech pro vývojáře zapněte ladění USB, pak telefon připojte datovým kabelem a klepněte na Povolit. Telefony Xiaomi, Redmi a POCO potřebují ještě dva přepínače a restart (viz SETUP.md).",
       "s.guide.wifiText": "Nainstalujte aplikaci do telefonu pomocí prvního QR kódu a pak naskenujte druhý (nebo v aplikaci použijte Vložit odkaz pro spárování). Nejprve musí být zapnuté párování přes Wi-Fi.",
@@ -927,7 +927,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ar": {
     "strings": {
-      "s.guide.title": "إعداد PhoneBox",
+      "s.guide.title": "إعداد PhoneDeck",
       "s.guide.lead": "ثلاث خطوات قصيرة تجعل هاتفك يعرض صفحاتك. يمكنك تخطي أي خطوة، ولن يُحذف أي شيء.",
       "s.guide.row": "دليل الإعداد",
       "s.guide.skip": "تخطَّ",
@@ -939,7 +939,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "لم يظهر أي هاتف عبر USB حتى الآن.",
       "s.guide.usbSeen": "تم العثور على الهاتف. بانتظار فتح اللوحة.",
       "s.guide.usbAllow": "الهاتف ينتظر: اضغط على «السماح» في سؤال تصحيح أخطاء USB.",
-      "s.guide.appMissing": "لا يحتوي الهاتف على تطبيق PhoneBox بعد.",
+      "s.guide.appMissing": "لا يحتوي الهاتف على تطبيق PhoneDeck بعد.",
       "s.guide.installing": "جارٍ تثبيت تطبيق الهاتف. اسمح بذلك على الهاتف إن سأل.",
       "s.guide.usbSteps": "على الهاتف: اضغط سبع مرات على «رقم الإصدار» في الإعدادات › حول الهاتف، وفعّل تصحيح أخطاء USB في خيارات المطوّر، ثم وصّله بكابل بيانات واضغط «السماح». تحتاج هواتف Xiaomi وRedmi وPOCO إلى مفتاحين إضافيين وإعادة تشغيل (انظر SETUP.md).",
       "s.guide.wifiText": "ثبّت التطبيق على الهاتف من رمز QR الأول، ثم امسح الثاني (أو استخدم «لصق رابط الاقتران» في التطبيق). يجب تشغيل الاقتران عبر Wi-Fi أولًا.",
@@ -969,7 +969,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "zh-Hant": {
     "strings": {
-      "s.guide.title": "設定 PhoneBox",
+      "s.guide.title": "設定 PhoneDeck",
       "s.guide.lead": "三個簡短步驟，讓手機顯示你的頁面。任何一步都可以略過，也不會刪除任何內容。",
       "s.guide.row": "設定精靈",
       "s.guide.skip": "略過",
@@ -981,7 +981,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "尚未透過 USB 偵測到手機。",
       "s.guide.usbSeen": "已找到手機。正在等待面板開啟。",
       "s.guide.usbAllow": "手機正在等你：請在 USB 偵錯提示上點選「允許」。",
-      "s.guide.appMissing": "手機上還沒有 PhoneBox 應用程式。",
+      "s.guide.appMissing": "手機上還沒有 PhoneDeck 應用程式。",
       "s.guide.installing": "正在安裝手機應用程式。如果手機詢問，請允許。",
       "s.guide.usbSteps": "在手機上：在「設定 › 關於手機」中連續點選七次「版本號碼」，在「開發人員選項」中開啟 USB 偵錯，然後用資料線連接並點選「允許」。小米、紅米與 POCO 手機還需要再開啟兩個開關並重新啟動（見 SETUP.md）。",
       "s.guide.wifiText": "用第一個 QR 碼在手機上安裝應用程式，再掃描第二個（或在應用程式中使用「貼上配對連結」）。需要先開啟 Wi-Fi 配對。",
@@ -1011,7 +1011,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "fa": {
     "strings": {
-      "s.guide.title": "راه‌اندازی PhoneBox",
+      "s.guide.title": "راه‌اندازی PhoneDeck",
       "s.guide.lead": "با سه گام کوتاه، تلفن شما صفحه‌هایتان را نشان می‌دهد. هر گامی را می‌توانید رد کنید و چیزی حذف نمی‌شود.",
       "s.guide.row": "راهنمای راه‌اندازی",
       "s.guide.skip": "رد کردن",
@@ -1023,7 +1023,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.guide.usbNone": "هنوز تلفنی از راه USB دیده نشده است.",
       "s.guide.usbSeen": "تلفن پیدا شد. منتظر باز شدن پنل هستیم.",
       "s.guide.usbAllow": "تلفن منتظر است: در پرسش اشکال‌زدایی USB روی «اجازه» بزنید.",
-      "s.guide.appMissing": "تلفن هنوز برنامهٔ PhoneBox را ندارد.",
+      "s.guide.appMissing": "تلفن هنوز برنامهٔ PhoneDeck را ندارد.",
       "s.guide.installing": "در حال نصب برنامهٔ تلفن. اگر تلفن پرسید، اجازه بدهید.",
       "s.guide.usbSteps": "روی تلفن: در تنظیمات › دربارهٔ تلفن هفت بار روی «شمارهٔ ساخت» بزنید، در گزینه‌های توسعه‌دهنده اشکال‌زدایی USB را روشن کنید، سپس با کابل داده وصل کنید و «اجازه» را بزنید. تلفن‌های Xiaomi، Redmi و POCO دو کلید دیگر و یک راه‌اندازی مجدد لازم دارند (SETUP.md را ببینید).",
       "s.guide.wifiText": "برنامه را با کد QR اول روی تلفن نصب کنید، سپس کد دوم را اسکن کنید (یا در برنامه «چسباندن پیوند جفت‌سازی» را بزنید). ابتدا باید جفت‌سازی با Wi-Fi روشن باشد.",

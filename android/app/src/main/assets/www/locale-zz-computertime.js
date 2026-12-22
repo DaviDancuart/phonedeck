@@ -21,7 +21,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Turn on Computer time in Settings › General on the computer",
       "w.computerTime.windowsOnly": "Computer time needs a Windows computer",
       "w.computerTime.nothing": "Nothing recorded yet",
-      "w.computerTime.notHere": "Save the settings first, or update PhoneBox on the computer"
+      "w.computerTime.notHere": "Save the settings first, or update PhoneDeck on the computer"
     }
   },
   "tr": {
@@ -43,7 +43,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Bilgisayarda Ayarlar › Genel'den Bilgisayar süresini açın",
       "w.computerTime.windowsOnly": "Bilgisayar süresi için Windows bilgisayar gerekir",
       "w.computerTime.nothing": "Henüz kayıt yok",
-      "w.computerTime.notHere": "Önce ayarları kaydedin veya bilgisayardaki PhoneBox'ı güncelleyin"
+      "w.computerTime.notHere": "Önce ayarları kaydedin veya bilgisayardaki PhoneDeck'ı güncelleyin"
     },
     "catalog": {
       "Computer time": "Bilgisayar süresi",
@@ -74,7 +74,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Schalte Computerzeit am Computer unter Einstellungen › Allgemein ein",
       "w.computerTime.windowsOnly": "Computerzeit braucht einen Windows-Computer",
       "w.computerTime.nothing": "Noch nichts aufgezeichnet",
-      "w.computerTime.notHere": "Speichere zuerst die Einstellungen oder aktualisiere PhoneBox auf dem Computer"
+      "w.computerTime.notHere": "Speichere zuerst die Einstellungen oder aktualisiere PhoneDeck auf dem Computer"
     },
     "catalog": {
       "Computer time": "Computerzeit",
@@ -105,7 +105,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Activez Temps d’ordinateur dans Paramètres › Général sur l’ordinateur",
       "w.computerTime.windowsOnly": "Temps d’ordinateur nécessite un ordinateur Windows",
       "w.computerTime.nothing": "Rien d’enregistré pour l’instant",
-      "w.computerTime.notHere": "Enregistrez d’abord les paramètres, ou mettez à jour PhoneBox sur l’ordinateur"
+      "w.computerTime.notHere": "Enregistrez d’abord les paramètres, ou mettez à jour PhoneDeck sur l’ordinateur"
     },
     "catalog": {
       "Computer time": "Temps d’ordinateur",
@@ -136,7 +136,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Activa Tiempo de ordenador en Ajustes › General en el ordenador",
       "w.computerTime.windowsOnly": "Tiempo de ordenador necesita un ordenador con Windows",
       "w.computerTime.nothing": "Aún no hay nada registrado",
-      "w.computerTime.notHere": "Guarda primero los ajustes o actualiza PhoneBox en el ordenador"
+      "w.computerTime.notHere": "Guarda primero los ajustes o actualiza PhoneDeck en el ordenador"
     },
     "catalog": {
       "Computer time": "Tiempo de ordenador",
@@ -167,7 +167,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Attiva Tempo al computer in Impostazioni › Generali sul computer",
       "w.computerTime.windowsOnly": "Tempo al computer richiede un computer Windows",
       "w.computerTime.nothing": "Ancora nulla di registrato",
-      "w.computerTime.notHere": "Salva prima le impostazioni, o aggiorna PhoneBox sul computer"
+      "w.computerTime.notHere": "Salva prima le impostazioni, o aggiorna PhoneDeck sul computer"
     },
     "catalog": {
       "Computer time": "Tempo al computer",
@@ -198,7 +198,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Ative Tempo de computador em Definições › Geral no computador",
       "w.computerTime.windowsOnly": "Tempo de computador precisa de um computador Windows",
       "w.computerTime.nothing": "Ainda nada registado",
-      "w.computerTime.notHere": "Guarde primeiro as definições ou atualize o PhoneBox no computador"
+      "w.computerTime.notHere": "Guarde primeiro as definições ou atualize o PhoneDeck no computador"
     },
     "catalog": {
       "Computer time": "Tempo de computador",
@@ -229,7 +229,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Ative Tempo de computador em Configurações › Geral no computador",
       "w.computerTime.windowsOnly": "Tempo de computador precisa de um computador Windows",
       "w.computerTime.nothing": "Nada registrado ainda",
-      "w.computerTime.notHere": "Salve primeiro as configurações ou atualize o PhoneBox no computador"
+      "w.computerTime.notHere": "Salve primeiro as configurações ou atualize o PhoneDeck no computador"
     },
     "catalog": {
       "Computer time": "Tempo de computador",
@@ -260,7 +260,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Activați Timp la computer în Setări › General pe computer",
       "w.computerTime.windowsOnly": "Timp la computer are nevoie de un computer cu Windows",
       "w.computerTime.nothing": "Încă nimic înregistrat",
-      "w.computerTime.notHere": "Salvați mai întâi setările sau actualizați PhoneBox pe computer"
+      "w.computerTime.notHere": "Salvați mai întâi setările sau actualizați PhoneDeck pe computer"
     },
     "catalog": {
       "Computer time": "Timp la computer",
@@ -291,7 +291,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Zet Computertijd aan in Instellingen › Algemeen op de computer",
       "w.computerTime.windowsOnly": "Computertijd heeft een Windows-computer nodig",
       "w.computerTime.nothing": "Nog niets vastgelegd",
-      "w.computerTime.notHere": "Sla eerst de instellingen op, of werk PhoneBox op de computer bij"
+      "w.computerTime.notHere": "Sla eerst de instellingen op, of werk PhoneDeck op de computer bij"
     },
     "catalog": {
       "Computer time": "Computertijd",
@@ -322,7 +322,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Włącz Czas przy komputerze w Ustawienia › Ogólne na komputerze",
       "w.computerTime.windowsOnly": "Czas przy komputerze wymaga komputera z Windows",
       "w.computerTime.nothing": "Nic jeszcze nie zapisano",
-      "w.computerTime.notHere": "Najpierw zapisz ustawienia albo zaktualizuj PhoneBox na komputerze"
+      "w.computerTime.notHere": "Najpierw zapisz ustawienia albo zaktualizuj PhoneDeck na komputerze"
     },
     "catalog": {
       "Computer time": "Czas przy komputerze",
@@ -353,7 +353,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Включите «Время за компьютером» в разделе Настройки › Общие на компьютере",
       "w.computerTime.windowsOnly": "Для «Времени за компьютером» нужен компьютер с Windows",
       "w.computerTime.nothing": "Пока ничего не записано",
-      "w.computerTime.notHere": "Сначала сохраните настройки или обновите PhoneBox на компьютере"
+      "w.computerTime.notHere": "Сначала сохраните настройки или обновите PhoneDeck на компьютере"
     },
     "catalog": {
       "Computer time": "Время за компьютером",
@@ -384,7 +384,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Ενεργοποιήστε τον Χρόνο στον υπολογιστή στις Ρυθμίσεις › Γενικά στον υπολογιστή",
       "w.computerTime.windowsOnly": "Ο Χρόνος στον υπολογιστή χρειάζεται υπολογιστή με Windows",
       "w.computerTime.nothing": "Δεν έχει καταγραφεί τίποτα ακόμη",
-      "w.computerTime.notHere": "Αποθηκεύστε πρώτα τις ρυθμίσεις ή ενημερώστε το PhoneBox στον υπολογιστή"
+      "w.computerTime.notHere": "Αποθηκεύστε πρώτα τις ρυθμίσεις ή ενημερώστε το PhoneDeck στον υπολογιστή"
     },
     "catalog": {
       "Computer time": "Χρόνος στον υπολογιστή",
@@ -415,7 +415,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Bật Thời gian dùng máy tính trong Cài đặt › Chung trên máy tính",
       "w.computerTime.windowsOnly": "Thời gian dùng máy tính cần máy tính Windows",
       "w.computerTime.nothing": "Chưa ghi gì",
-      "w.computerTime.notHere": "Hãy lưu cài đặt trước, hoặc cập nhật PhoneBox trên máy tính"
+      "w.computerTime.notHere": "Hãy lưu cài đặt trước, hoặc cập nhật PhoneDeck trên máy tính"
     },
     "catalog": {
       "Computer time": "Thời gian dùng máy tính",
@@ -446,7 +446,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "请在电脑的 设置 › 常规 中开启电脑使用时间",
       "w.computerTime.windowsOnly": "电脑使用时间需要 Windows 电脑",
       "w.computerTime.nothing": "还没有记录",
-      "w.computerTime.notHere": "请先保存设置，或更新电脑上的 PhoneBox"
+      "w.computerTime.notHere": "请先保存设置，或更新电脑上的 PhoneDeck"
     },
     "catalog": {
       "Computer time": "电脑使用时间",
@@ -477,7 +477,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "パソコンの 設定 › 一般 で パソコンの使用時間 をオンにしてください",
       "w.computerTime.windowsOnly": "パソコンの使用時間には Windows パソコンが必要です",
       "w.computerTime.nothing": "まだ記録がありません",
-      "w.computerTime.notHere": "先に設定を保存するか、パソコンの PhoneBox を更新してください"
+      "w.computerTime.notHere": "先に設定を保存するか、パソコンの PhoneDeck を更新してください"
     },
     "catalog": {
       "Computer time": "パソコンの使用時間",
@@ -508,7 +508,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "컴퓨터의 설정 › 일반에서 컴퓨터 사용 시간을 켜세요",
       "w.computerTime.windowsOnly": "컴퓨터 사용 시간에는 Windows 컴퓨터가 필요합니다",
       "w.computerTime.nothing": "아직 기록이 없습니다",
-      "w.computerTime.notHere": "먼저 설정을 저장하거나 컴퓨터의 PhoneBox를 업데이트하세요"
+      "w.computerTime.notHere": "먼저 설정을 저장하거나 컴퓨터의 PhoneDeck를 업데이트하세요"
     },
     "catalog": {
       "Computer time": "컴퓨터 사용 시간",
@@ -539,7 +539,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Aktifkan Waktu komputer di Pengaturan › Umum di komputer",
       "w.computerTime.windowsOnly": "Waktu komputer memerlukan komputer Windows",
       "w.computerTime.nothing": "Belum ada yang dicatat",
-      "w.computerTime.notHere": "Simpan pengaturan dulu, atau perbarui PhoneBox di komputer"
+      "w.computerTime.notHere": "Simpan pengaturan dulu, atau perbarui PhoneDeck di komputer"
     },
     "catalog": {
       "Computer time": "Waktu komputer",
@@ -570,7 +570,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "เปิดเวลาใช้คอมพิวเตอร์ใน การตั้งค่า › ทั่วไป บนคอมพิวเตอร์",
       "w.computerTime.windowsOnly": "เวลาใช้คอมพิวเตอร์ต้องใช้คอมพิวเตอร์ Windows",
       "w.computerTime.nothing": "ยังไม่มีการบันทึก",
-      "w.computerTime.notHere": "บันทึกการตั้งค่าก่อน หรืออัปเดต PhoneBox บนคอมพิวเตอร์"
+      "w.computerTime.notHere": "บันทึกการตั้งค่าก่อน หรืออัปเดต PhoneDeck บนคอมพิวเตอร์"
     },
     "catalog": {
       "Computer time": "เวลาใช้คอมพิวเตอร์",
@@ -601,7 +601,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Увімкніть «Час за комп’ютером» у розділі Налаштування › Загальні на комп’ютері",
       "w.computerTime.windowsOnly": "Для «Часу за комп’ютером» потрібен комп’ютер із Windows",
       "w.computerTime.nothing": "Ще нічого не записано",
-      "w.computerTime.notHere": "Спочатку збережіть налаштування або оновіть PhoneBox на комп’ютері"
+      "w.computerTime.notHere": "Спочатку збережіть налаштування або оновіть PhoneDeck на комп’ютері"
     },
     "catalog": {
       "Computer time": "Час за комп’ютером",
@@ -632,7 +632,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "कंप्यूटर पर सेटिंग्स › सामान्य में कंप्यूटर समय चालू करें",
       "w.computerTime.windowsOnly": "कंप्यूटर समय के लिए Windows कंप्यूटर चाहिए",
       "w.computerTime.nothing": "अभी कुछ रिकॉर्ड नहीं हुआ",
-      "w.computerTime.notHere": "पहले सेटिंग्स सहेजें, या कंप्यूटर पर PhoneBox अपडेट करें"
+      "w.computerTime.notHere": "पहले सेटिंग्स सहेजें, या कंप्यूटर पर PhoneDeck अपडेट करें"
     },
     "catalog": {
       "Computer time": "कंप्यूटर समय",
@@ -663,7 +663,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "Zapněte Čas u počítače v Nastavení › Obecné na počítači",
       "w.computerTime.windowsOnly": "Čas u počítače vyžaduje počítač s Windows",
       "w.computerTime.nothing": "Zatím nic nezaznamenáno",
-      "w.computerTime.notHere": "Nejprve uložte nastavení, nebo aktualizujte PhoneBox v počítači"
+      "w.computerTime.notHere": "Nejprve uložte nastavení, nebo aktualizujte PhoneDeck v počítači"
     },
     "catalog": {
       "Computer time": "Čas u počítače",
@@ -694,7 +694,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "فعّل وقت الحاسوب من الإعدادات › عام على الحاسوب",
       "w.computerTime.windowsOnly": "يحتاج وقت الحاسوب إلى حاسوب Windows",
       "w.computerTime.nothing": "لم يُسجَّل شيء بعد",
-      "w.computerTime.notHere": "احفظ الإعدادات أولًا، أو حدّث PhoneBox على الحاسوب"
+      "w.computerTime.notHere": "احفظ الإعدادات أولًا، أو حدّث PhoneDeck على الحاسوب"
     },
     "catalog": {
       "Computer time": "وقت الحاسوب",
@@ -725,7 +725,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "請在電腦的 設定 › 一般 中開啟電腦使用時間",
       "w.computerTime.windowsOnly": "電腦使用時間需要 Windows 電腦",
       "w.computerTime.nothing": "尚無記錄",
-      "w.computerTime.notHere": "請先儲存設定，或更新電腦上的 PhoneBox"
+      "w.computerTime.notHere": "請先儲存設定，或更新電腦上的 PhoneDeck"
     },
     "catalog": {
       "Computer time": "電腦使用時間",
@@ -756,7 +756,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "w.computerTime.turnOn": "زمان استفاده از رایانه را در تنظیمات › عمومی روی رایانه روشن کنید",
       "w.computerTime.windowsOnly": "زمان استفاده از رایانه نیازمند رایانه Windows است",
       "w.computerTime.nothing": "هنوز چیزی ثبت نشده",
-      "w.computerTime.notHere": "ابتدا تنظیمات را ذخیره کنید یا PhoneBox را روی رایانه به‌روزرسانی کنید"
+      "w.computerTime.notHere": "ابتدا تنظیمات را ذخیره کنید یا PhoneDeck را روی رایانه به‌روزرسانی کنید"
     },
     "catalog": {
       "Computer time": "زمان استفاده از رایانه",

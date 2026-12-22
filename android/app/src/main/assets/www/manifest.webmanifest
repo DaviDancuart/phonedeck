@@ -1,7 +1,7 @@
 {
-  "name": "PhoneBox",
-  "short_name": "PhoneBox",
-  "description": "The PhoneBox desk panel for your computer",
+  "name": "PhoneDeck",
+  "short_name": "PhoneDeck",
+  "description": "The PhoneDeck desk panel for your computer",
   "start_url": "./",
   "scope": "./",
   "display": "fullscreen",

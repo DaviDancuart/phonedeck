@@ -43,7 +43,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Another device answered",
       "s.conn.wifiRetry": "next try in {n} s",
       "s.conn.wifiErr.identityMismatch": "Another device answered at the remembered address. Connect to the phone again.",
-      "s.conn.wifiErr.saveFailed": "The change could not be saved, so nothing changed. Check that the PhoneBox settings folder can be written.",
+      "s.conn.wifiErr.saveFailed": "The change could not be saved, so nothing changed. Check that the PhoneDeck settings folder can be written.",
       "s.conn.unauthorized": "Allow USB debugging on the phone to use it: {serials}"
     }
   },
@@ -89,7 +89,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Başka bir cihaz yanıt verdi",
       "s.conn.wifiRetry": "sonraki deneme {n} sn sonra",
       "s.conn.wifiErr.identityMismatch": "Hatırlanan adreste başka bir cihaz yanıt verdi. Telefona yeniden bağlanın.",
-      "s.conn.wifiErr.saveFailed": "Değişiklik kaydedilemedi, bu yüzden hiçbir şey değişmedi. PhoneBox ayarlar klasörüne yazılabildiğini kontrol edin.",
+      "s.conn.wifiErr.saveFailed": "Değişiklik kaydedilemedi, bu yüzden hiçbir şey değişmedi. PhoneDeck ayarlar klasörüne yazılabildiğini kontrol edin.",
       "s.conn.unauthorized": "Kullanmak için telefonda USB hata ayıklamaya izin verin: {serials}"
     }
   },
@@ -135,7 +135,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Ein anderes Gerät hat geantwortet",
       "s.conn.wifiRetry": "nächster Versuch in {n} s",
       "s.conn.wifiErr.identityMismatch": "An der gemerkten Adresse hat ein anderes Gerät geantwortet. Verbinde das Telefon erneut.",
-      "s.conn.wifiErr.saveFailed": "Die Änderung konnte nicht gespeichert werden, daher wurde nichts geändert. Prüfe, ob der PhoneBox-Einstellungsordner beschreibbar ist.",
+      "s.conn.wifiErr.saveFailed": "Die Änderung konnte nicht gespeichert werden, daher wurde nichts geändert. Prüfe, ob der PhoneDeck-Einstellungsordner beschreibbar ist.",
       "s.conn.unauthorized": "Erlaube USB-Debugging auf dem Telefon, um es zu nutzen: {serials}"
     }
   },
@@ -181,7 +181,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Un autre appareil a répondu",
       "s.conn.wifiRetry": "prochain essai dans {n} s",
       "s.conn.wifiErr.identityMismatch": "Un autre appareil a répondu à l’adresse mémorisée. Reconnectez le téléphone.",
-      "s.conn.wifiErr.saveFailed": "La modification n’a pas pu être enregistrée, rien n’a donc changé. Vérifiez que le dossier des réglages de PhoneBox est accessible en écriture.",
+      "s.conn.wifiErr.saveFailed": "La modification n’a pas pu être enregistrée, rien n’a donc changé. Vérifiez que le dossier des réglages de PhoneDeck est accessible en écriture.",
       "s.conn.unauthorized": "Autorisez le débogage USB sur le téléphone pour l’utiliser : {serials}"
     }
   },
@@ -227,7 +227,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Respondió otro dispositivo",
       "s.conn.wifiRetry": "próximo intento en {n} s",
       "s.conn.wifiErr.identityMismatch": "Otro dispositivo respondió en la dirección recordada. Vuelve a conectar el teléfono.",
-      "s.conn.wifiErr.saveFailed": "No se pudo guardar el cambio, así que no ha cambiado nada. Comprueba que se puede escribir en la carpeta de ajustes de PhoneBox.",
+      "s.conn.wifiErr.saveFailed": "No se pudo guardar el cambio, así que no ha cambiado nada. Comprueba que se puede escribir en la carpeta de ajustes de PhoneDeck.",
       "s.conn.unauthorized": "Permite la depuración USB en el teléfono para usarlo: {serials}"
     }
   },
@@ -273,7 +273,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Ha risposto un altro dispositivo",
       "s.conn.wifiRetry": "prossimo tentativo tra {n} s",
       "s.conn.wifiErr.identityMismatch": "All’indirizzo memorizzato ha risposto un altro dispositivo. Connetti di nuovo il telefono.",
-      "s.conn.wifiErr.saveFailed": "Non è stato possibile salvare la modifica, quindi non è cambiato nulla. Verifica che la cartella delle impostazioni di PhoneBox sia scrivibile.",
+      "s.conn.wifiErr.saveFailed": "Non è stato possibile salvare la modifica, quindi non è cambiato nulla. Verifica che la cartella delle impostazioni di PhoneDeck sia scrivibile.",
       "s.conn.unauthorized": "Consenti il debug USB sul telefono per usarlo: {serials}"
     }
   },
@@ -319,7 +319,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Respondeu outro dispositivo",
       "s.conn.wifiRetry": "próxima tentativa daqui a {n} s",
       "s.conn.wifiErr.identityMismatch": "Outro dispositivo respondeu no endereço memorizado. Volte a ligar o telemóvel.",
-      "s.conn.wifiErr.saveFailed": "Não foi possível guardar a alteração, por isso nada mudou. Verifique se a pasta de definições do PhoneBox pode ser escrita.",
+      "s.conn.wifiErr.saveFailed": "Não foi possível guardar a alteração, por isso nada mudou. Verifique se a pasta de definições do PhoneDeck pode ser escrita.",
       "s.conn.unauthorized": "Permita a depuração USB no telemóvel para o usar: {serials}"
     }
   },
@@ -365,7 +365,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Outro dispositivo respondeu",
       "s.conn.wifiRetry": "próxima tentativa em {n} s",
       "s.conn.wifiErr.identityMismatch": "Outro dispositivo respondeu no endereço lembrado. Conecte o celular de novo.",
-      "s.conn.wifiErr.saveFailed": "Não foi possível salvar a alteração, então nada mudou. Verifique se a pasta de configurações do PhoneBox pode ser gravada.",
+      "s.conn.wifiErr.saveFailed": "Não foi possível salvar a alteração, então nada mudou. Verifique se a pasta de configurações do PhoneDeck pode ser gravada.",
       "s.conn.unauthorized": "Permita a depuração USB no celular para usá-lo: {serials}"
     }
   },
@@ -411,7 +411,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "A răspuns alt dispozitiv",
       "s.conn.wifiRetry": "următoarea încercare în {n} s",
       "s.conn.wifiErr.identityMismatch": "La adresa memorată a răspuns alt dispozitiv. Conectează din nou telefonul.",
-      "s.conn.wifiErr.saveFailed": "Modificarea nu a putut fi salvată, așa că nu s-a schimbat nimic. Verifică dacă se poate scrie în dosarul de setări PhoneBox.",
+      "s.conn.wifiErr.saveFailed": "Modificarea nu a putut fi salvată, așa că nu s-a schimbat nimic. Verifică dacă se poate scrie în dosarul de setări PhoneDeck.",
       "s.conn.unauthorized": "Permite depanarea USB pe telefon pentru a-l folosi: {serials}"
     }
   },
@@ -457,7 +457,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Een ander apparaat antwoordde",
       "s.conn.wifiRetry": "volgende poging over {n} s",
       "s.conn.wifiErr.identityMismatch": "Op het onthouden adres antwoordde een ander apparaat. Verbind de telefoon opnieuw.",
-      "s.conn.wifiErr.saveFailed": "De wijziging kon niet worden opgeslagen, dus er is niets veranderd. Controleer of de instellingenmap van PhoneBox beschrijfbaar is.",
+      "s.conn.wifiErr.saveFailed": "De wijziging kon niet worden opgeslagen, dus er is niets veranderd. Controleer of de instellingenmap van PhoneDeck beschrijfbaar is.",
       "s.conn.unauthorized": "Sta USB-foutopsporing toe op de telefoon om hem te gebruiken: {serials}"
     }
   },
@@ -503,7 +503,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Odpowiedziało inne urządzenie",
       "s.conn.wifiRetry": "następna próba za {n} s",
       "s.conn.wifiErr.identityMismatch": "Pod zapamiętanym adresem odpowiedziało inne urządzenie. Połącz telefon ponownie.",
-      "s.conn.wifiErr.saveFailed": "Nie udało się zapisać zmiany, więc nic się nie zmieniło. Sprawdź, czy folder ustawień PhoneBox jest zapisywalny.",
+      "s.conn.wifiErr.saveFailed": "Nie udało się zapisać zmiany, więc nic się nie zmieniło. Sprawdź, czy folder ustawień PhoneDeck jest zapisywalny.",
       "s.conn.unauthorized": "Zezwól na debugowanie USB na telefonie, aby go używać: {serials}"
     }
   },
@@ -549,7 +549,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Ответило другое устройство",
       "s.conn.wifiRetry": "следующая попытка через {n} с",
       "s.conn.wifiErr.identityMismatch": "По запомненному адресу ответило другое устройство. Подключите телефон снова.",
-      "s.conn.wifiErr.saveFailed": "Не удалось сохранить изменение, поэтому ничего не изменилось. Проверьте, что в папку настроек PhoneBox можно записывать.",
+      "s.conn.wifiErr.saveFailed": "Не удалось сохранить изменение, поэтому ничего не изменилось. Проверьте, что в папку настроек PhoneDeck можно записывать.",
       "s.conn.unauthorized": "Разрешите отладку по USB на телефоне, чтобы использовать его: {serials}"
     }
   },
@@ -595,7 +595,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Απάντησε άλλη συσκευή",
       "s.conn.wifiRetry": "επόμενη προσπάθεια σε {n} δ",
       "s.conn.wifiErr.identityMismatch": "Στην απομνημονευμένη διεύθυνση απάντησε άλλη συσκευή. Συνδέστε ξανά το τηλέφωνο.",
-      "s.conn.wifiErr.saveFailed": "Η αλλαγή δεν αποθηκεύτηκε, οπότε δεν άλλαξε τίποτα. Ελέγξτε ότι ο φάκελος ρυθμίσεων του PhoneBox είναι εγγράψιμος.",
+      "s.conn.wifiErr.saveFailed": "Η αλλαγή δεν αποθηκεύτηκε, οπότε δεν άλλαξε τίποτα. Ελέγξτε ότι ο φάκελος ρυθμίσεων του PhoneDeck είναι εγγράψιμος.",
       "s.conn.unauthorized": "Επιτρέψτε τον εντοπισμό σφαλμάτων USB στο τηλέφωνο για να το χρησιμοποιήσετε: {serials}"
     }
   },
@@ -641,7 +641,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Một thiết bị khác đã trả lời",
       "s.conn.wifiRetry": "thử lại sau {n} giây",
       "s.conn.wifiErr.identityMismatch": "Một thiết bị khác đã trả lời tại địa chỉ đã ghi nhớ. Hãy kết nối lại điện thoại.",
-      "s.conn.wifiErr.saveFailed": "Không thể lưu thay đổi nên không có gì thay đổi. Hãy kiểm tra xem thư mục cài đặt của PhoneBox có ghi được không.",
+      "s.conn.wifiErr.saveFailed": "Không thể lưu thay đổi nên không có gì thay đổi. Hãy kiểm tra xem thư mục cài đặt của PhoneDeck có ghi được không.",
       "s.conn.unauthorized": "Cho phép gỡ lỗi USB trên điện thoại để dùng nó: {serials}"
     }
   },
@@ -687,7 +687,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "另一台设备作出了响应",
       "s.conn.wifiRetry": "{n} 秒后重试",
       "s.conn.wifiErr.identityMismatch": "已记住的地址上有另一台设备作出了响应。请重新连接手机。",
-      "s.conn.wifiErr.saveFailed": "无法保存更改，因此没有任何变化。请检查 PhoneBox 设置文件夹是否可写。",
+      "s.conn.wifiErr.saveFailed": "无法保存更改，因此没有任何变化。请检查 PhoneDeck 设置文件夹是否可写。",
       "s.conn.unauthorized": "请在手机上允许 USB 调试以使用它：{serials}"
     }
   },
@@ -733,7 +733,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "別のデバイスが応答しました",
       "s.conn.wifiRetry": "{n} 秒後に再試行",
       "s.conn.wifiErr.identityMismatch": "記憶したアドレスで別のデバイスが応答しました。端末をもう一度接続してください。",
-      "s.conn.wifiErr.saveFailed": "変更を保存できなかったため、何も変更されていません。PhoneBox の設定フォルダーに書き込めるか確認してください。",
+      "s.conn.wifiErr.saveFailed": "変更を保存できなかったため、何も変更されていません。PhoneDeck の設定フォルダーに書き込めるか確認してください。",
       "s.conn.unauthorized": "使用するには端末で USB デバッグを許可してください：{serials}"
     }
   },
@@ -779,7 +779,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "다른 기기가 응답함",
       "s.conn.wifiRetry": "{n}초 후 다시 시도",
       "s.conn.wifiErr.identityMismatch": "기억한 주소에서 다른 기기가 응답했습니다. 휴대전화를 다시 연결하세요.",
-      "s.conn.wifiErr.saveFailed": "변경 사항을 저장할 수 없어 아무것도 바뀌지 않았습니다. PhoneBox 설정 폴더에 쓸 수 있는지 확인하세요.",
+      "s.conn.wifiErr.saveFailed": "변경 사항을 저장할 수 없어 아무것도 바뀌지 않았습니다. PhoneDeck 설정 폴더에 쓸 수 있는지 확인하세요.",
       "s.conn.unauthorized": "사용하려면 휴대전화에서 USB 디버깅을 허용하세요: {serials}"
     }
   },
@@ -825,7 +825,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Perangkat lain menjawab",
       "s.conn.wifiRetry": "coba lagi dalam {n} dtk",
       "s.conn.wifiErr.identityMismatch": "Perangkat lain menjawab di alamat yang diingat. Hubungkan ponsel lagi.",
-      "s.conn.wifiErr.saveFailed": "Perubahan tidak dapat disimpan, jadi tidak ada yang berubah. Pastikan folder pengaturan PhoneBox dapat ditulisi.",
+      "s.conn.wifiErr.saveFailed": "Perubahan tidak dapat disimpan, jadi tidak ada yang berubah. Pastikan folder pengaturan PhoneDeck dapat ditulisi.",
       "s.conn.unauthorized": "Izinkan debugging USB di ponsel untuk memakainya: {serials}"
     }
   },
@@ -871,7 +871,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "อุปกรณ์อื่นตอบกลับ",
       "s.conn.wifiRetry": "ลองใหม่ใน {n} วินาที",
       "s.conn.wifiErr.identityMismatch": "อุปกรณ์อื่นตอบกลับที่ที่อยู่ที่จดจำไว้ เชื่อมต่อโทรศัพท์อีกครั้ง",
-      "s.conn.wifiErr.saveFailed": "บันทึกการเปลี่ยนแปลงไม่ได้ จึงไม่มีอะไรเปลี่ยน ตรวจสอบว่าโฟลเดอร์การตั้งค่าของ PhoneBox เขียนได้",
+      "s.conn.wifiErr.saveFailed": "บันทึกการเปลี่ยนแปลงไม่ได้ จึงไม่มีอะไรเปลี่ยน ตรวจสอบว่าโฟลเดอร์การตั้งค่าของ PhoneDeck เขียนได้",
       "s.conn.unauthorized": "อนุญาตการแก้ไขข้อบกพร่อง USB บนโทรศัพท์เพื่อใช้งาน: {serials}"
     }
   },
@@ -917,7 +917,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Відповів інший пристрій",
       "s.conn.wifiRetry": "наступна спроба через {n} с",
       "s.conn.wifiErr.identityMismatch": "За запам’ятаною адресою відповів інший пристрій. Під’єднайте телефон знову.",
-      "s.conn.wifiErr.saveFailed": "Не вдалося зберегти зміну, тому нічого не змінилося. Перевірте, чи можна записувати в теку налаштувань PhoneBox.",
+      "s.conn.wifiErr.saveFailed": "Не вдалося зберегти зміну, тому нічого не змінилося. Перевірте, чи можна записувати в теку налаштувань PhoneDeck.",
       "s.conn.unauthorized": "Дозвольте налагодження USB на телефоні, щоб використовувати його: {serials}"
     }
   },
@@ -963,7 +963,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "किसी दूसरे डिवाइस ने जवाब दिया",
       "s.conn.wifiRetry": "{n} सेकंड में फिर कोशिश",
       "s.conn.wifiErr.identityMismatch": "याद रखे गए पते पर किसी दूसरे डिवाइस ने जवाब दिया। फ़ोन को फिर से कनेक्ट करें।",
-      "s.conn.wifiErr.saveFailed": "बदलाव सहेजा नहीं जा सका, इसलिए कुछ नहीं बदला। जाँचें कि PhoneBox सेटिंग फ़ोल्डर में लिखा जा सकता है।",
+      "s.conn.wifiErr.saveFailed": "बदलाव सहेजा नहीं जा सका, इसलिए कुछ नहीं बदला। जाँचें कि PhoneDeck सेटिंग फ़ोल्डर में लिखा जा सकता है।",
       "s.conn.unauthorized": "इस्तेमाल करने के लिए फ़ोन पर USB डीबगिंग की अनुमति दें: {serials}"
     }
   },
@@ -1009,7 +1009,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "Odpovědělo jiné zařízení",
       "s.conn.wifiRetry": "další pokus za {n} s",
       "s.conn.wifiErr.identityMismatch": "Na zapamatované adrese odpovědělo jiné zařízení. Připojte telefon znovu.",
-      "s.conn.wifiErr.saveFailed": "Změnu se nepodařilo uložit, takže se nic nezměnilo. Zkontrolujte, zda lze zapisovat do složky nastavení PhoneBox.",
+      "s.conn.wifiErr.saveFailed": "Změnu se nepodařilo uložit, takže se nic nezměnilo. Zkontrolujte, zda lze zapisovat do složky nastavení PhoneDeck.",
       "s.conn.unauthorized": "Chcete-li telefon používat, povolte na něm ladění USB: {serials}"
     }
   },
@@ -1055,7 +1055,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "استجاب جهاز آخر",
       "s.conn.wifiRetry": "المحاولة التالية بعد {n} ث",
       "s.conn.wifiErr.identityMismatch": "استجاب جهاز آخر على العنوان المحفوظ. اتصل بالهاتف مرة أخرى.",
-      "s.conn.wifiErr.saveFailed": "تعذّر حفظ التغيير، لذا لم يتغيّر شيء. تحقّق من إمكانية الكتابة في مجلد إعدادات PhoneBox.",
+      "s.conn.wifiErr.saveFailed": "تعذّر حفظ التغيير، لذا لم يتغيّر شيء. تحقّق من إمكانية الكتابة في مجلد إعدادات PhoneDeck.",
       "s.conn.unauthorized": "اسمح بتصحيح أخطاء USB على الهاتف لاستخدامه: {serials}"
     }
   },
@@ -1101,7 +1101,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "另一部裝置回應了",
       "s.conn.wifiRetry": "{n} 秒後重試",
       "s.conn.wifiErr.identityMismatch": "已記住的位址上有另一部裝置回應。請重新連線手機。",
-      "s.conn.wifiErr.saveFailed": "無法儲存變更，因此沒有任何改變。請檢查 PhoneBox 設定資料夾是否可寫入。",
+      "s.conn.wifiErr.saveFailed": "無法儲存變更，因此沒有任何改變。請檢查 PhoneDeck 設定資料夾是否可寫入。",
       "s.conn.unauthorized": "請在手機上允許 USB 偵錯以使用它：{serials}"
     }
   },
@@ -1147,7 +1147,7 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
       "s.conn.wifiState.identityMismatch": "دستگاه دیگری پاسخ داد",
       "s.conn.wifiRetry": "تلاش بعدی تا {n} ثانیه دیگر",
       "s.conn.wifiErr.identityMismatch": "دستگاه دیگری در نشانی به خاطر سپرده‌شده پاسخ داد. دوباره به گوشی وصل شوید.",
-      "s.conn.wifiErr.saveFailed": "تغییر ذخیره نشد، پس چیزی عوض نشد. بررسی کنید که پوشه تنظیمات PhoneBox قابل نوشتن باشد.",
+      "s.conn.wifiErr.saveFailed": "تغییر ذخیره نشد، پس چیزی عوض نشد. بررسی کنید که پوشه تنظیمات PhoneDeck قابل نوشتن باشد.",
       "s.conn.unauthorized": "برای استفاده از گوشی، اشکال‌زدایی USB را روی آن مجاز کنید: {serials}"
     }
   }

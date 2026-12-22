@@ -2,8 +2,8 @@
 window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData || {}, {
   "en": {
     "strings": {
-      "pq.needsApp": "Open this page in the PhoneBox app on an Android phone to see its play queue",
-      "pq.updateApp": "Update the PhoneBox app on this phone to see its play queue",
+      "pq.needsApp": "Open this page in the PhoneDeck app on an Android phone to see its play queue",
+      "pq.updateApp": "Update the PhoneDeck app on this phone to see its play queue",
       "pq.off": "Turn on “Show the phone’s music in Now playing” to see the phone’s play queue",
       "pq.nothing": "Nothing is playing on the phone",
       "pq.noQueue": "The music app on the phone shares no play queue",
@@ -17,8 +17,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "tr": {
     "strings": {
-      "pq.needsApp": "Çalma sırasını görmek için bu sayfayı bir Android telefonda PhoneBox uygulamasında aç",
-      "pq.updateApp": "Çalma sırasını görmek için bu telefondaki PhoneBox uygulamasını güncelle",
+      "pq.needsApp": "Çalma sırasını görmek için bu sayfayı bir Android telefonda PhoneDeck uygulamasında aç",
+      "pq.updateApp": "Çalma sırasını görmek için bu telefondaki PhoneDeck uygulamasını güncelle",
       "pq.off": "Telefonun çalma sırasını görmek için “Telefonun müziğini Şimdi çalıyor’da göster” seçeneğini aç",
       "pq.nothing": "Telefonda hiçbir şey çalmıyor",
       "pq.noQueue": "Telefondaki müzik uygulaması çalma sırası paylaşmıyor",
@@ -33,8 +33,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "de": {
     "strings": {
-      "pq.needsApp": "Öffne diese Seite in der PhoneBox-App auf einem Android-Telefon, um seine Wiedergabeliste zu sehen",
-      "pq.updateApp": "Aktualisiere die PhoneBox-App auf diesem Telefon, um seine Wiedergabeliste zu sehen",
+      "pq.needsApp": "Öffne diese Seite in der PhoneDeck-App auf einem Android-Telefon, um seine Wiedergabeliste zu sehen",
+      "pq.updateApp": "Aktualisiere die PhoneDeck-App auf diesem Telefon, um seine Wiedergabeliste zu sehen",
       "pq.off": "Schalte „Musik des Telefons unter „Wiedergabe“ anzeigen“ ein, um die Wiedergabeliste des Telefons zu sehen",
       "pq.nothing": "Auf dem Telefon läuft nichts",
       "pq.noQueue": "Die Musik-App auf dem Telefon teilt keine Wiedergabeliste",
@@ -49,8 +49,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "fr": {
     "strings": {
-      "pq.needsApp": "Ouvrez cette page dans l’application PhoneBox sur un téléphone Android pour voir sa file de lecture",
-      "pq.updateApp": "Mettez à jour l’application PhoneBox sur ce téléphone pour voir sa file de lecture",
+      "pq.needsApp": "Ouvrez cette page dans l’application PhoneDeck sur un téléphone Android pour voir sa file de lecture",
+      "pq.updateApp": "Mettez à jour l’application PhoneDeck sur ce téléphone pour voir sa file de lecture",
       "pq.off": "Activez « Afficher la musique du téléphone dans Lecture en cours » pour voir la file de lecture du téléphone",
       "pq.nothing": "Aucune lecture en cours sur le téléphone",
       "pq.noQueue": "L’application de musique du téléphone ne partage pas de file de lecture",
@@ -65,8 +65,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "es": {
     "strings": {
-      "pq.needsApp": "Abre esta página en la app PhoneBox de un teléfono Android para ver su cola de reproducción",
-      "pq.updateApp": "Actualiza la app PhoneBox de este teléfono para ver su cola de reproducción",
+      "pq.needsApp": "Abre esta página en la app PhoneDeck de un teléfono Android para ver su cola de reproducción",
+      "pq.updateApp": "Actualiza la app PhoneDeck de este teléfono para ver su cola de reproducción",
       "pq.off": "Activa «Mostrar la música del teléfono en Reproduciendo» para ver la cola de reproducción del teléfono",
       "pq.nothing": "No suena nada en el teléfono",
       "pq.noQueue": "La app de música del teléfono no comparte ninguna cola de reproducción",
@@ -81,8 +81,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "it": {
     "strings": {
-      "pq.needsApp": "Apri questa pagina nell’app PhoneBox su un telefono Android per vederne la coda di riproduzione",
-      "pq.updateApp": "Aggiorna l’app PhoneBox su questo telefono per vederne la coda di riproduzione",
+      "pq.needsApp": "Apri questa pagina nell’app PhoneDeck su un telefono Android per vederne la coda di riproduzione",
+      "pq.updateApp": "Aggiorna l’app PhoneDeck su questo telefono per vederne la coda di riproduzione",
       "pq.off": "Attiva «Mostra la musica del telefono in In riproduzione» per vedere la coda di riproduzione del telefono",
       "pq.nothing": "Sul telefono non è in riproduzione nulla",
       "pq.noQueue": "L’app musicale del telefono non condivide una coda di riproduzione",
@@ -97,8 +97,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pt": {
     "strings": {
-      "pq.needsApp": "Abra esta página na aplicação PhoneBox num telemóvel Android para ver a sua fila de reprodução",
-      "pq.updateApp": "Atualize a aplicação PhoneBox neste telemóvel para ver a sua fila de reprodução",
+      "pq.needsApp": "Abra esta página na aplicação PhoneDeck num telemóvel Android para ver a sua fila de reprodução",
+      "pq.updateApp": "Atualize a aplicação PhoneDeck neste telemóvel para ver a sua fila de reprodução",
       "pq.off": "Ative «Mostrar a música do telemóvel em A reproduzir» para ver a fila de reprodução do telemóvel",
       "pq.nothing": "Nada está a tocar no telemóvel",
       "pq.noQueue": "A aplicação de música do telemóvel não partilha uma fila de reprodução",
@@ -113,8 +113,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pt-BR": {
     "strings": {
-      "pq.needsApp": "Abra esta página no app PhoneBox em um celular Android para ver a fila de reprodução dele",
-      "pq.updateApp": "Atualize o app PhoneBox neste celular para ver a fila de reprodução dele",
+      "pq.needsApp": "Abra esta página no app PhoneDeck em um celular Android para ver a fila de reprodução dele",
+      "pq.updateApp": "Atualize o app PhoneDeck neste celular para ver a fila de reprodução dele",
       "pq.off": "Ative “Mostrar a música do telefone em Tocando agora” para ver a fila de reprodução do celular",
       "pq.nothing": "Nada está tocando no celular",
       "pq.noQueue": "O app de música do celular não compartilha uma fila de reprodução",
@@ -129,8 +129,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ro": {
     "strings": {
-      "pq.needsApp": "Deschideți această pagină în aplicația PhoneBox pe un telefon Android pentru a-i vedea coada de redare",
-      "pq.updateApp": "Actualizați aplicația PhoneBox pe acest telefon pentru a-i vedea coada de redare",
+      "pq.needsApp": "Deschideți această pagină în aplicația PhoneDeck pe un telefon Android pentru a-i vedea coada de redare",
+      "pq.updateApp": "Actualizați aplicația PhoneDeck pe acest telefon pentru a-i vedea coada de redare",
       "pq.off": "Activați „Afișează muzica telefonului în „În redare”” pentru a vedea coada de redare a telefonului",
       "pq.nothing": "Nu se redă nimic pe telefon",
       "pq.noQueue": "Aplicația de muzică de pe telefon nu partajează o coadă de redare",
@@ -145,8 +145,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "nl": {
     "strings": {
-      "pq.needsApp": "Open deze pagina in de PhoneBox-app op een Android-telefoon om de afspeelwachtrij te zien",
-      "pq.updateApp": "Werk de PhoneBox-app op deze telefoon bij om de afspeelwachtrij te zien",
+      "pq.needsApp": "Open deze pagina in de PhoneDeck-app op een Android-telefoon om de afspeelwachtrij te zien",
+      "pq.updateApp": "Werk de PhoneDeck-app op deze telefoon bij om de afspeelwachtrij te zien",
       "pq.off": "Zet ‘Muziek van de telefoon tonen in Nu aan het spelen’ aan om de afspeelwachtrij van de telefoon te zien",
       "pq.nothing": "Er speelt niets op de telefoon",
       "pq.noQueue": "De muziekapp op de telefoon deelt geen afspeelwachtrij",
@@ -161,8 +161,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "pl": {
     "strings": {
-      "pq.needsApp": "Otwórz tę stronę w aplikacji PhoneBox na telefonie z Androidem, aby zobaczyć jego kolejkę odtwarzania",
-      "pq.updateApp": "Zaktualizuj aplikację PhoneBox na tym telefonie, aby zobaczyć jego kolejkę odtwarzania",
+      "pq.needsApp": "Otwórz tę stronę w aplikacji PhoneDeck na telefonie z Androidem, aby zobaczyć jego kolejkę odtwarzania",
+      "pq.updateApp": "Zaktualizuj aplikację PhoneDeck na tym telefonie, aby zobaczyć jego kolejkę odtwarzania",
       "pq.off": "Włącz „Pokazuj muzykę z telefonu w Teraz odtwarzane”, aby zobaczyć kolejkę odtwarzania telefonu",
       "pq.nothing": "Na telefonie nic nie gra",
       "pq.noQueue": "Aplikacja muzyczna na telefonie nie udostępnia kolejki odtwarzania",
@@ -177,8 +177,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ru": {
     "strings": {
-      "pq.needsApp": "Откройте эту страницу в приложении PhoneBox на телефоне Android, чтобы увидеть его очередь воспроизведения",
-      "pq.updateApp": "Обновите приложение PhoneBox на этом телефоне, чтобы увидеть его очередь воспроизведения",
+      "pq.needsApp": "Откройте эту страницу в приложении PhoneDeck на телефоне Android, чтобы увидеть его очередь воспроизведения",
+      "pq.updateApp": "Обновите приложение PhoneDeck на этом телефоне, чтобы увидеть его очередь воспроизведения",
       "pq.off": "Включите «Показывать музыку телефона в «Сейчас играет»», чтобы увидеть очередь воспроизведения телефона",
       "pq.nothing": "На телефоне ничего не играет",
       "pq.noQueue": "Музыкальное приложение на телефоне не делится очередью воспроизведения",
@@ -193,8 +193,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "el": {
     "strings": {
-      "pq.needsApp": "Ανοίξτε αυτή τη σελίδα στην εφαρμογή PhoneBox σε τηλέφωνο Android για να δείτε την ουρά αναπαραγωγής του",
-      "pq.updateApp": "Ενημερώστε την εφαρμογή PhoneBox σε αυτό το τηλέφωνο για να δείτε την ουρά αναπαραγωγής του",
+      "pq.needsApp": "Ανοίξτε αυτή τη σελίδα στην εφαρμογή PhoneDeck σε τηλέφωνο Android για να δείτε την ουρά αναπαραγωγής του",
+      "pq.updateApp": "Ενημερώστε την εφαρμογή PhoneDeck σε αυτό το τηλέφωνο για να δείτε την ουρά αναπαραγωγής του",
       "pq.off": "Ενεργοποιήστε το «Εμφάνιση της μουσικής του τηλεφώνου στο «Παίζει τώρα»» για να δείτε την ουρά αναπαραγωγής του τηλεφώνου",
       "pq.nothing": "Δεν παίζει τίποτα στο τηλέφωνο",
       "pq.noQueue": "Η εφαρμογή μουσικής του τηλεφώνου δεν μοιράζεται ουρά αναπαραγωγής",
@@ -209,8 +209,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "vi": {
     "strings": {
-      "pq.needsApp": "Mở trang này trong ứng dụng PhoneBox trên điện thoại Android để xem hàng đợi phát của nó",
-      "pq.updateApp": "Cập nhật ứng dụng PhoneBox trên điện thoại này để xem hàng đợi phát của nó",
+      "pq.needsApp": "Mở trang này trong ứng dụng PhoneDeck trên điện thoại Android để xem hàng đợi phát của nó",
+      "pq.updateApp": "Cập nhật ứng dụng PhoneDeck trên điện thoại này để xem hàng đợi phát của nó",
       "pq.off": "Bật “Hiện nhạc của điện thoại trong Đang phát” để xem hàng đợi phát của điện thoại",
       "pq.nothing": "Điện thoại không phát gì",
       "pq.noQueue": "Ứng dụng nhạc trên điện thoại không chia sẻ hàng đợi phát",
@@ -225,8 +225,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "zh": {
     "strings": {
-      "pq.needsApp": "在 Android 手机上的 PhoneBox 应用中打开此页面，即可查看其播放队列",
-      "pq.updateApp": "更新这部手机上的 PhoneBox 应用，即可查看其播放队列",
+      "pq.needsApp": "在 Android 手机上的 PhoneDeck 应用中打开此页面，即可查看其播放队列",
+      "pq.updateApp": "更新这部手机上的 PhoneDeck 应用，即可查看其播放队列",
       "pq.off": "打开“在‘正在播放’中显示手机的音乐”，即可查看手机的播放队列",
       "pq.nothing": "手机上没有在播放",
       "pq.noQueue": "手机上的音乐应用未共享播放队列",
@@ -241,8 +241,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ja": {
     "strings": {
-      "pq.needsApp": "Android スマホの PhoneBox アプリでこのページを開くと、再生キューが表示されます",
-      "pq.updateApp": "再生キューを表示するには、このスマホの PhoneBox アプリを更新してください",
+      "pq.needsApp": "Android スマホの PhoneDeck アプリでこのページを開くと、再生キューが表示されます",
+      "pq.updateApp": "再生キューを表示するには、このスマホの PhoneDeck アプリを更新してください",
       "pq.off": "スマホの再生キューを表示するには「スマホの音楽を「再生中」に表示」をオンにしてください",
       "pq.nothing": "スマホで何も再生されていません",
       "pq.noQueue": "スマホの音楽アプリは再生キューを共有していません",
@@ -257,8 +257,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ko": {
     "strings": {
-      "pq.needsApp": "재생 대기열을 보려면 Android 휴대전화의 PhoneBox 앱에서 이 페이지를 여세요",
-      "pq.updateApp": "재생 대기열을 보려면 이 휴대전화의 PhoneBox 앱을 업데이트하세요",
+      "pq.needsApp": "재생 대기열을 보려면 Android 휴대전화의 PhoneDeck 앱에서 이 페이지를 여세요",
+      "pq.updateApp": "재생 대기열을 보려면 이 휴대전화의 PhoneDeck 앱을 업데이트하세요",
       "pq.off": "휴대전화의 재생 대기열을 보려면 ‘휴대전화 음악을 ‘재생 중’에 표시’를 켜세요",
       "pq.nothing": "휴대전화에서 재생 중인 것이 없습니다",
       "pq.noQueue": "휴대전화의 음악 앱이 재생 대기열을 공유하지 않습니다",
@@ -273,8 +273,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "id": {
     "strings": {
-      "pq.needsApp": "Buka halaman ini di aplikasi PhoneBox pada ponsel Android untuk melihat antrean putarnya",
-      "pq.updateApp": "Perbarui aplikasi PhoneBox di ponsel ini untuk melihat antrean putarnya",
+      "pq.needsApp": "Buka halaman ini di aplikasi PhoneDeck pada ponsel Android untuk melihat antrean putarnya",
+      "pq.updateApp": "Perbarui aplikasi PhoneDeck di ponsel ini untuk melihat antrean putarnya",
       "pq.off": "Aktifkan “Tampilkan musik ponsel di Sedang diputar” untuk melihat antrean putar ponsel",
       "pq.nothing": "Tidak ada yang diputar di ponsel",
       "pq.noQueue": "Aplikasi musik di ponsel tidak membagikan antrean putar",
@@ -289,8 +289,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "th": {
     "strings": {
-      "pq.needsApp": "เปิดหน้านี้ในแอป PhoneBox บนโทรศัพท์ Android เพื่อดูคิวการเล่น",
-      "pq.updateApp": "อัปเดตแอป PhoneBox บนโทรศัพท์เครื่องนี้เพื่อดูคิวการเล่น",
+      "pq.needsApp": "เปิดหน้านี้ในแอป PhoneDeck บนโทรศัพท์ Android เพื่อดูคิวการเล่น",
+      "pq.updateApp": "อัปเดตแอป PhoneDeck บนโทรศัพท์เครื่องนี้เพื่อดูคิวการเล่น",
       "pq.off": "เปิด “แสดงเพลงของโทรศัพท์ใน “กำลังเล่น”” เพื่อดูคิวการเล่นของโทรศัพท์",
       "pq.nothing": "โทรศัพท์ไม่ได้เล่นอะไรอยู่",
       "pq.noQueue": "แอปเพลงในโทรศัพท์ไม่ได้แชร์คิวการเล่น",
@@ -305,8 +305,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "uk": {
     "strings": {
-      "pq.needsApp": "Відкрийте цю сторінку в застосунку PhoneBox на телефоні Android, щоб побачити його чергу відтворення",
-      "pq.updateApp": "Оновіть застосунок PhoneBox на цьому телефоні, щоб побачити його чергу відтворення",
+      "pq.needsApp": "Відкрийте цю сторінку в застосунку PhoneDeck на телефоні Android, щоб побачити його чергу відтворення",
+      "pq.updateApp": "Оновіть застосунок PhoneDeck на цьому телефоні, щоб побачити його чергу відтворення",
       "pq.off": "Увімкніть «Показувати музику телефона в «Зараз грає»», щоб побачити чергу відтворення телефона",
       "pq.nothing": "На телефоні нічого не грає",
       "pq.noQueue": "Музичний застосунок на телефоні не ділиться чергою відтворення",
@@ -321,8 +321,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "hi": {
     "strings": {
-      "pq.needsApp": "चलाने की कतार देखने के लिए यह पेज किसी Android फ़ोन पर PhoneBox ऐप में खोलें",
-      "pq.updateApp": "चलाने की कतार देखने के लिए इस फ़ोन पर PhoneBox ऐप अपडेट करें",
+      "pq.needsApp": "चलाने की कतार देखने के लिए यह पेज किसी Android फ़ोन पर PhoneDeck ऐप में खोलें",
+      "pq.updateApp": "चलाने की कतार देखने के लिए इस फ़ोन पर PhoneDeck ऐप अपडेट करें",
       "pq.off": "फ़ोन की चलाने की कतार देखने के लिए “फ़ोन का संगीत «अभी चल रहा है» में दिखाएँ” चालू करें",
       "pq.nothing": "फ़ोन पर कुछ नहीं चल रहा है",
       "pq.noQueue": "फ़ोन का संगीत ऐप चलाने की कतार साझा नहीं करता",
@@ -337,8 +337,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "cs": {
     "strings": {
-      "pq.needsApp": "Otevřete tuto stránku v aplikaci PhoneBox na telefonu s Androidem, abyste viděli jeho frontu přehrávání",
-      "pq.updateApp": "Aktualizujte aplikaci PhoneBox v tomto telefonu, abyste viděli jeho frontu přehrávání",
+      "pq.needsApp": "Otevřete tuto stránku v aplikaci PhoneDeck na telefonu s Androidem, abyste viděli jeho frontu přehrávání",
+      "pq.updateApp": "Aktualizujte aplikaci PhoneDeck v tomto telefonu, abyste viděli jeho frontu přehrávání",
       "pq.off": "Zapněte „Zobrazit hudbu z telefonu v Právě hraje“, abyste viděli frontu přehrávání telefonu",
       "pq.nothing": "V telefonu nic nehraje",
       "pq.noQueue": "Hudební aplikace v telefonu nesdílí frontu přehrávání",
@@ -353,8 +353,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "ar": {
     "strings": {
-      "pq.needsApp": "افتح هذه الصفحة في تطبيق PhoneBox على هاتف Android لترى قائمة التشغيل التالية",
-      "pq.updateApp": "حدّث تطبيق PhoneBox على هذا الهاتف لترى قائمة التشغيل التالية",
+      "pq.needsApp": "افتح هذه الصفحة في تطبيق PhoneDeck على هاتف Android لترى قائمة التشغيل التالية",
+      "pq.updateApp": "حدّث تطبيق PhoneDeck على هذا الهاتف لترى قائمة التشغيل التالية",
       "pq.off": "شغّل «عرض موسيقى الهاتف في «قيد التشغيل»» لترى قائمة التشغيل التالية في الهاتف",
       "pq.nothing": "لا يُشغَّل شيء على الهاتف",
       "pq.noQueue": "تطبيق الموسيقى على الهاتف لا يشارك قائمة التشغيل التالية",
@@ -369,8 +369,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "fa": {
     "strings": {
-      "pq.needsApp": "برای دیدن صف پخش، این صفحه را در برنامهٔ PhoneBox روی یک گوشی اندرویدی باز کنید",
-      "pq.updateApp": "برای دیدن صف پخش، برنامهٔ PhoneBox را روی این گوشی به‌روز کنید",
+      "pq.needsApp": "برای دیدن صف پخش، این صفحه را در برنامهٔ PhoneDeck روی یک گوشی اندرویدی باز کنید",
+      "pq.updateApp": "برای دیدن صف پخش، برنامهٔ PhoneDeck را روی این گوشی به‌روز کنید",
       "pq.off": "برای دیدن صف پخش گوشی، «نمایش موسیقی گوشی در «در حال پخش»» را روشن کنید",
       "pq.nothing": "چیزی روی گوشی پخش نمی‌شود",
       "pq.noQueue": "برنامهٔ موسیقی گوشی صف پخشی به اشتراک نمی‌گذارد",
@@ -385,8 +385,8 @@ window.PhoneBoxLocaleData = Object.assign(pbNightMerge(window.PhoneBoxLocaleData
   },
   "zh-Hant": {
     "strings": {
-      "pq.needsApp": "在 Android 手機上的 PhoneBox 應用程式中開啟此頁面，即可查看其播放佇列",
-      "pq.updateApp": "更新這支手機上的 PhoneBox 應用程式，即可查看其播放佇列",
+      "pq.needsApp": "在 Android 手機上的 PhoneDeck 應用程式中開啟此頁面，即可查看其播放佇列",
+      "pq.updateApp": "更新這支手機上的 PhoneDeck 應用程式，即可查看其播放佇列",
       "pq.off": "開啟「在『正在播放』中顯示手機的音樂」，即可查看手機的播放佇列",
       "pq.nothing": "手機上沒有在播放",
       "pq.noQueue": "手機上的音樂應用程式未分享播放佇列",
