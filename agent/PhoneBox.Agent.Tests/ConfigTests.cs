@@ -936,6 +936,17 @@ public class ConfigTests
     {
         var c = Load("""{ "pages": [ { "type": "procs", "options": { "allowKill": false } } ] }""");
         Assert.False(c.Pages.Single().Widgets!.Single(w => w.Type == "processes").Bool("allowKill"));
+        c = Load("""{ "pages": [ { "type": "procs", "options": { "allowKill": true } } ] }""");
+        Assert.True(c.Pages.Single().Widgets!.Single(w => w.Type == "processes").Bool("allowKill"));
+    }
+
+    [Fact]
+    public void LegacyProcessPageWithoutTheKillSettingLeavesKillingOff()
+    {
+        // PhoneDeck: an old page that never said allowKill must not turn it on
+        var c = Load("""{ "pages": [ { "type": "procs" } ] }""");
+        Assert.False(c.Pages.Single().Widgets!.Single(w => w.Type == "processes").Bool("allowKill"));
+        Assert.False(c.AllowKill());
     }
 
     [Fact]

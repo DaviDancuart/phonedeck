@@ -3039,7 +3039,8 @@ public sealed partial class ConfigStore(string path)
                 else if (!On("github")) { ws.RemoveAll(w => w.Type == "github"); if (Find("sessions") is { } s) s.W = 12; }
                 break;
             case "procs":
-                Find("processes")?.Set("allowKill", On("allowKill"));
+                // PhoneDeck: sem a opção gravada, o encerramento pelo celular fica desligado
+                Find("processes")?.Set("allowKill", On("allowKill", false));
                 break;
             case "deck":
                 if (p.Options?.TryGetValue("columns", out var cols) == true && cols.ValueKind == JsonValueKind.Number && cols.TryGetInt32(out var n)) Find("shortcuts")?.Set("columns", n);
