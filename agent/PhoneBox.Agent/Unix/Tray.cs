@@ -26,8 +26,8 @@ public sealed class Tray(ILogger<Tray> log, AgentEndpoint endpoint, UsbTrust? tr
         try
         {
             _ = OperatingSystem.IsMacOS()
-                ? await new OsaScriptNotifier().PostAsync("PhoneBox", "", text, null, null, CancellationToken.None)
-                : await OsaScriptNotifier.Run("notify-send", ["PhoneBox", text], 5000, CancellationToken.None);
+                ? await new OsaScriptNotifier().PostAsync("PhoneDeck", "", text, null, null, CancellationToken.None)
+                : await OsaScriptNotifier.Run("notify-send", ["PhoneDeck", text], 5000, CancellationToken.None);
         }
         catch (Exception) { } // no desktop to show it on: the log line stands
     }
@@ -35,13 +35,13 @@ public sealed class Tray(ILogger<Tray> log, AgentEndpoint endpoint, UsbTrust? tr
     /// <summary>Says why the agent stops before it starts (#710): on stderr, and as a notification where there is a desktop.</summary>
     public static void ShowPortProblem(ConfigStore config, int port, string? program, bool reserved)
     {
-        var text = reserved ? $"PhoneBox can't start: port {port} is reserved by the system."
-            : $"PhoneBox can't start: port {port} is used by {program ?? "another program"}. Close that program and start PhoneBox again.";
+        var text = reserved ? $"PhoneDeck can't start: port {port} is reserved by the system."
+            : $"PhoneDeck can't start: port {port} is used by {program ?? "another program"}. Close that program and start PhoneDeck again.";
         Console.Error.WriteLine(text);
         // false when there is no osascript or notify-send, or no desktop session to show it in
         _ = (OperatingSystem.IsMacOS()
-            ? new OsaScriptNotifier().PostAsync("PhoneBox", "", text, null, null, CancellationToken.None)
-            : OsaScriptNotifier.Run("notify-send", ["PhoneBox", text], 5000, CancellationToken.None)).GetAwaiter().GetResult();
+            ? new OsaScriptNotifier().PostAsync("PhoneDeck", "", text, null, null, CancellationToken.None)
+            : OsaScriptNotifier.Run("notify-send", ["PhoneDeck", text], 5000, CancellationToken.None)).GetAwaiter().GetResult();
     }
 }
 

@@ -1,4 +1,4 @@
-PhoneBox agent: third-party software
+PhoneDeck agent: third-party software
 
 The release agent is self-contained: it includes the .NET runtime and ASP.NET Core, QRCoder, MQTTnet, MailKitLite and
 MimeKitLite, Microsoft.Data.Sqlite (with SQLitePCLRaw and SQLite, below), and on Windows also Windows Forms, the C#/WinRT

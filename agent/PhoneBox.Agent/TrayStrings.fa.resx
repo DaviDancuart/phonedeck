@@ -37,22 +37,22 @@
         <value>گوشی متصل نیست</value>
     </data>
     <data xml:space="preserve" name="tooltipConnected">
-        <value>⁦PhoneBox⁩ — گوشی متصل است</value>
+        <value>⁦PhoneDeck⁩ — گوشی متصل است</value>
     </data>
     <data xml:space="preserve" name="tooltipWaiting">
-        <value>⁦PhoneBox⁩ — در انتظار گوشی</value>
+        <value>⁦PhoneDeck⁩ — در انتظار گوشی</value>
     </data>
     <data xml:space="preserve" name="autostartError">
         <value>تغییر میانبر راه‌اندازی خودکار ممکن نشد: ⁨{0}⁩</value>
     </data>
     <data xml:space="preserve" name="portTaken">
-        <value>اجرای PhoneBox ممکن نیست: پورت ⁨{0}⁩ توسط ⁨{1}⁩ استفاده می‌شود. آن برنامه را ببندید و دوباره PhoneBox را اجرا کنید.</value>
+        <value>اجرای PhoneDeck ممکن نیست: پورت ⁨{0}⁩ توسط ⁨{1}⁩ استفاده می‌شود. آن برنامه را ببندید و دوباره PhoneDeck را اجرا کنید.</value>
     </data>
     <data xml:space="preserve" name="portTakenUnknown">
-        <value>اجرای PhoneBox ممکن نیست: برنامه دیگری از پورت ⁨{0}⁩ استفاده می‌کند. آن برنامه را ببندید و دوباره PhoneBox را اجرا کنید.</value>
+        <value>اجرای PhoneDeck ممکن نیست: برنامه دیگری از پورت ⁨{0}⁩ استفاده می‌کند. آن برنامه را ببندید و دوباره PhoneDeck را اجرا کنید.</value>
     </data>
     <data xml:space="preserve" name="portReserved">
-        <value>اجرای PhoneBox ممکن نیست: پورت ⁨{0}⁩ توسط Windows رزرو شده است. راه‌اندازی مجدد رایانه معمولاً آن را آزاد می‌کند. برای دیدن پورت‌های رزروشده اجرا کنید: ⁨netsh interface ipv4 show excludedportrange protocol=tcp⁩</value>
+        <value>اجرای PhoneDeck ممکن نیست: پورت ⁨{0}⁩ توسط Windows رزرو شده است. راه‌اندازی مجدد رایانه معمولاً آن را آزاد می‌کند. برای دیدن پورت‌های رزروشده اجرا کنید: ⁨netsh interface ipv4 show excludedportrange protocol=tcp⁩</value>
     </data>
     <data xml:space="preserve" name="usbWaiting">
         <value>{0} با USB وصل است و منتظر است به آن اعتماد کنید. برای باز کردن تنظیمات کلیک کنید.</value>

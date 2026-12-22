@@ -308,7 +308,7 @@ public sealed partial class DiscordMonitor
             // the current-channel bar may only stop a share; starting one needs the Discord widget's own Control
             if (!WidgetControl(cfg) && !(action == "stop" && BarControl(cfg))) return new("control", "controlling Discord is turned off in the widget's settings");
             if (!cfg.Discord.ScreenShare) return new("off", "screen share is turned off");
-            return ShareOn ? null : new("notAllowed", "Discord has not allowed PhoneBox to share the screen");
+            return ShareOn ? null : new("notAllowed", "Discord has not allowed PhoneDeck to share the screen");
         }
     }
 }

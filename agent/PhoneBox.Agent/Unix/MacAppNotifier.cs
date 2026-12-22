@@ -82,15 +82,15 @@ internal sealed class MacAppNotifier : IMacNotifier, IWarmable, IDisposable
             var (exit, _) = await _run(ExecutablePath, [], NotifierBundle.RequestJson(title, subtitle, body, iconPng, replaceId), PostTimeout, ct);
             if (exit == 0) { _failures = 0; return true; }
             if (exit == 3) { _failures = 0; _deniedAt = _clock(); SetState(NotifierState.NotAllowed); return false; }
-            if (exit == 5) { _failures = 0; _deniedAt = _clock(); SetState(NotifierState.Undecided, "macOS has not been told yet whether PhoneBox may show notifications"); return false; }
-            if (++_failures >= MaxConsecutiveFailures) SetState(NotifierState.Unavailable, "the PhoneBox notifier stopped answering; falling back to osascript");
+            if (exit == 5) { _failures = 0; _deniedAt = _clock(); SetState(NotifierState.Undecided, "macOS has not been told yet whether PhoneDeck may show notifications"); return false; }
+            if (++_failures >= MaxConsecutiveFailures) SetState(NotifierState.Unavailable, "the PhoneDeck notifier stopped answering; falling back to osascript");
             return false;
         }
         catch (OperationCanceledException) { throw; }
         catch (Exception ex)
         {
-            _log.LogWarning("the PhoneBox notifier did not run: {Error}", ex.GetType().Name);
-            if (++_failures >= MaxConsecutiveFailures) SetState(NotifierState.Unavailable, "the PhoneBox notifier failed repeatedly; falling back to osascript");
+            _log.LogWarning("the PhoneDeck notifier did not run: {Error}", ex.GetType().Name);
+            if (++_failures >= MaxConsecutiveFailures) SetState(NotifierState.Unavailable, "the PhoneDeck notifier failed repeatedly; falling back to osascript");
             return false;
         }
     }
@@ -140,7 +140,7 @@ internal sealed class MacAppNotifier : IMacNotifier, IWarmable, IDisposable
             var exit = await RunModeAsync("--authorize", AuthorizeTimeout, ct);
             _deniedAt = _clock();
             if (exit == 0) SetState(NotifierState.Ready);
-            else if (exit == 3) SetState(NotifierState.NotAllowed, "notifications are not allowed for PhoneBox in System Settings › Notifications");
+            else if (exit == 3) SetState(NotifierState.NotAllowed, "notifications are not allowed for PhoneDeck in System Settings › Notifications");
             else SetState(NotifierState.Undecided, "the permission question was not answered"); // asked again later, not given up on
         }
         catch (OperationCanceledException) { throw; }
@@ -154,8 +154,8 @@ internal sealed class MacAppNotifier : IMacNotifier, IWarmable, IDisposable
     {
         if (_state == state) return;
         _state = state;
-        if (state == NotifierState.Ready) _log.LogInformation("phone notifications now show the PhoneBox icon and the phone app's icon");
-        else if (why is not null) _log.LogInformation("phone notifications use the plain macOS notification (PhoneBox icon not available: {Why})", why);
+        if (state == NotifierState.Ready) _log.LogInformation("phone notifications now show the PhoneDeck icon and the phone app's icon");
+        else if (why is not null) _log.LogInformation("phone notifications use the plain macOS notification (PhoneDeck icon not available: {Why})", why);
     }
 
     internal static string? FindSwiftc() => NotifierBundle.FindSwiftc(() => Sh.Run("/usr/bin/xcode-select", "-p")?.Trim(), File.Exists);

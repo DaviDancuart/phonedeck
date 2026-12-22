@@ -161,13 +161,13 @@ internal static class MacMenuBar
         try
         {
             var button = Send(item, Sel("button"));
-            var image = Send(Cls("NSImage"), Sel("imageWithSystemSymbolName:accessibilityDescription:"), Str("iphone"), Str("PhoneBox"));
+            var image = Send(Cls("NSImage"), Sel("imageWithSystemSymbolName:accessibilityDescription:"), Str("iphone"), Str("PhoneDeck"));
             if (image != IntPtr.Zero)
             {
                 Send(image, Sel("setTemplate:"), (IntPtr)1); // follows the menu bar's light/dark tint
                 Send(button, Sel("setImage:"), image);
             }
-            else Send(button, Sel("setTitle:"), Str("PhoneBox"));
+            else Send(button, Sel("setTitle:"), Str("PhoneDeck"));
             Send(item, Sel("setMenu:"), menu);
 
             Send(app, Sel("finishLaunching"));
@@ -262,7 +262,7 @@ internal static class MacMenuBar
         var app = UpdateService.BundleDir(AppContext.BaseDirectory);
         return
         [
-            new("PhoneBox " + AppPaths.Version),
+            new("PhoneDeck " + AppPaths.Version),
             new("Waiting for a phone…", DynamicTitle: () => PhoneTitle(ApprovalStore.LinkVia(adb.Connected))),
             MenuEntry.Separator,
             new("Open Settings", () => Open(settingsUrl), Key: ","),
@@ -279,7 +279,7 @@ internal static class MacMenuBar
                 DynamicTitle: () => MacLoginItem.OtherLoginItem ? "Start at Login (set up by setup.sh)" : "Start at Login",
                 Checked: () => MacLoginItem.Enabled || MacLoginItem.OtherLoginItem, Enabled: () => app is not null && !MacLoginItem.OtherLoginItem),
             MenuEntry.Separator,
-            new("Quit PhoneBox", () => { _quitting = true; life.StopApplication(); }, Key: "q"),
+            new("Quit PhoneDeck", () => { _quitting = true; life.StopApplication(); }, Key: "q"),
         ];
     }
 

@@ -105,7 +105,7 @@ public static class PiHook
                 return null;
             }
             if (File.Exists(path) && !Installed(path))
-                return $"{path} is not PhoneBox's extension; move it away to install the hook";
+                return $"{path} is not PhoneDeck's extension; move it away to install the hook";
             Directory.CreateDirectory(Path.GetDirectoryName(path)!);
             // owner-only like the rest of what PhoneBox writes: the file is run as code by the agent. Written next to it
             // first (a dot name that doesn't end in .ts, so the agent never loads it) and then moved over it: a write that
@@ -189,7 +189,7 @@ export default function (pi: any) {
     } catch {
       return; // no answer of any kind: the call goes on
     }
-    if (answer) return { block: true, reason: answer.reason ?? "Denied from the PhoneBox panel." };
+    if (answer) return { block: true, reason: answer.reason ?? "Denied from the PhoneDeck panel." };
   });
 }
 """;
@@ -210,7 +210,7 @@ export default function (pi: any) {
             sessionPrefix: null, allowQuestions: false, c.Claude.TimeoutSec);
         // allow, and every "no answer" case, leave the call as it was: this hook can stop a tool, never run one
         return decision == "deny"
-            ? new { block = true, reason = "Denied from the PhoneBox panel." }
+            ? new { block = true, reason = "Denied from the PhoneDeck panel." }
             : null;
     }
 

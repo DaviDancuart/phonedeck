@@ -37,22 +37,22 @@
         <value>Телефон не подключён</value>
     </data>
     <data xml:space="preserve" name="tooltipConnected">
-        <value>PhoneBox — телефон подключён</value>
+        <value>PhoneDeck — телефон подключён</value>
     </data>
     <data xml:space="preserve" name="tooltipWaiting">
-        <value>PhoneBox — ожидание телефона</value>
+        <value>PhoneDeck — ожидание телефона</value>
     </data>
     <data xml:space="preserve" name="autostartError">
         <value>Не удалось изменить ярлык запуска: {0}</value>
     </data>
     <data xml:space="preserve" name="portTaken">
-        <value>PhoneBox не может запуститься: порт {0} занят программой {1}. Закройте эту программу и запустите PhoneBox снова.</value>
+        <value>PhoneDeck не может запуститься: порт {0} занят программой {1}. Закройте эту программу и запустите PhoneDeck снова.</value>
     </data>
     <data xml:space="preserve" name="portTakenUnknown">
-        <value>PhoneBox не может запуститься: порт {0} уже использует другая программа. Закройте эту программу и запустите PhoneBox снова.</value>
+        <value>PhoneDeck не может запуститься: порт {0} уже использует другая программа. Закройте эту программу и запустите PhoneDeck снова.</value>
     </data>
     <data xml:space="preserve" name="portReserved">
-        <value>PhoneBox не может запуститься: порт {0} зарезервирован Windows. Обычно его освобождает перезагрузка компьютера. Чтобы увидеть зарезервированные порты, выполните: netsh interface ipv4 show excludedportrange protocol=tcp</value>
+        <value>PhoneDeck не может запуститься: порт {0} зарезервирован Windows. Обычно его освобождает перезагрузка компьютера. Чтобы увидеть зарезервированные порты, выполните: netsh interface ipv4 show excludedportrange protocol=tcp</value>
     </data>
     <data xml:space="preserve" name="usbWaiting">
         <value>{0} подключён по USB и ждёт, пока вы ему доверитесь. Нажмите, чтобы открыть настройки.</value>

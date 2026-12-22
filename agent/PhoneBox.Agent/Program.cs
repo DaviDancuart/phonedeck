@@ -261,10 +261,10 @@ if (portProblem is "in-use" or "reserved")
     // access denied with no listener: a range Windows keeps for itself (with one: a program holding the port exclusively)
     var reserved = portProblem == "reserved" && program is null;
     if (reserved)
-        app.Logger.LogCritical("PhoneBox can't start: port {Port} is reserved by the system{Hint}", Port, OperatingSystem.IsWindows()
+        app.Logger.LogCritical("PhoneDeck can't start: port {Port} is reserved by the system{Hint}", Port, OperatingSystem.IsWindows()
             ? "; `netsh interface ipv4 show excludedportrange protocol=tcp` lists the ports Windows reserves, and restarting the computer usually frees it" : "");
     else
-        app.Logger.LogCritical("PhoneBox can't start: port {Port} is used by {Program}. Close that program and start PhoneBox again",
+        app.Logger.LogCritical("PhoneDeck can't start: port {Port} is used by {Program}. Close that program and start PhoneDeck again",
             Port, program ?? "another program");
     Tray.ShowPortProblem(configStore, Port, program, reserved);
     // Started by hand: the message says it, and the agent stops. Under systemd or launchd it is meant to come up by itself
@@ -348,7 +348,7 @@ app.MapPost("/api/controls/spotify/disconnect", async (SpotifyControl spotify, C
 app.MapGet("/api/controls/spotify/callback", async (string? state, string? code, SpotifyControl spotify, CancellationToken ct) =>
 {
     try { return state is not null && code is not null && await spotify.Complete(state, code, ct)
-        ? Results.Text("Spotify connected. Return to PhoneBox settings; this tab can be closed.", "text/plain")
+        ? Results.Text("Spotify connected. Return to PhoneDeck settings; this tab can be closed.", "text/plain")
         : Results.BadRequest("Spotify sign-in expired or was refused. Start again from desktop settings."); }
     catch (Exception ex) when (!ct.IsCancellationRequested)
     {
@@ -2338,7 +2338,7 @@ app.MapDelete("/api/settings/sound", (string kind, HttpRequest req, ConfigStore 
 });
 
 app.Lifetime.ApplicationStarted.Register(() =>
-    app.Logger.LogInformation("PhoneBox agent {Version} ready on http://127.0.0.1:{Port}, phone USB port {UsbPort} (config: {Path})",
+    app.Logger.LogInformation("PhoneDeck agent {Version} ready on http://127.0.0.1:{Port}, phone USB port {UsbPort} (config: {Path})",
         AppPaths.Version, Port, usb.Port, configPath));
 // --open-settings: the Linux package's launcher starts the agent with it, so a start from the applications menu opens the
 // settings page as a second launch does, once the agent listens (#1955). The systemd service does not pass it.

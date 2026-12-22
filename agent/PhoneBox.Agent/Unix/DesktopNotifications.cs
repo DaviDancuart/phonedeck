@@ -98,7 +98,7 @@ internal sealed partial class DesktopNotifications : IDisposable
 
     /// <summary>dbus-monitor on the session bus with the Notify match; lines to <paramref name="line"/>.</summary>
     private static IDisposable? Watch(string tool, Action<string> line, Action ended) =>
-        WatchLines(tool, ["--session", NotifyMatch], line, ended, "PhoneBox DesktopNotifications");
+        WatchLines(tool, ["--session", NotifyMatch], line, ended, "PhoneDeck DesktopNotifications");
 
     /// <summary>
     /// Starts a tool that reports changes one line at a time (dbus-monitor here, <c>pactl subscribe</c> for the volume):

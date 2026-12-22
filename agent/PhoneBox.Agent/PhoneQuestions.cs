@@ -97,7 +97,7 @@ internal sealed class PhoneQuestions(TimeProvider clock)
     private static object Tool(bool typed) => new
     {
         name = Name,
-        description = "Ask the user one short clarification on their paired PhoneBox instead of a chat question. "
+        description = "Ask the user one short clarification on their paired PhoneDeck instead of a chat question. "
             + "Use the user's language. Never send secrets, request authorization, or use this for permission prompts. "
             + (typed ? "They can also type a reply. " : "Give 1 to 6 distinct options. ")
             + "If unanswered, ask in chat. Do not repeat the same question on both surfaces.",

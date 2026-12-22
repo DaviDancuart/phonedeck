@@ -260,7 +260,7 @@ public sealed partial class AudioControl : IDisposable
     private static Func<Action<string>, Action, IDisposable?>? LinuxListen() =>
         OperatingSystem.IsLinux() && Sh.Which("pactl") is { } pactl
             // pactl translates its event lines ("Ereignis »change« auf Ziel #52"), as PulseDeckAudio's listings
-            ? (line, ended) => DesktopNotifications.WatchLines(pactl, ["subscribe"], line, ended, "PhoneBox volume watch", cLocale: true)
+            ? (line, ended) => DesktopNotifications.WatchLines(pactl, ["subscribe"], line, ended, "PhoneDeck volume watch", cLocale: true)
             : null;
 
     /// <summary>A line of <c>pactl subscribe</c> about an output or the server (its default output); not clients or streams.</summary>

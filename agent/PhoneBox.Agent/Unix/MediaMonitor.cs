@@ -324,7 +324,7 @@ public sealed class MediaMonitor : BackgroundService
         OperatingSystem.IsLinux()
             ? (line, ended) => Sh.Which("playerctl") is { } path // as ReadLinux: one installed later is found
                 ? DesktopNotifications.WatchLines(path, ["--all-players", "--follow", "metadata", "--format", PlayerctlFormat],
-                    line, ended, "PhoneBox media follow")
+                    line, ended, "PhoneDeck media follow")
                 : null
             : null;
 

@@ -263,7 +263,7 @@ public sealed partial class DiscordMonitor(ConfigStore config, ILogger<DiscordMo
         Task<RoomsPass>? roomsTask = null; // reads beside the loop, so a slow answer never holds up mute or deafen
         try
         {
-            _snap = Empty("Waiting for you to approve PhoneBox in Discord…");
+            _snap = Empty("Waiting for you to approve PhoneDeck in Discord…");
             var user = await Authenticate(cfg, ct);
             _loggedIn = true;
             log.LogInformation("discord: connected");
@@ -406,10 +406,10 @@ public sealed partial class DiscordMonitor(ConfigStore config, ILogger<DiscordMo
     // AUTHORIZE (asks you in Discord) → token exchange → AUTHENTICATE
     private async Task<string> Login(DiscordConfig cfg, string[] extras, CancellationToken ct)
     {
-        const string retry = " PhoneBox will not ask again until you change the Discord settings (or turn Discord off and save, wait a few seconds, then turn it on and save again).";
+        const string retry = " PhoneDeck will not ask again until you change the Discord settings (or turn Discord off and save, wait a few seconds, then turn it on and save again).";
         JsonNode? granted;
         try { granted = await Request("AUTHORIZE", AuthorizeArgs(cfg.ClientId, extras), null, ct, TimeSpan.FromMinutes(2)); }
-        catch (TimeoutException) { throw new LoginRefusedException("PhoneBox was not approved in Discord in time." + retry, prompt: true); }
+        catch (TimeoutException) { throw new LoginRefusedException("PhoneDeck was not approved in Discord in time." + retry, prompt: true); }
         catch (Exception ex) when (ex is not (OperationCanceledException or IOException)) { throw new LoginRefusedException(Refusal(ex.Message) + retry, prompt: true); }
         // no answer at all means the connection ended (Discord closed or restarted): that is not a refusal
         var code = granted?["code"]?.GetValue<string>() ?? throw new IOException("Discord closed the connection");
@@ -419,7 +419,7 @@ public sealed partial class DiscordMonitor(ConfigStore config, ILogger<DiscordMo
         {
             // approved in Discord, but the code couldn't be traded (discord.com unreachable, or its token service failing):
             // the code is single-use, so a retry would show the prompt again every 30 s; stop like after a refusal
-            throw new LoginRefusedException($"PhoneBox could not finish the Discord login ({ex.Message})." + retry);
+            throw new LoginRefusedException($"PhoneDeck could not finish the Discord login ({ex.Message})." + retry);
         }
         tokens = tokens
             ?? throw new LoginRefusedException("Discord refused the client secret or the redirect (add http://127.0.0.1 under OAuth2 › Redirects)." + retry);

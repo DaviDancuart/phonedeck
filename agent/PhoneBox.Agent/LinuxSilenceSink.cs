@@ -149,7 +149,7 @@ internal sealed class RealSilenceSinkSystem : ISilenceSinkSystem
 internal sealed class LinuxSilenceSink : IDisposable
 {
     public const string SinkNodeName = "phonebox-phone-audio";
-    private const string SinkDescription = "PhoneBox (Phone)";
+    private const string SinkDescription = "PhoneDeck (Phone)";
 
     private readonly ISilenceSinkSystem _sys;
     private readonly ILogger _log;

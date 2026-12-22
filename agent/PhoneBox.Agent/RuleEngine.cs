@@ -316,7 +316,7 @@ public sealed class RuleEngine(ConfigStore config, PushStore push, SessionMonito
                 }));
                 break;
             case "notify":
-                var title = r.Name.Length > 0 ? r.Name : "PhoneBox";
+                var title = r.Name.Length > 0 ? r.Name : "PhoneDeck";
                 var text = string.IsNullOrWhiteSpace(r.Text)
                     ? (r.HasDiscordEvent() ? "Discord" : detail)
                     : r.Text.Replace("{detail}", detail);

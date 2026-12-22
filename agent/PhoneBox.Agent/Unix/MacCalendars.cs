@@ -55,16 +55,16 @@ public sealed class MacCalendars : IMacCalendars
         <plist version="1.0"><dict>
         <key>CFBundleExecutable</key><string>{ExeName}</string>
         <key>CFBundleIdentifier</key><string>{BundleId}</string>
-        <key>CFBundleName</key><string>PhoneBox</string>
-        <key>CFBundleDisplayName</key><string>PhoneBox</string>
+        <key>CFBundleName</key><string>PhoneDeck</string>
+        <key>CFBundleDisplayName</key><string>PhoneDeck</string>
         <key>CFBundleIconFile</key><string>PhoneBox</string>
         <key>CFBundlePackageType</key><string>APPL</string>
         <key>CFBundleVersion</key><string>{version}</string>
         <key>CFBundleShortVersionString</key><string>1.0</string>
         <key>LSUIElement</key><true/>
         <key>LSMinimumSystemVersion</key><string>11.0</string>
-        <key>NSCalendarsUsageDescription</key><string>PhoneBox shows your upcoming events on your phone's Agenda widget and uses them in your rules. It only reads the calendars you pick.</string>
-        <key>NSCalendarsFullAccessUsageDescription</key><string>PhoneBox shows your upcoming events on your phone's Agenda widget and uses them in your rules. It only reads the calendars you pick.</string>
+        <key>NSCalendarsUsageDescription</key><string>PhoneDeck shows your upcoming events on your phone's Agenda widget and uses them in your rules. It only reads the calendars you pick.</string>
+        <key>NSCalendarsFullAccessUsageDescription</key><string>PhoneDeck shows your upcoming events on your phone's Agenda widget and uses them in your rules. It only reads the calendars you pick.</string>
         </dict></plist>
         """;
 
@@ -114,9 +114,9 @@ public sealed class MacCalendars : IMacCalendars
 
     internal static string WhyOf(int exit) => exit switch
     {
-        3 => "PhoneBox may not read the calendars: allow it in System Settings › Privacy & Security › Calendars",
-        5 => "macOS has not been told yet whether PhoneBox may read the calendars: add a calendar of this Mac in Settings to be asked",
-        _ => "the PhoneBox calendar reader did not answer",
+        3 => "PhoneDeck may not read the calendars: allow it in System Settings › Privacy & Security › Calendars",
+        5 => "macOS has not been told yet whether PhoneDeck may read the calendars: add a calendar of this Mac in Settings to be asked",
+        _ => "the PhoneDeck calendar reader did not answer",
     };
 
     /// <summary>Builds the program when it is missing or old; null when it is ready, otherwise why it is not.</summary>

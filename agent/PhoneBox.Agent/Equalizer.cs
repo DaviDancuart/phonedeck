@@ -449,7 +449,7 @@ public sealed class AudioEqualizer
             }
         var tgt = target is null ? "" : $" target.object = \"{target.Replace("\\", "\\\\").Replace("\"", "\\\"")}\"";
         return $$"""
-            # Written by PhoneBox for its Equalizer widget; it is rewritten whenever the equalizer starts.
+            # Written by PhoneDeck for its Equalizer widget; it is rewritten whenever the equalizer starts.
             context.properties = { log.level = 0 }
             context.spa-libs = {
                 audio.convert.* = audioconvert/libspa-audioconvert
@@ -462,8 +462,8 @@ public sealed class AudioEqualizer
                 { name = libpipewire-module-adapter }
                 { name = libpipewire-module-filter-chain
                   args = {
-                    node.description = "PhoneBox EQ"
-                    media.name = "PhoneBox EQ"
+                    node.description = "PhoneDeck EQ"
+                    media.name = "PhoneDeck EQ"
                     filter.graph = {
                         nodes = [
                             {{string.Join("\n                ", nodes)}}

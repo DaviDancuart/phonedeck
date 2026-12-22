@@ -121,7 +121,7 @@ public sealed class UpdateService(ConfigStore cfg, AdbReverse adb, IHostApplicat
         CleanupOldFiles();
         // a packaged agent's files belong to its package manager: nothing next to it is removed
         if (PackageMarker.ManagedBy is { } manager)
-            log.LogInformation("installed by a package manager ({Manager}): it updates the agent, PhoneBox only the phone app", manager);
+            log.LogInformation("installed by a package manager ({Manager}): it updates the agent, PhoneDeck only the phone app", manager);
         else
         {
             if (RunningInBundle) CleanupBundleLeftovers(BundleDir(AppContext.BaseDirectory)!);
@@ -484,13 +484,13 @@ public sealed class UpdateService(ConfigStore cfg, AdbReverse adb, IHostApplicat
                 if (installed == false && AppInstalledOn(dump) == true)
                 {
                     withoutApp.Add(serial);
-                    SkipOnce(serial, $"the PhoneBox app is installed only in another Android user or profile, not for user {user}; it is left alone");
+                    SkipOnce(serial, $"the PhoneDeck app is installed only in another Android user or profile, not for user {user}; it is left alone");
                     continue;
                 }
                 if (installed == false)
                 {
                     withoutApp.Add(serial);
-                    SkipOnce(serial, "the PhoneBox app is not installed there, and an update never installs it (Settings › General › Install the phone app does)");
+                    SkipOnce(serial, "the PhoneDeck app is not installed there, and an update never installs it (Settings › General › Install the phone app does)");
                     continue;
                 }
                 // updated another way meanwhile (by hand, or from a store): nothing to install, and no retry left (#353)

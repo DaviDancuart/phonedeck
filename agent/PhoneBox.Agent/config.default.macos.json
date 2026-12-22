@@ -1,5 +1,5 @@
 {
-  // PhoneBox settings. Easiest to edit at http://127.0.0.1:8765.
+  // PhoneDeck settings. Easiest to edit at http://127.0.0.1:8765.
   // Manual edits are picked up on the next request; no restart needed.
 
   // Only use the phone with this serial number (null = every connected Android device)
@@ -34,7 +34,7 @@
   "claude": { "shareSessionTitles": false, "shareConversation": false, "replyOnStop": false, "answerQuestions": false, "typedAnswers": false, "codexQuestions": false, "codexTypedAnswers": false, "watchWsl": false, "extraCredentialDirs": [], "remoteHooks": false, "remoteMachines": [] },
 
   // Phone bridge (macOS): all off, because they move what you copy and the text of your messages between this computer and the
-  // paired phone; the PhoneBox app has its own switch too, and both must be on. "clipboard" shares copied text both ways;
+  // paired phone; the PhoneDeck app has its own switch too, and both must be on. "clipboard" shares copied text both ways;
   // "notifications" shows the phone's call, message and app notifications here; "copyCodes" (needs "notifications") puts a
   // one-time code from a message on the clipboard.
   "bridge": { "clipboard": false, "notifications": false, "copyCodes": false },
@@ -45,7 +45,7 @@
 
   // Ping target for the ping metric and the "ping high" rule, every 5 s (empty = off)
   "ping": { "host": "1.1.1.1", "adapters": [] },
-  // Discord widget: talks to the Discord desktop app on this computer. Create an application at discord.com/developers/applications, add the redirect http://127.0.0.1, and enter its client ID and secret (see docs/DISCORD.md). "allowControl" lets shortcuts and custom widgets mute, deafen, leave and join without a Discord widget (off by default). screenShare (off by default) lets the phone start and stop screen shares; it asks Discord for the rpc.screenshare scopes, so Discord asks you to approve PhoneBox again
+  // Discord widget: talks to the Discord desktop app on this computer. Create an application at discord.com/developers/applications, add the redirect http://127.0.0.1, and enter its client ID and secret (see docs/DISCORD.md). "allowControl" lets shortcuts and custom widgets mute, deafen, leave and join without a Discord widget (off by default). screenShare (off by default) lets the phone start and stop screen shares; it asks Discord for the rpc.screenshare scopes, so Discord asks you to approve PhoneDeck again
   "discord": { "enabled": false, "clientId": null, "clientSecret": null, "allowControl": false, "screenShare": false, "chat": false },
   // Cursor agent chats on the AI sessions widget (off by default). Windows: "watchWsl" also reads the chats of projects opened over Remote - WSL, in the running distros (off by default). "phoneApprovals" sends the commands and MCP tool calls of the Cursor agent to the phone for Allow / Deny (needs the hook from Settings › General; off by default)
   "cursor": { "sessions": false, "watchWsl": false, "phoneApprovals": false },

@@ -41,7 +41,7 @@ internal static partial class WifiAdb
         ["pairFailed"] = "ADB pairing failed. Open a new pairing code on the phone and check the pairing port.",
         ["connectFailed"] = "ADB connection failed. Check the address and port on the main Wireless debugging screen.",
         ["identityMismatch"] = "Another device answered at the remembered address. Connect to the phone again.",
-        ["saveFailed"] = "The change could not be saved, so nothing changed. Check that the PhoneBox settings folder can be written.",
+        ["saveFailed"] = "The change could not be saved, so nothing changed. Check that the PhoneDeck settings folder can be written.",
     };
 
     /// <summary>

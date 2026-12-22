@@ -41,8 +41,8 @@ public static class CursorHook
         "deny" => new
         {
             permission = "deny",
-            user_message = "Denied from the PhoneBox panel.",
-            agent_message = "The user denied this from the PhoneBox panel on their phone.",
+            user_message = "Denied from the PhoneDeck panel.",
+            agent_message = "The user denied this from the PhoneDeck panel on their phone.",
         },
         _ => null,
     };
