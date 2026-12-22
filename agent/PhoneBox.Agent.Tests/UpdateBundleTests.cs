@@ -58,7 +58,7 @@ public class UpdateBundleTests : IDisposable
     {
         var app = Path.Combine(_root, folder, "PhoneBox.app");
         Directory.CreateDirectory(Path.Combine(app, "Contents", "MacOS"));
-        File.WriteAllText(Path.Combine(app, "Contents", "MacOS", "PhoneBoxAgent"), marker);
+        File.WriteAllText(Path.Combine(app, "Contents", "MacOS", "PhoneDeckAgent"), marker);
         return app;
     }
 
@@ -73,7 +73,7 @@ public class UpdateBundleTests : IDisposable
 
         UpdateService.SwapBundle(app, stagingInParent);
 
-        Assert.Equal("new", File.ReadAllText(Path.Combine(app, "Contents", "MacOS", "PhoneBoxAgent")));
+        Assert.Equal("new", File.ReadAllText(Path.Combine(app, "Contents", "MacOS", "PhoneDeckAgent")));
         Assert.Equal([app], Directory.GetDirectories(parent));
     }
 
@@ -85,7 +85,7 @@ public class UpdateBundleTests : IDisposable
 
         Assert.ThrowsAny<IOException>(() => UpdateService.SwapBundle(app, missing));
 
-        Assert.Equal("old", File.ReadAllText(Path.Combine(app, "Contents", "MacOS", "PhoneBoxAgent")));
+        Assert.Equal("old", File.ReadAllText(Path.Combine(app, "Contents", "MacOS", "PhoneDeckAgent")));
     }
 
     [Fact]
@@ -105,7 +105,7 @@ public class UpdateBundleTests : IDisposable
         Directory.CreateDirectory(Path.GetDirectoryName(destination)!);
         await UpdateService.ExtractAppAsync(dmg, destination, CancellationToken.None);
 
-        Assert.Equal("from-the-image", File.ReadAllText(Path.Combine(destination, "Contents", "MacOS", "PhoneBoxAgent")));
+        Assert.Equal("from-the-image", File.ReadAllText(Path.Combine(destination, "Contents", "MacOS", "PhoneDeckAgent")));
         var mounted = Process.Start(new ProcessStartInfo("/sbin/mount") { RedirectStandardOutput = true })!;
         var listing = await mounted.StandardOutput.ReadToEndAsync();
         Assert.DoesNotContain("PhoneBoxTest", listing);
@@ -136,7 +136,7 @@ public class UpdateBundleSigningTests
     [Fact]
     public void TheRequirementIsReadFromCodesignsOutput()
     {
-        var output = "Executable=/Applications/PhoneBox.app/Contents/MacOS/PhoneBoxAgent\n# designated => something old\ndesignated => " + Certificate + "\n";
+        var output = "Executable=/Applications/PhoneBox.app/Contents/MacOS/PhoneDeckAgent\n# designated => something old\ndesignated => " + Certificate + "\n";
         Assert.Equal(Certificate, UpdateService.ParseDesignatedRequirement(output));
         Assert.Null(UpdateService.ParseDesignatedRequirement("code object is not signed at all"));
     }
@@ -163,8 +163,8 @@ public class UpdateBundleSigningTests
     [Fact]
     public void TheRestartPathCanBeReadBeforeTheAppMoves()
     {
-        AppRestart.Executable = "/Applications/PhoneBox.app/Contents/MacOS/PhoneBoxAgent";
-        try { Assert.Equal("/Applications/PhoneBox.app/Contents/MacOS/PhoneBoxAgent", AppRestart.Executable); }
+        AppRestart.Executable = "/Applications/PhoneBox.app/Contents/MacOS/PhoneDeckAgent";
+        try { Assert.Equal("/Applications/PhoneBox.app/Contents/MacOS/PhoneDeckAgent", AppRestart.Executable); }
         finally { AppRestart.Executable = null; }
     }
 }

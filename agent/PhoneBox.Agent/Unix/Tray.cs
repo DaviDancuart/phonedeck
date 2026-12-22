@@ -15,7 +15,7 @@ public sealed class Tray(ILogger<Tray> log, AgentEndpoint endpoint, UsbTrust? tr
         if (trust is not null) trust.Waiting += serial => _ = Notify($"{serial} is plugged in over USB and waits for you to trust it: {endpoint.SettingsUrl}");
         // inside PhoneBox.app the menu bar icon opens them (MacMenuBar); elsewhere there is nothing on screen to click
         if (UpdateService.RunningInBundle) log.LogInformation("settings: {Url}  (also from the phone icon in the menu bar)", endpoint.SettingsUrl);
-        else log.LogInformation("settings: {Url}  (no tray icon on this system; run PhoneBoxAgent again to open the settings)", endpoint.SettingsUrl);
+        else log.LogInformation("settings: {Url}  (no tray icon on this system; run PhoneDeckAgent again to open the settings)", endpoint.SettingsUrl);
         return Task.CompletedTask;
     }
 
