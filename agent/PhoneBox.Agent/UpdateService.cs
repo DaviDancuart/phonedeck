@@ -107,6 +107,9 @@ public sealed class UpdateService(ConfigStore cfg, AdbReverse adb, IHostApplicat
     // desativado no PhoneDeck: o ciclo automático não consulta o GitHub, não baixa o APK e não aplica atualização
     private static readonly bool AutoUpdateDisabled = true;
 
+    // desativado no PhoneDeck: os botões manuais também buscavam a versão no GitHub do projeto original
+    public static readonly string? BlockedReason = "Desativado no PhoneDeck: o download viria do projeto original.";
+
     protected override async Task ExecuteAsync(CancellationToken ct)
     {
         _http.DefaultRequestHeaders.UserAgent.ParseAdd("PhoneBox/" + AppPaths.Version);

@@ -560,20 +560,32 @@ app.MapGet("/api/lan", (ConfigStore cfg) => Results.Json(new
 
 app.MapGet("/api/update", (UpdateService upd, ConfigStore cfg, HttpRequest req) =>
     Results.Json(new { status = upd.Status(!RequestGate.IsIosApp(req.Headers)), auto = cfg.Get().Updates.Auto,
-        installed = UpdateService.CanUpdateAgent, managedBy = PackageMarker.ManagedBy }));
+        installed = UpdateService.CanUpdateAgent, managedBy = PackageMarker.ManagedBy, blocked = UpdateService.BlockedReason }));
 // Settings › General: install the phone app on a phone that does not have it yet (local only).
 app.MapPost("/api/phone/install", async (UpdateService upd) =>
-    await upd.InstallAppAsync() is { } error ? Results.BadRequest(new { error }) : Results.Ok(new { ok = true }));
+    UpdateService.BlockedReason is { } blocked ? Results.BadRequest(new { error = blocked })
+    : await upd.InstallAppAsync() is { } error ? Results.BadRequest(new { error }) : Results.Ok(new { ok = true }));
 // Settings › Phone connection › Wi-Fi ADB: pair with Wireless debugging and connect adb to it (local only, like the routes
 // around it: not on the phone's allow-lists)
 WifiAdb.Map(app);
-app.MapPost("/api/update/check", async (UpdateService upd) => { await upd.CheckAsync(); return Results.Json(upd.Status()); });
+app.MapPost("/api/update/check", async (UpdateService upd) =>
+{
+    if (UpdateService.BlockedReason is { } blocked) return Results.BadRequest(new { error = blocked });
+    await upd.CheckAsync();
+    return Results.Json(upd.Status());
+});
 // Settings › Updates › See changelog (local only, like the other update routes: not on the phone's allow-lists)
 app.MapGet("/api/update/changelog", async (UpdateService upd, HttpRequest req, CancellationToken ct) =>
-    await upd.ChangelogAsync(!RequestGate.IsIosApp(req.Headers), ct) is { } changelog
+    UpdateService.BlockedReason is { } blocked ? Results.BadRequest(new { error = blocked })
+    : await upd.ChangelogAsync(!RequestGate.IsIosApp(req.Headers), ct) is { } changelog
         ? Results.Json(changelog)
         : Results.Json(new { error = "Could not read the release notes from GitHub." }, statusCode: StatusCodes.Status502BadGateway));
-app.MapPost("/api/update/apply", (UpdateService upd) => { _ = Task.Run(() => upd.ApplyAsync()); return Results.Accepted(); });
+app.MapPost("/api/update/apply", (UpdateService upd) =>
+{
+    if (UpdateService.BlockedReason is { } blocked) return Results.BadRequest(new { error = blocked });
+    _ = Task.Run(() => upd.ApplyAsync());
+    return Results.Accepted();
+});
 // The phone app updating itself over the paired link (#1274); see UpdateService.PhoneApkResult.
 app.MapGet("/api/app/apk", (HttpRequest req, UpdateService upd) => UpdateService.PhoneApkResult(req, upd));
 

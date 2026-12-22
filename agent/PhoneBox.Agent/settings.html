@@ -5314,6 +5314,7 @@ $('installApp').onclick = async () => {
     const r = await fetch('/api/phone/install', { method: 'POST' });
     const j = await r.json().catch(() => ({}));
     $('appMissingText').textContent = r.ok ? tc('Installed — the panel opens in a few seconds') : (j.error || tc('Could not install it'));
+    if (!r.ok && j.error) toast(j.error, true); // o guia inicial clica neste botão de outra parte da página
   } catch (_) { $('appMissingText').textContent = 'Could not install it'; }
   $('installApp').disabled = false;
   setTimeout(loadInfo, 4000);
@@ -9683,7 +9684,9 @@ function renderUpdate(u) {
   top.setAttribute('aria-label', label);
   top.title = [agentUpdate && `${t('s.adv.agent')}: ${s.agentVersion} → ${s.latest}`,
     s.appUpdate && `${t('s.adv.phoneApp')}: ${s.appVersion} → ${s.latest}`].filter(Boolean).join('\n');
-  $('updState').textContent = s.error ? s.error : s.state !== 'idle' ? s.state + '…' : '';
+  // desativado no PhoneDeck: os botões ficam apagados e o cartão diz por quê
+  $('updCheck').disabled = $('updChangelog').disabled = !!u.blocked;
+  $('updState').textContent = u.blocked || (s.error ? s.error : s.state !== 'idle' ? s.state + '…' : '');
 }
 $('updCheck').onclick = async () => {
   $('updState').textContent = 'checking…';

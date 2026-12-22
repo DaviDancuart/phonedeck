@@ -269,7 +269,7 @@ internal static class MacMenuBar
             MenuEntry.Separator,
             new("Install update", () => _ = updates.ApplyAsync(), DynamicTitle: () => "Install update " + updates.Status().Latest,
                 Visible: () => updates.Status() is { AgentUpdate: true } or { AppUpdate: true }),
-            new("Check for Updates", () => _ = updates.CheckAsync()),
+            new("Check for Updates", () => _ = updates.CheckAsync(), Visible: () => UpdateService.BlockedReason is null),
             new("Restart Agent", () => { AppRestart.Requested = true; life.StopApplication(); }),
             MenuEntry.Separator,
             new("Show Log", () => Open(AppPaths.LogPath)),
