@@ -9,7 +9,7 @@ public sealed class EndpointTests
         var standard = AgentEndpoint.FromArgs([]);
         var isolated = AgentEndpoint.FromArgs(["--config", "test.json", "--port", "18765"]);
         Assert.Equal(8765, standard.Port);
-        Assert.Equal(@"Local\PhoneBox.Agent", standard.MutexName);
+        Assert.Equal(@"Local\PhoneDeck.Agent", standard.MutexName);
         Assert.Equal("http://127.0.0.1:18765/", isolated.SettingsUrl);
         Assert.NotEqual(standard.MutexName, isolated.MutexName);
     }
@@ -43,7 +43,7 @@ public sealed class EndpointTests
     {
         // the installed agent may run on another port: --port 8765 must not stop at its lock and open a page that is not there
         var development = AgentEndpoint.FromArgs(["--port", "8765"]);
-        Assert.Equal(@"Local\PhoneBox.Agent.8765", development.MutexName);
+        Assert.Equal(@"Local\PhoneDeck.Agent.8765", development.MutexName);
         Assert.NotEqual(AgentEndpoint.FromArgs([], () => 18765).MutexName, development.MutexName);
     }
 
@@ -105,7 +105,7 @@ public sealed class EndpointTests
         Assert.False(saved.FromArgument);
         Assert.Equal("http://127.0.0.1:18765/", saved.SettingsUrl);
         // the lock is the installed agent's whatever its port: a second launch after a port change must find it
-        Assert.Equal(@"Local\PhoneBox.Agent", saved.MutexName);
+        Assert.Equal(@"Local\PhoneDeck.Agent", saved.MutexName);
     }
 
     [Fact]
@@ -114,7 +114,7 @@ public sealed class EndpointTests
         var development = AgentEndpoint.FromArgs(["--port", "18766"], () => throw new InvalidOperationException("read"));
         Assert.Equal(18766, development.Port);
         Assert.True(development.FromArgument);
-        Assert.Equal(@"Local\PhoneBox.Agent.18766", development.MutexName);
+        Assert.Equal(@"Local\PhoneDeck.Agent.18766", development.MutexName);
         // beside an installed agent that saved 18766, the development agent still has a lock of its own
         Assert.NotEqual(AgentEndpoint.FromArgs([], () => 18766).MutexName, development.MutexName);
     }

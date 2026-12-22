@@ -24,7 +24,7 @@ public sealed record AgentEndpoint(int Port = AgentEndpoint.DefaultPort, bool Fr
     public string SettingsUrl => $"http://127.0.0.1:{Port}/";
     // the installed agent keeps one lock whatever port it saved: a second launch must find it after a port change. A
     // development agent always has a lock of its own, also with --port 8765 beside an installed agent on another port.
-    public string MutexName => FromArgument ? $@"Local\PhoneBox.Agent.{Port}" : @"Local\PhoneBox.Agent";
+    public string MutexName => FromArgument ? $@"Local\PhoneDeck.Agent.{Port}" : @"Local\PhoneDeck.Agent";
 
     public static bool Valid(int port) => port is >= 1024 and <= 65535 && !BlockedByBrowsers.Contains(port);
 
