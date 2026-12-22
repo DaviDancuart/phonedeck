@@ -12,6 +12,7 @@ from zipfile import ZipFile
 SETUP = Path(__file__).resolve().parents[1] / 'setup.sh'
 
 
+@unittest.skip('PhoneDeck: setup.sh está desativado neste fork')
 class SetupPhoneTests(unittest.TestCase):
     def install(self, mode, root, expected_code=0, options=(), port='', up='8765', save='', other=''):
         """port: the agent's --write-port answer as space-separated key=value ('' for an agent from before the port

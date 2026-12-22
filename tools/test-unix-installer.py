@@ -17,6 +17,7 @@ INSTALLER = pathlib.Path(__file__).resolve().parents[1] / 'scripts/install.sh'
 SETUP = INSTALLER.parents[1] / 'setup.sh'
 
 
+@unittest.skip('PhoneDeck: setup.sh está desativado neste fork')
 class SetupOptionTests(unittest.TestCase):
     def test_an_option_cannot_be_used_as_a_missing_serial_or_version(self):
         for option in ('--serial', '--version'):

@@ -18,6 +18,11 @@
 #   --port <port>       the local port of the settings page and API (1024-65535, not one browsers refuse such as
 #                       6000), saved; phones are not affected
 #   --dry-run           download and check everything, show what would happen, change nothing
+
+# PhoneDeck: este script instalaria o programa do autor original. Para aqui, antes de qualquer download ou comando.
+printf '%s\n' "Este é o PhoneDeck, um fork. Este script instala o programa do autor original e foi desativado. Veja o README." >&2
+exit 1
+
 set -euo pipefail
 
 repo="ersinkoc/phonebox"

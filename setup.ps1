@@ -55,6 +55,10 @@ param(
     [switch]$AllowAdministrator
 )
 
+# PhoneDeck: este script instalaria o programa do autor original. Para aqui, antes de qualquer download ou comando.
+# ([char]0xE9 = e com acento: o PowerShell 5.1 leria errado o acento escrito direto neste arquivo sem BOM.)
+throw "Este $([char]0xE9) o PhoneDeck, um fork. Este script instala o programa do autor original e foi desativado. Veja o README."
+
 # Checked here, not with [ValidateRange]: after "irm ... | iex" the parameter's default 0 fails the attribute before the script runs.
 if ($PSBoundParameters.ContainsKey('Port') -and ($Port -lt 1024 -or $Port -gt 65535)) { throw '-Port must be between 1024 and 65535.' }
 

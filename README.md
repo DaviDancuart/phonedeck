@@ -84,24 +84,12 @@ works without either. Release agents include .NET, so you do not need to install
 
 ### 1. Install the desktop agent
 
-**Windows 10/11 x64 or Windows 11 ARM64** — paste into a normal PowerShell window:
-
-```powershell
-irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex
-```
-
-**Linux or macOS** — run as your own user:
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash
-```
-
-Setup downloads the latest release, checks its SHA-256 checksum, offers missing dependencies and start-at-login,
-and opens the settings at <http://127.0.0.1:8765>. It can also install the Android app over USB.
-Run setup again to update or repair the installation while keeping settings and pairings.
+> **Este é o PhoneDeck, um fork.** O comando de instalação do original foi retirado, porque instala o programa do
+> autor original. Os scripts `setup.ps1` e `setup.sh` deste repositório foram desativados. Para usar o PhoneDeck,
+> compile a sua própria cópia deste código.
 
 > **Official downloads only:** PhoneBox is free and is published only on this repository's
-> [releases page](https://github.com/ersinkoc/phonebox/releases) (and by the setup scripts above, which download from it).
+> [releases page](https://github.com/ersinkoc/phonebox/releases).
 > It has no other website. A copy-cat site has served a modified "PhoneBox" download that, according to a report we
 > received, installs a cryptocurrency miner; if you ran an agent from anywhere else, see [SECURITY.md](SECURITY.md#official-downloads).
 
@@ -109,7 +97,6 @@ Run setup again to update or repair the installation while keeping settings and 
 > SmartScreen or antivirus software may warn or block them. See the [code signing policy](#code-signing-policy)
 > and [installation warnings](docs/SETUP.md#quick-start). USB debugging should be authorized only on computers you trust.
 
-Read the scripts before running them: [Windows](setup.ps1) · [Linux/macOS](setup.sh).
 The [installation guide](docs/SETUP.md) covers options, dependencies, install paths, troubleshooting and uninstalling.
 
 ### 2. Connect the phone
