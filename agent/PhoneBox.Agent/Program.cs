@@ -590,7 +590,10 @@ app.MapPost("/api/update/apply", (UpdateService upd) =>
     return Results.Accepted();
 });
 // The phone app updating itself over the paired link (#1274); see UpdateService.PhoneApkResult.
-app.MapGet("/api/app/apk", (HttpRequest req, UpdateService upd) => UpdateService.PhoneApkResult(req, upd));
+// desativado no PhoneDeck: bloqueada como as outras rotas de atualização
+app.MapGet("/api/app/apk", (HttpRequest req, UpdateService upd) =>
+    UpdateService.BlockedReason is { } blocked ? Results.BadRequest(new { error = blocked })
+    : UpdateService.PhoneApkResult(req, upd));
 
 app.MapPost("/api/restart", (IHostApplicationLifetime life) =>
 {
