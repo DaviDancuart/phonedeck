@@ -483,6 +483,7 @@ app.MapPost("/api/pair/start", (ConfigStore cfg, PairingCodes codes) =>
     var fingerprint = Lan.Fingerprint(lanCert);
     var link = PairingCodes.Link(Environment.MachineName, fingerprint, lanCfg.Port, hosts, code);
     var apk = $"https://github.com/ersinkoc/phonebox/releases/download/v{AppPaths.Version}/PhoneBox-{AppPaths.Version}.apk";
+    var appBlocked = UpdateService.AppDownloadBlocked; // desativado no PhoneDeck: sem o link nem o QR do APK original
     return Results.Json(new
     {
         enabled = true,
@@ -495,8 +496,9 @@ app.MapPost("/api/pair/start", (ConfigStore cfg, PairingCodes codes) =>
         check = PairingCodes.Check(fingerprint),
         link,
         qr = PairingCodes.Svg(link),
-        app = apk,
-        appQr = PairingCodes.Svg(apk),
+        app = appBlocked is null ? apk : null,
+        appQr = appBlocked is null ? PairingCodes.Svg(apk) : null,
+        appBlocked,
     });
 });
 app.MapPost("/api/pair/cancel", (long attempt, PairingCodes codes) => { codes.Cancel(attempt); return Results.Ok(); });
@@ -556,6 +558,7 @@ app.MapGet("/api/lan", (ConfigStore cfg) => Results.Json(new
     // a new saved local port applies at the next start too (the page then waits for it there); a development agent
     // keeps its --port
     localPortRestart = endpoint.FromArgument || cfg.Get().Port == Port ? (int?)null : cfg.Get().Port,
+    appBlocked = UpdateService.AppDownloadBlocked, // PhoneDeck: o guia inicial troca o texto que falava do primeiro QR
 }));
 
 app.MapGet("/api/update", (UpdateService upd, ConfigStore cfg, HttpRequest req) =>

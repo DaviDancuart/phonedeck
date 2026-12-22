@@ -110,6 +110,10 @@ public sealed class UpdateService(ConfigStore cfg, AdbReverse adb, IHostApplicat
     // desativado no PhoneDeck: os botões manuais também buscavam a versão no GitHub do projeto original
     public static readonly string? BlockedReason = "Desativado no PhoneDeck: o download viria do projeto original.";
 
+    // desativado no PhoneDeck: o "passo 1" do pareamento por Wi-Fi não oferece o APK do autor original; a tela mostra isto
+    public static readonly string? AppDownloadBlocked = BlockedReason is null ? null
+        : "Instale o app do PhoneDeck que você compilou. O download do original está desativado.";
+
     protected override async Task ExecuteAsync(CancellationToken ct)
     {
         _http.DefaultRequestHeaders.UserAgent.ParseAdd("PhoneBox/" + AppPaths.Version);

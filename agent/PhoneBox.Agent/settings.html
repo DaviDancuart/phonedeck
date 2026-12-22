@@ -4555,8 +4555,10 @@ async function pairOverWifi() {
     h('div', { class: 'pair-qrs' },
       h('div', { class: 'pair-qr' },
         h('b', {}, t('s.wifi.step1')),
-        h('img', { src: svg(r.appQr), alt: t('s.pair.downloadQr') }),
-        h('small', { class: 'hint' }, t('s.wifi.step1Hint'))),
+        // desativado no PhoneDeck: o agente não manda o QR do APK original, só o aviso
+        r.appBlocked ? h('small', { class: 'hint' }, r.appBlocked) : [
+          h('img', { src: svg(r.appQr), alt: t('s.pair.downloadQr') }),
+          h('small', { class: 'hint' }, t('s.wifi.step1Hint'))]),
       pairBox),
     h('p', { class: 'hint', style: 'margin:0' }, r.hosts.length
       ? t('s.pair.hosts', { hosts: r.hosts.join(', '), port: r.port })
@@ -10701,7 +10703,8 @@ function renderGuide(force = false) {
       }
       connect.push(h('p', { class: 'hint' }, t('s.guide.usbSteps')));
     } else {
-      connect.push(h('p', { class: 'hint' }, t('s.guide.wifiText')));
+      // desativado no PhoneDeck: o texto original manda usar o primeiro QR, que não aparece mais
+      connect.push(h('p', { class: 'hint' }, lanInfo?.appBlocked || t('s.guide.wifiText')));
       const ready = lanInfo?.configured && lanInfo?.active && !lanInfo?.restartNeeded;
       connect.push(h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn primary sm', id: 'guideWifi', disabled: guideBusy,
         onclick: () => (ready ? pairOverWifi() : (guideAsk = true, renderGuide(true))) }, t(ready ? 's.wifi.pair' : 's.guide.wifiOn'))));
