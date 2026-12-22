@@ -73,7 +73,7 @@ test('a packaged agent leaves its update to the package manager and says so wher
   await page.goto('/settings/#general'); // the Updates card; same document
   await expect(page.locator('#updApply')).toBeHidden();
   await expect(page.locator('#updManaged')).toBeVisible();
-  await expect(page.locator('#updManaged')).toHaveText('PhoneBox 0.9.23 is out. Update it with your package manager.');
+  await expect(page.locator('#updManaged')).toHaveText('PhoneDeck 0.9.23 is out. Update it with your package manager.');
   await expect(page.locator('#updInfo')).toContainText('0.9.22 → 0.9.23');
   await expect(page.locator('#updInfo')).not.toContainText('not the installed copy');
 });

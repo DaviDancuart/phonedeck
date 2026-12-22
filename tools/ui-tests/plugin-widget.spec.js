@@ -225,7 +225,7 @@ test('a card in a Smart Stack renders the plugin and can ask to be shown', async
 
 test('a plugin the panel does not know the API of says to update the app', async ({ page }) => {
   const requests = await open(page, { plugins: [announce({ api: 2 })] });
-  await expect(note(page)).toHaveText('Update the PhoneBox app to show this widget');
+  await expect(note(page)).toHaveText('Update the PhoneDeck app to show this widget');
   expect(requests).toEqual([]);
 });
 

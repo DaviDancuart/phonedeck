@@ -130,12 +130,12 @@ test('an app that publishes no queue', async ({ page }) => {
 
 test('in a browser the widget asks for the Android app', async ({ page }) => {
   await open(page, { app: false });
-  await expect(widget(page).locator('.deck-empty')).toHaveText('Open this page in the PhoneBox app on an Android phone to see its play queue');
+  await expect(widget(page).locator('.deck-empty')).toHaveText('Open this page in the PhoneDeck app on an Android phone to see its play queue');
 });
 
 test('an app from before this widget is asked to update', async ({ page }) => {
   await open(page, { app: 'old' });
-  await expect(widget(page).locator('.deck-empty')).toHaveText('Update the PhoneBox app on this phone to see its play queue');
+  await expect(widget(page).locator('.deck-empty')).toHaveText('Update the PhoneDeck app on this phone to see its play queue');
 });
 
 test('the messages are translated (Persian)', async ({ page }) => {

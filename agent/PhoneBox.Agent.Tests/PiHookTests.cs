@@ -228,7 +228,7 @@ public sealed class PiHookTests
             Assert.True(approvals.Decide(approval.Id, "deny"));
             var output = JsonSerializer.Serialize(await pending);
             Assert.Contains("\"block\":true", output);
-            Assert.Contains("Denied from the PhoneBox panel.", output);
+            Assert.Contains("Denied from the PhoneDeck panel.", output);
         }
         finally { push.Dispose(); Directory.Delete(dir, true); }
     }

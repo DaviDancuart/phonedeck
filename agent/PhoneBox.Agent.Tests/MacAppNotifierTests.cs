@@ -274,7 +274,7 @@ public sealed class MacAppNotifierTests : IDisposable
         Assert.Contains(_calls, c => c.File == "/usr/bin/codesign" && c.Args.Contains("--force"));
         var plist = File.ReadAllText(Path.Combine(_dir, "PhoneBox.app", "Contents", "Info.plist"));
         Assert.Contains(NotifierBundle.BundleId, plist);
-        Assert.Contains("<string>PhoneBox</string>", plist);
+        Assert.Contains("<string>PhoneDeck</string>", plist);
     }
 
     [Fact]

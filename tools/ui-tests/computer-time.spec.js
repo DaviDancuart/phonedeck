@@ -60,7 +60,7 @@ test('off, unsupported, empty and failing each say so instead of showing zeros',
   for (const [body, status, text] of [
     [{ supported: false, enabled: false }, 200, 'Computer time needs a Windows computer'],
     [{ supported: true, enabled: true, today: { sec: 0, apps: [] }, week: { sec: 0, apps: [] }, days: null }, 200, 'Nothing recorded yet'],
-    [{ error: 'x' }, 404, 'Save the settings first, or update PhoneBox on the computer'],
+    [{ error: 'x' }, 404, 'Save the settings first, or update PhoneDeck on the computer'],
     [{ error: 'x' }, 500, 'Unavailable'],
   ]) {
     const p = await page.context().newPage();

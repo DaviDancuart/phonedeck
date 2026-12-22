@@ -264,10 +264,10 @@ test('names, authors and descriptions from a plugin are text, never markup', asy
 test('what went wrong is said in plain words, with the plugin\'s own name for the thing', async ({ page }) => {
   await open(page);
   const cases = [
-    [{ code: 'manifest.laterStage', detail: 'exec' }, 'This plugin asks for something that needs a later PhoneBox, such as running programs. (exec)'],
+    [{ code: 'manifest.laterStage', detail: 'exec' }, 'This plugin asks for something that needs a later PhoneDeck, such as running programs. (exec)'],
     [{ code: 'package.zipTooLarge', status: 413 }, 'The plugin is too big. A plugin can hold up to 2 MB in 100 files.'],
     [{ code: 'package.noManifest' }, 'This is not a plugin. Choose a .zip file or a folder with a plugin.json file in it.'],
-    [{ code: 'lint.refused', detail: 'outdoor.html: <iframe' }, 'The plugin\'s HTML, CSS or script contains something PhoneBox does not allow. (outdoor.html: <iframe)'],
+    [{ code: 'lint.refused', detail: 'outdoor.html: <iframe' }, 'The plugin\'s HTML, CSS or script contains something PhoneDeck does not allow. (outdoor.html: <iframe)'],
     [{ code: 'something.new' }, 'Something went wrong with the plugin.'],
   ];
   for (const [fail, text] of cases) {
@@ -279,7 +279,7 @@ test('what went wrong is said in plain words, with the plugin\'s own name for th
   // the agent could not be reached
   await page.evaluate(() => { window.__agent.network = true; });
   await zip(page);
-  await expect(page.locator('#pluginStatus')).toHaveText('PhoneBox could not reach the agent. Try again.');
+  await expect(page.locator('#pluginStatus')).toHaveText('PhoneDeck could not reach the agent. Try again.');
 });
 
 test('a confirmation the agent refuses keeps the dialog open with the reason', async ({ page }) => {
@@ -289,7 +289,7 @@ test('a confirmation the agent refuses keeps the dialog open with the reason', a
   await page.evaluate(() => { window.__agent.fail = { code: 'install.writeFailed' }; });
   await page.getByRole('button', { name: 'Install', exact: true }).click();
   const alert = page.getByRole('alert');
-  await expect(alert).toContainText('PhoneBox could not save the change.');
+  await expect(alert).toContainText('PhoneDeck could not save the change.');
   await expect(page.getByRole('button', { name: 'Install', exact: true })).toBeEnabled();
   await page.getByRole('button', { name: 'Install', exact: true }).click(); // the second try goes through
   await expect(page.locator('#plugin-box-weather-station')).toBeVisible();
@@ -304,7 +304,7 @@ test('a plugin copied in by hand, or changed since, is reviewed before it can be
     entry('invalid', null, { id: 'broken', problem: { code: 'manifest.unknownField', detail: 'wibble' } }),
   ] });
   await expect(page.locator('#plugin-box-kept .pill')).toHaveText('Not reviewed yet');
-  await expect(page.locator('#plugin-box-kept')).toContainText('Reads nothing from PhoneBox.');
+  await expect(page.locator('#plugin-box-kept')).toContainText('Reads nothing from PhoneDeck.');
   await expect(page.locator('#plugin-box-kept input[type=checkbox]')).toHaveCount(0); // no switch before it is approved
   await expect(page.locator('#plugin-box-grown .pill')).toHaveText('Changed since you approved it');
   await expect(page.locator('#plugin-box-broken')).toContainText('plugin.json has a mistake in it. (wibble)');
@@ -373,7 +373,7 @@ test('removing a plugin nothing uses says so, and a refused removal keeps the di
   await expect(dialog.getByRole('checkbox')).toHaveCount(0);
   await page.evaluate(() => { window.__agent.fail = { code: 'plugin.removeFailed' }; });
   await dialog.getByRole('button', { name: 'Remove', exact: true }).click();
-  await expect(page.getByRole('alert')).toContainText('PhoneBox could not save the change.');
+  await expect(page.getByRole('alert')).toContainText('PhoneDeck could not save the change.');
   await expect(page.locator('#plugin-box-weather-station')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).toHaveCount(0);
@@ -517,7 +517,7 @@ test('after the files are installed but the approval could not be saved, Install
   await zip(page);
   await page.evaluate(() => { window.__agent.fail = { code: 'plugin.saveFailed' }; });
   await page.getByRole('button', { name: 'Install', exact: true }).click();
-  await expect(page.getByRole('alert')).toContainText('PhoneBox could not save the change.');
+  await expect(page.getByRole('alert')).toContainText('PhoneDeck could not save the change.');
   await expect(page.getByRole('button', { name: 'Install', exact: true })).toHaveCount(0);
   await expect(page.locator('#modalClose')).toBeFocused();
   const before = (await agentState(page)).calls.filter((c) => c.method === 'GET').length;
@@ -531,7 +531,7 @@ test('a rescan that cannot save its automatic switch-off says so instead of "res
   await open(page, { plugins: [entry('changed', summary())] });
   await page.evaluate(() => { window.__agent.rescanFails = true; });
   await page.click('#pluginRescan');
-  await expect(page.locator('#pluginStatus')).toHaveText('PhoneBox could not save the change. Check that the disk has room and that no program is using the files, then try again.');
+  await expect(page.locator('#pluginStatus')).toHaveText('PhoneDeck could not save the change. Check that the disk has room and that no program is using the files, then try again.');
   await expect(page.locator('#plugin-box-weather-station .pill')).toHaveText('Changed since you approved it');
   await page.evaluate(() => { window.__agent.rescanFails = false; });
   await page.click('#pluginRescan');

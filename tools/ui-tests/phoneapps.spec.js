@@ -83,8 +83,8 @@ async function refresh(page) {
 }
 
 for (const { app, text } of [
-  { app: false, text: "Open this page in the PhoneBox app to see the device's apps" },
-  { app: 'old', text: 'Update the PhoneBox app on this device to see its apps' },
+  { app: false, text: "Open this page in the PhoneDeck app to see the device's apps" },
+  { app: 'old', text: 'Update the PhoneDeck app on this device to see its apps' },
 ]) {
   test(`without the bridge calls (${app === false ? 'a browser' : 'an older app'}) it shows a message without throwing`, async ({ page }) => {
     const errors = [];
@@ -100,7 +100,7 @@ for (const { app, text } of [
 
 test('the message is in the panel language', async ({ page }) => {
   const widget = await openWidget(page, { app: 'old', display: { language: 'tr' } });
-  await expect(widget.locator('.empty')).toHaveText('Uygulamalarını görmek için bu cihazdaki PhoneBox uygulamasını güncelle');
+  await expect(widget.locator('.empty')).toHaveText('Uygulamalarını görmek için bu cihazdaki PhoneDeck uygulamasını güncelle');
 });
 
 test('shows launchable apps with shared styling and same-origin icons; an app without an icon shows its initial', async ({ page }) => {

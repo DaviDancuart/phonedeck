@@ -89,7 +89,7 @@ test('a dictation too long to type whole is not sent cut short', async ({ page }
 
 test('dictation in a browser or an older app says to update', async ({ page }) => {
   await layout(page, { control: true }, { app: false });
-  await expect(page.locator('.dc-note')).toHaveText('Update the PhoneBox app to dictate');
+  await expect(page.locator('.dc-note')).toHaveText('Update the PhoneDeck app to dictate');
 });
 
 test('the text field types what was written and the key row presses its keys, in order', async ({ page }) => {
@@ -163,7 +163,7 @@ test('without the option the widget is the microphone alone', async ({ page }) =
 test('the text field works in a browser, without the speech recognizer', async ({ page }) => {
   await layout(page, { control: true, keys: true }, { app: false });
   await expect(page.locator('.dc-mic')).toHaveCount(0);
-  await expect(page.locator('.dc-note')).not.toContainText('Update the PhoneBox app');
+  await expect(page.locator('.dc-note')).not.toContainText('Update the PhoneDeck app');
   await page.locator('.dt-field').fill('hi');
   await page.locator('.dt-send').click();
   await expect(page.locator('.dc-note')).toHaveText('Typed on the computer');

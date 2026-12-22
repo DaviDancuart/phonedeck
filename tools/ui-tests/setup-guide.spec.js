@@ -90,7 +90,7 @@ test('a new user sees the guide above the page tabs, with nothing ticked', async
   await decided(page);
   const [bottom, tabs] = await page.evaluate(() => [$('setupGuide').getBoundingClientRect().bottom, $('pageTabs').getBoundingClientRect().top]);
   expect(bottom).toBeLessThanOrEqual(tabs);
-  await expect(page.locator('#guideTitle')).toHaveText('Set up PhoneBox');
+  await expect(page.locator('#guideTitle')).toHaveText('Set up PhoneDeck');
   for (const n of [1, 2, 3]) await expect(page.locator(`#guideStep${n}`)).toHaveAttribute('data-done', '0');
   // a card, not a modal: the editor stays reachable under it
   await expect(page.locator('#modal')).toBeHidden();
@@ -203,7 +203,7 @@ test('the USB way says what the phone is waiting for', async ({ page }) => {
   await fake(page, { info: { ...NO_PHONE, devices: ['R5'], unauthorized: ['R5'] } });
   await expect(page.locator('#guideState')).toContainText('tap Allow');
   await fake(page, { info: { ...NO_PHONE, devices: ['R5'], appMissing: ['R5'] } });
-  await expect(page.locator('#guideState')).toHaveText('The phone has no PhoneBox app yet.');
+  await expect(page.locator('#guideState')).toHaveText('The phone has no PhoneDeck app yet.');
   await expect(page.locator('#guideInstall')).toBeVisible();
   await fake(page, { info: { ...NO_PHONE, usbProblem: 'The USB cable carries no data.' } });
   await expect(page.locator('#guideStep1')).toContainText('The USB cable carries no data.');
@@ -413,7 +413,7 @@ test('every look is made of templates that exist', async ({ page }) => {
 
 test('the guide is translated, and reads right to left in Arabic', async ({ page }) => {
   await open(page, { language: 'tr' });
-  await expect(page.locator('#guideTitle')).toHaveText('PhoneBox kurulumu');
+  await expect(page.locator('#guideTitle')).toHaveText('PhoneDeck kurulumu');
   await expect(page.locator('#idxGuide')).toHaveText('Kurulum rehberi');
   await open(page, { language: 'ar', width: 900 });
   await expect(guide(page)).toBeVisible();

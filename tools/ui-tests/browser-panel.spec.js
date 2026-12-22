@@ -47,7 +47,7 @@ test('the page can be added to the home screen: manifest, icons and Apple tags',
   await expect(page.locator('meta[name="apple-mobile-web-app-status-bar-style"]')).toHaveAttribute('content', 'black-translucent');
   await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveAttribute('href', 'icon-180.png');
   const manifest = JSON.parse(fs.readFileSync(path.join(WWW, 'manifest.webmanifest'), 'utf-8'));
-  expect(manifest.name).toBe('PhoneBox');
+  expect(manifest.name).toBe('PhoneDeck');
   expect(['fullscreen', 'standalone']).toContain(manifest.display);
   for (const icon of manifest.icons) expect(fs.existsSync(path.join(WWW, icon.src))).toBe(true);
   const touch = await page.request.get(new URL('/panel/icon-180.png', baseURL).href);
