@@ -102,6 +102,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--accent); }
 .switch span { position: absolute; inset: 0; background: var(--line); border-radius: var(--r-pill); transition: var(--dur-base); cursor: pointer; }
 .switch span::after { content: ""; position: absolute; left: 3px; top: 3px; width: 16px; height: 16px; background: #fff; border-radius: 50%; transition: var(--dur-base); box-shadow: 0 1px 3px rgba(0,0,0,.3); }
 .switch input:checked + span { background: var(--accent); }
+[data-bind="updates.auto"]:disabled + span { opacity: .55; cursor: default; } /* desativado no PhoneDeck */
 .switch input:checked + span::after { left: 21px; }
 
 /* pages: layout editor */
@@ -1884,7 +1885,7 @@ codex</pre>
       <div class="card" data-status="updates.auto" data-area="system">
         <h3 data-i18n="s.updates.title">Updates</h3>
         <div class="row" style="margin-bottom:8px"><label class="switch"><input type="checkbox" data-bind="updates.auto"><span></span></label> <span data-i18n="s.updates.auto">Install new releases automatically</span></div>
-        <p class="hint" style="margin:0 0 12px"><span data-i18n="s.upd.checksBefore">Checks</span> <span id="updRepo"></span> <span data-i18n="s.upd.checksAfter">on GitHub every 6 hours. The phone app is installed over USB without a prompt on the phone; the agent replaces its own files and restarts.</span></p>
+        <p class="hint" id="updChecks" style="margin:0 0 12px"><span data-i18n="s.upd.checksBefore">Checks</span> <span id="updRepo"></span> <span data-i18n="s.upd.checksAfter">on GitHub every 6 hours. The phone app is installed over USB without a prompt on the phone; the agent replaces its own files and restarts.</span></p>
         <dl id="updInfo"></dl>
         <div class="row" style="margin-top:12px"><button class="btn" id="updCheck" data-i18n="s.updates.check">Check now</button><button class="btn" id="updChangelog" data-i18n="s.updates.changelog">See changelog</button><button class="btn primary" id="updApply" hidden data-i18n="s.updates.apply">Update now</button><span class="hint" id="updManaged" hidden></span><span class="hint" id="updState"></span></div>
       </div>
@@ -9688,6 +9689,11 @@ function renderUpdate(u) {
     s.appUpdate && `${t('s.adv.phoneApp')}: ${s.appVersion} → ${s.latest}`].filter(Boolean).join('\n');
   // desativado no PhoneDeck: os botões ficam apagados e o cartão diz por quê
   $('updCheck').disabled = $('updChangelog').disabled = !!u.blocked;
+  // a chave fica apagada e desligada mesmo que uma configuração antiga a tenha ligada; o texto das 6 horas sai
+  const autoSwitch = document.querySelector('[data-bind="updates.auto"]');
+  autoSwitch.disabled = !!u.blocked;
+  if (u.blocked) autoSwitch.checked = false;
+  $('updChecks').hidden = !!u.blocked;
   $('updState').textContent = u.blocked || (s.error ? s.error : s.state !== 'idle' ? s.state + '…' : '');
 }
 $('updCheck').onclick = async () => {
@@ -10697,8 +10703,13 @@ function renderGuide(force = false) {
         connect.push(h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn primary sm', id: 'guideTrust',
           onclick: (ev) => usbTrustAction(untrusted[0].serial, true, ev.currentTarget) }, t('s.conn.trust'))));
       } else if (info.appMissing?.length && !info.unauthorized?.length) {
-        connect.push(h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn primary sm', id: 'guideInstall', onclick: () => {
-          $('installApp').click(); guideMessage = { installing: true }; renderGuide(true);
+        connect.push(h('div', { class: 'row' }, h('button', { type: 'button', class: 'btn primary sm', id: 'guideInstall', onclick: async () => {
+          if ($('installApp').disabled) return; // já há um pedido em andamento
+          guideMessage = { installing: true }; renderGuide(true);
+          await $('installApp').onclick();
+          // o "Instalando…" sai quando o pedido termina; no PhoneDeck ele é recusado na hora e o motivo aparece no aviso
+          if (guideMessage.installing) guideMessage = {};
+          renderGuide(true);
         } }, t('s.conn.installApp')), guideMessage.installing ? h('span', { class: 'hint' }, t('s.guide.installing')) : null));
       }
       connect.push(h('p', { class: 'hint' }, t('s.guide.usbSteps')));
