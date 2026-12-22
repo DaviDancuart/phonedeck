@@ -36,13 +36,11 @@ Windows, Linux and macOS. No root, PhoneBox account or cloud service required.</
 
 <p align="center">
   <a href="https://ersinkoc.github.io/phonebox/"><b>Try the live demo</b></a> ·
-  <a href="https://github.com/ersinkoc/phonebox/releases/latest"><b>Download</b></a> ·
   <a href="#quick-start"><b>Quick start</b></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/ersinkoc/phonebox/actions/workflows/build.yml"><img src="https://github.com/ersinkoc/phonebox/actions/workflows/build.yml/badge.svg" alt="Build status"></a>
-  <a href="https://github.com/ersinkoc/phonebox/releases/latest"><img src="https://img.shields.io/github/v/release/ersinkoc/phonebox?label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Linux%20%C2%B7%20macOS-.NET%2010-512bd4" alt="Windows, Linux, macOS; .NET 10">
   <img src="https://img.shields.io/badge/Android-5%2B-3ddc84" alt="Android 5+">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
@@ -80,18 +78,13 @@ answer Claude Code's and OpenCode's questions, or reply to Claude Code when a tu
 ## Quick start
 
 You need an **Android 5+ phone** (Android 6 or later recommended) and a supported computer. USB uses a data cable and USB debugging; Wi-Fi pairing
-works without either. Release agents include .NET, so you do not need to install the runtime.
+works without either. Building from source needs the .NET 10 SDK.
 
 ### 1. Install the desktop agent
 
 > **Este é o PhoneDeck, um fork.** O comando de instalação do original foi retirado, porque instala o programa do
 > autor original. Os scripts `setup.ps1` e `setup.sh` deste repositório foram desativados. Para usar o PhoneDeck,
-> compile a sua própria cópia deste código.
-
-> **Official downloads only:** PhoneBox is free and is published only on this repository's
-> [releases page](https://github.com/ersinkoc/phonebox/releases).
-> It has no other website. A copy-cat site has served a modified "PhoneBox" download that, according to a report we
-> received, installs a cryptocurrency miner; if you ran an agent from anywhere else, see [SECURITY.md](SECURITY.md#official-downloads).
+> [compile a sua própria cópia deste código](docs/SETUP.md#other-ways-to-install).
 
 > **Windows signing:** release agents are still unsigned: SignPath Foundation accepted PhoneBox and test signing works, and releases are signed once its release certificate is issued.
 > SmartScreen or antivirus software may warn or block them. See the [code signing policy](#code-signing-policy)
@@ -103,10 +96,10 @@ The [installation guide](docs/SETUP.md) covers options, dependencies, install pa
 
 | USB | Wi-Fi only |
 |---|---|
-| Enable **Developer options → USB debugging**, connect a data cable and accept the phone's authorization prompt. Let setup install the app, or use **Install the phone app** under **Settings → General → Phone connection** (shown when the phone doesn't have it). | Install the APK from the [latest release](https://github.com/ersinkoc/phonebox/releases/latest). Wi-Fi is off by default: open the settings page (tray icon, or `http://127.0.0.1:8765`), turn on **General → Wi-Fi & Tailscale → Let the phone connect without the USB cable**, click **Save**, then **Restart to apply** at the top. Choose **Pair a phone over Wi-Fi**, scan the pairing QR code and confirm the matching check code. |
+| Enable **Developer options → USB debugging**, connect a data cable and accept the phone's authorization prompt. Install on the phone the app you built. | Install on the phone the APK you built. Wi-Fi is off by default: open the settings page (tray icon, or `http://127.0.0.1:8765`), turn on **General → Wi-Fi & Tailscale → Let the phone connect without the USB cable**, click **Save**, then **Restart to apply** at the top. Choose **Pair a phone over Wi-Fi**, scan the pairing QR code and confirm the matching check code. |
 | Wakes and opens the panel on connection; supports app updates over adb. | No adb or developer options needed; tap the update notice on the panel to update the app over Wi-Fi. |
 
-The phone app is not in any app store; it comes only from this repository's releases. It runs on Android 5.0 and
+The phone app is not in any app store; in PhoneDeck you build it yourself from this code. It runs on Android 5.0 and
 newer. An experimental iOS companion (SwiftUI, built from source with Xcode) is documented in
 [ios/PhoneBox](ios/PhoneBox/README.md); it has no releases and does not implement the Android-only panel features.
 
@@ -122,20 +115,7 @@ Swipe, tap the page dots or use the phone's volume keys to move between pages.
 <details>
 <summary><b>Other installation methods</b></summary>
 
-- **Manual download:** unzip the agent for your system from the [release page](https://github.com/ersinkoc/phonebox/releases/latest)
-  and run it. Install the APK on the phone. Checksums and build provenance accompany the release assets.
-- **Scoop (Windows):**
-
-  ```powershell
-  scoop bucket add phonebox https://github.com/ersinkoc/phonebox
-  scoop install main/adb phonebox/phonebox
-  ```
-
-- **Linux packages:** a `.deb` (Debian, Ubuntu) and an `.rpm` (Fedora, openSUSE) for x64 and ARM64, and a `.tar.gz`
-  that keeps the run bit, on every [release](https://github.com/ersinkoc/phonebox/releases/latest); see
-  [Linux packages](docs/GUIDE.md#linux-packages-deb-and-rpm).
 - **From source:** see the [installation guide](docs/SETUP.md#other-ways-to-install) and [development guide](docs/DEVELOPMENT.md).
-- **winget:** manifests are prepared in [packaging/winget](packaging/winget); see the installation guide for details.
 
 </details>
 

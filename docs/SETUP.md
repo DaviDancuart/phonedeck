@@ -8,99 +8,28 @@
 
 ### 1. Install PhoneBox on the computer
 
-**Windows 10/11 x64 or Windows 11 ARM64**: open PowerShell (a normal window, not *Run as administrator*) and paste:
+> **Este é o PhoneDeck, um fork.** Os comandos de instalação do original foram retirados, porque instalam o programa
+> do autor original. Os scripts `setup.ps1` e `setup.sh` deste repositório foram desativados. Para usar o PhoneDeck,
+> compile a sua própria cópia deste código: veja [From source](#other-ways-to-install).
 
-```powershell
-irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex
-```
+The agent installs for your user only, in these folders:
 
-**Linux and macOS**: open a terminal and paste (run it as yourself, not with `sudo`):
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash
-```
-
-Setup installs the [latest release](https://github.com/ersinkoc/phonebox/releases/latest) and anything missing:
-
-1. **Checks the computer**: Windows x64 / ARM64; Linux x64 / ARM64 with glibc; macOS on Apple silicon or Intel.
-2. **Downloads and checks the agent**: the download must match the release's SHA-256 checksums. With the
-   [GitHub CLI](https://cli.github.com) 2.93.0 or later signed in, it also verifies the build provenance (`gh attestation verify`).
-   No .NET to install: the agent is one self-contained program.
-3. **Installs adb if it is missing**, after asking. adb is the USB link to the phone. Setup gets it from winget, Homebrew or
-   your distribution (apt, dnf, pacman, zypper), or from Google's download as a fallback.
-4. **Offers optional helpers** for more widgets. On Linux: `playerctl` for Now Playing, `pactl` for volume and the Control
-   Deck's audio widgets (package `pulseaudio-utils` on Debian, Ubuntu and Fedora, `libpulse` on Arch), `xprintidle`, and `rsvg-convert`
-   for app icons that are only SVG (`librsvg2-bin`; offered whenever it is missing, since ImageMagick's policy may refuse SVG).
-   On macOS: `nowplaying-cli`.
-5. **Installs the agent for your user only**:
-
-   | | Program | Settings (kept on reinstall) |
-   |---|---|---|
-   | Windows | `%LOCALAPPDATA%\PhoneBox\app` | `%APPDATA%\PhoneBox` |
-   | Linux | `~/.local/share/PhoneBox/app` | `~/.config/PhoneBox` |
-   | macOS | `~/Library/Application Support/PhoneBox/app` | `~/Library/Application Support/PhoneBox` |
-
-   It adds a Start Menu shortcut on Windows, and asks whether to start PhoneBox at login: a Startup-folder shortcut
-   on Windows, a systemd user service on Linux, a launchd agent on macOS.
-6. **Puts the app on the phone over USB**, if you want. It shows how to turn on USB debugging and waits for the phone.
-7. **Starts the agent** and opens its settings at <http://127.0.0.1:8765>. When another program has port 8765, setup
-   says which one (on Windows) and offers a free port instead; see [Another port than 8765](#another-port-than-8765).
-
-The agent installs for your user. System package managers may request administrator rights for missing dependencies;
-on Linux, setup asks before using `sudo`. Run it again
-any time to update or repair PhoneBox; settings and pairings are kept. Both scripts skip devices listed under
-**Settings › General › Phone connection › Ignored USB devices**, even when passed an explicit serial. If the
-installer cannot verify the USB policy, it installs the desktop agent and skips the phone app.
-This also applies when an older agent cannot read the policy from an existing configuration. Read [`setup.ps1`](../setup.ps1) or
-[`setup.sh`](../setup.sh) before you run it if you like. With `-DryRun` / `--dry-run` it downloads and checks everything
-and changes nothing.
-
-<details><summary><b>Setup options</b></summary>
-
-| Windows (`setup.ps1`) | Linux / macOS (`setup.sh`) | |
+| | Program | Settings (kept on reinstall) |
 |---|---|---|
-| `-Yes` | `--yes` | Take the default answer to every question (unattended) |
-| `-NoPhone` | `--no-phone` | Do not install the app over USB (for a Wi-Fi-only phone) |
-| `-Serial <id>` | `--serial <id>` | The phone to use when several are connected (`adb devices`) |
-| `-NoAutostart` | `--no-autostart` | Do not start PhoneBox at login |
-| `-NoStart` | `--no-start` | Install only |
-| — | `--no-extras` | Do not offer the optional helpers |
-| `-Version 0.9.8` | `--version 0.9.8` | Install that release instead of the latest |
-| `-Port 8770` | `--port 8770` | Save that port for the settings page and the local API (1024–65535, not one browsers refuse such as 6000) instead of the saved one, 8765 unless changed |
-| `-DryRun` | `--dry-run` | Download and check, change nothing |
-
-To pass options:
-
-```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1))) -NoPhone
-```
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash -s -- --no-phone
-```
-
-</details>
+| Windows | `%LOCALAPPDATA%\PhoneBox\app` | `%APPDATA%\PhoneBox` |
+| Linux | `~/.local/share/PhoneBox/app` | `~/.config/PhoneBox` |
+| macOS | `~/Library/Application Support/PhoneBox/app` | `~/Library/Application Support/PhoneBox` |
 
 <details><summary><b>Before you run it: warnings</b></summary>
 
 - **The Windows agent is not code-signed yet.** [SignPath Foundation](../README.md#code-signing-policy) accepted the project; releases are signed once its release certificate is issued.
   Windows SmartScreen or an antivirus may warn about a new, unsigned program, and some antivirus engines have flagged
-  it ([#69](https://github.com/ersinkoc/phonebox/issues/69)). Setup only installs a file that matches the release
-  checksum. If your antivirus removes `PhoneBoxAgent.exe`, setup says so; restore it from quarantine or report it.
-- **"This script contains malicious content and has been blocked by your antivirus software"**
-  (`ScriptContainedMaliciousContent`) when you paste the `irm … | iex` line: Microsoft Defender scans a script that is
-  run straight from the internet and sometimes flags the setup script's own download-and-check code as suspicious
-  ([#789](https://github.com/ersinkoc/phonebox/issues/789)). Nothing was installed. Use the Windows installer
-  (`PhoneBox-<version>-win-x64-setup.exe`) or the agent zip from the
-  [latest release](https://github.com/ersinkoc/phonebox/releases/latest) instead; both are listed with their SHA-256
-  in `SHA256SUMS-<version>.txt`. These don't install adb, which the USB connection and installing the phone app over
-  the cable need: run `winget install Google.PlatformTools` (the agent finds it), or install the APK from the release
-  and pair the phone over Wi-Fi instead.
+  it ([#69](https://github.com/ersinkoc/phonebox/issues/69)). If your antivirus removes `PhoneBoxAgent.exe`, restore it
+  from quarantine or report it.
 - **Smart App Control** (Windows 11) blocks programs that are neither signed nor known to Microsoft. The agent is
   not code-signed yet (signing through SignPath Foundation waits for its release certificate, [#56](https://github.com/ersinkoc/phonebox/issues/56)),
   so with Smart App Control on, Windows refuses to start it: "An Application Control policy has blocked this file"
-  ([#69](https://github.com/ersinkoc/phonebox/issues/69)). Setup warns you first, still installs it, and explains
-  if Windows blocks it. Please keep Smart App Control on: on older Windows builds it cannot be turned back on without
+  ([#69](https://github.com/ersinkoc/phonebox/issues/69)). Please keep Smart App Control on: on older Windows builds it cannot be turned back on without
   resetting Windows. In evaluation mode it blocks nothing yet. On a work or school computer, an AppLocker or group
   policy can block the agent too; its administrator can allow it.
 - **USB debugging gives a computer you allow control over the phone.** Allow only your own computers. You can
@@ -111,7 +40,7 @@ curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | b
   the [privacy policy](../PRIVACY.md).
 - **Linux USB permissions**: if `adb devices` shows `no permissions`, adb also needs udev rules. Install
   `android-sdk-platform-tools-common` on Debian/Ubuntu or `android-udev` on Arch. Some systems also need the
-  `plugdev` group (`sudo usermod -aG plugdev $USER`, then log out and in). Setup points this out when it happens.
+  `plugdev` group (`sudo usermod -aG plugdev $USER`, then log out and in).
 - **Linux shortcuts that type or press keys** use `xdotool` on X11. On Wayland they use `wtype` (wlroots desktops such
   as Sway and Hyprland) or `ydotool` (KDE Plasma and GNOME: neither offers ordinary programs the virtual keyboard
   protocol `wtype` needs, and `wtype` fails there with "Compositor does not support the virtual keyboard protocol"). PhoneBox uses ydotool 0.1.x (Ubuntu 24.04's `ydotool`
@@ -142,20 +71,13 @@ curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | b
   `--no-menu-bar` (or `PHONEBOX_NO_MENU_BAR=1`) removes it from the app.
 - **Windows USB drivers**: if the phone never appears, Windows may need its USB driver. Google phones use the
   Google USB Driver; other brands have one on their support site.
-- **Scoop users**: setup stops if PhoneBox is installed with Scoop, so two copies don't fight over the same port.
-  Keep using `scoop update phonebox`, or `scoop uninstall phonebox` first and then run setup.
 - **musl Linux** (Alpine) has no release build yet.
 
 </details>
 
 #### Windows on ARM
 
-The first release with a native ARM64 package includes `PhoneBoxAgent-<version>-win-arm64.zip`.
-Run the Windows setup command above to install it, or extract the ZIP and run `PhoneBoxAgent.exe`.
-The setup script selects ARM64 even when PowerShell itself is running under emulation. Windows on ARM requires Windows 11.
-
-For older releases, try the portable `win-x64` ZIP using [Windows 11 x64 emulation](https://learn.microsoft.com/en-us/windows/arm/apps-on-arm-x86-emulation).
-Update a portable copy manually. Wi-Fi pairing below works without Android USB drivers.
+Windows on ARM requires Windows 11. Wi-Fi pairing below works without Android USB drivers.
 
 ### 2. Connect the phone
 
@@ -185,10 +107,10 @@ Update a portable copy manually. Wi-Fi pairing below works without Android USB d
      phone that is on the cable during the first two minutes after the update, so nothing changes for a phone that
      stays plugged in. A phone plugged in later is asked about.
 
-  Setup installs the app, or use *Settings › General › Install the phone app* later. Once the phone is trusted, it
+  Install on the phone the app you built. Once the phone is trusted, it
   wakes up and opens the panel whenever it is plugged in.
-- **Over Wi-Fi only**, with no developer options or adb: install the APK from the
-  [release page](https://github.com/ersinkoc/phonebox/releases/latest) on the phone. Then on the computer turn on
+- **Over Wi-Fi only**, with no developer options or adb: install on the phone the APK you
+  built. Then on the computer turn on
   *Settings › General › Wi-Fi & Tailscale*, click **Pair a phone over Wi-Fi** and scan the QR code (see
   [Wi-Fi & Tailscale](#wi-fi--tailscale)).
 
@@ -214,56 +136,39 @@ address yourself. Spotify's redirect address contains the port, so change it in 
 not affected: over USB the phone keeps its own port 8765, and Wi-Fi has its own port. The port must be between 1024 and
 65535 and not one browsers refuse to open (such as 6000), and **Save** refuses a port another program already holds.
 
-Setup does the same: when another program has the saved port, it offers a free one (with `-Yes` / `--yes` it takes
-it), and `-Port <port>` / `--port <port>` saves the one you choose. Running setup again keeps the saved port. The
-Start-with-Windows shortcut, the systemd service and the launchd agent start PhoneBox without a port: it reads the
+The Start-with-Windows shortcut, the systemd service and the launchd agent start PhoneBox without a port: it reads the
 saved one. When the port is taken and the agent can't start to show its settings, you can also set `"port"` in
 `config.json` in the settings folder (see the table above) and start it again.
 
 ### Other ways to install
 
-- **Manual download**: the [release](https://github.com/ersinkoc/phonebox/releases/latest) has the signed Android
-  APK and agents for Windows x64/ARM64, Linux x64/ARM64 and macOS Apple silicon/Intel, with SHA-256 checksums and build
-  provenance. Unzip the agent and run it. On Linux, take the `.tar.gz` instead: it unpacks with the agent ready to run
-  (`tar -xzf PhoneBoxAgent-<version>-linux-x64.tar.gz`), while the agent from the zip needs `chmod +x PhoneBoxAgent` first.
-  Linux also has a `.deb` and an `.rpm` that your package manager installs and updates (see
-  [Linux packages](GUIDE.md#linux-packages-deb-and-rpm)).
-  It can update itself only from the install folder in the table above. On a Mac,
-  the `.dmg` holds `PhoneBox.app`: drag it to Applications (or `~/Applications`) and open it. It has no window; the settings
-  are at http://127.0.0.1:8765. If you installed with `setup.sh`, that agent is already running and holds the port, so first quit it
-  and run `launchctl unload ~/Library/LaunchAgents/net.oxog.phonebox.agent.plist` (otherwise opening the app only reopens its settings,
-  and the login job starts the old agent again). It is not notarized, so macOS blocks it the first time: open it once, then allow it in *System Settings › Privacy &
-  Security › Open Anyway* (right-click › Open works only up to macOS 14). The Accessibility permission is recorded per
-  app, so allow PhoneBox there once more when you move between this app and an agent started from the zip or `setup.sh`.
-- **Scoop** (Windows), which can then put the app on the phone from *Settings › General › Install the phone app*:
-
-  ```powershell
-  scoop bucket add phonebox https://github.com/ersinkoc/phonebox
-  scoop install main/adb phonebox/phonebox
-  ```
-
-- **Linux in a container on a QNAP NAS**: [QNAP.md](QNAP.md) runs the agent in Container Station, for a panel that
-  stays on without the computer, paired over Wi-Fi.
-- **winget**: a package (`ersinkoc.PhoneBox`) is prepared in [`packaging/winget`](../packaging/winget) for
-  winget-pkgs. Once it is accepted, `winget install ersinkoc.PhoneBox` will install it.
-- **Windows x64 installer**: `PhoneBox-<version>-win-x64-setup.exe` on the release installs for the current user (no
-  administrator), into the folder the agent updates itself in, with a Start Menu shortcut and an optional *Start PhoneBox
-  with Windows*. Uninstall it from *Settings › Apps*; your settings are kept. The agent updates itself from the release,
-  so *Apps & features* keeps showing the version the installer wrote (the one first installed); *Settings › General ›
-  Updates* shows the running one. Run again with nothing ticked to turn *Start with Windows* off (a silent run with no
-  `/TASKS=` or `/MERGETASKS=` leaves it as it is). The installer is not code-signed, and neither is the agent yet (see
-  above), so SmartScreen may ask once: *More info › Run anyway*.
-- **From source** (for development): needs the [.NET 10 SDK](https://dotnet.microsoft.com/download) and `adb`. To build
+- **From source**: needs the [.NET 10 SDK](https://dotnet.microsoft.com/download) and `adb`. To build
   the phone app it also needs **JDK 17** and **Android SDK Platform 35** (for example through Android Studio), with
   `JAVA_HOME` set and `ANDROID_HOME` or `android/local.properties` (`sdk.dir`) pointing at the SDK.
 
+  These commands only build: they don't install or start anything. The agent goes to `../compilado/agente`, the
+  phone app to `android/app/build/outputs/apk/debug/app-debug.apk`.
+
   ```powershell
-  git clone https://github.com/ersinkoc/phonebox; cd phonebox
+  git clone --branch seguranca-inicial https://github.com/DaviDancuart/phonedeck; cd phonedeck
+  dotnet publish agent\PhoneBox.Agent -c Release -f net10.0-windows10.0.19041.0 -o ..\compilado\agente
+  .\android\gradlew.bat -p android assembleDebug
+  ```
+
+  ```sh
+  git clone --branch seguranca-inicial https://github.com/DaviDancuart/phonedeck && cd phonedeck
+  dotnet publish agent/PhoneBox.Agent -c Release -f net10.0 -o ../compilado/agente
+  sh android/gradlew -p android assembleDebug
+  ```
+
+  > **Atenção:** os scripts de instalação abaixo não só compilam. Eles encerram o agente que estiver aberto, instalam e
+  > já executam o programa. Leia o script antes de rodar.
+
+  ```powershell
   .\scripts\install.ps1 -Apk -Autostart   # add -Serial <id> with several devices; -BuildApk always rebuilds the app
   ```
 
   ```sh
-  git clone https://github.com/ersinkoc/phonebox && cd phonebox
   ./scripts/install.sh --apk --autostart  # systemd user service (Linux) or launchd agent (macOS)
   ```
 
@@ -284,12 +189,14 @@ itself once the agent runs again.
 
 ### Uninstall
 
+From the folder of your copy of the code:
+
 ```powershell
-& ([scriptblock]::Create((irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/scripts/uninstall.ps1))) # add -Purge -Apk
+.\scripts\uninstall.ps1   # add -Purge -Apk
 ```
 
 ```sh
-curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/scripts/uninstall.sh | bash -s --   # add --purge --apk
+./scripts/uninstall.sh    # add --purge --apk
 ```
 
 Without options it removes the program and the start-at-login entry and keeps the settings. `-Purge` / `--purge` also

@@ -34,8 +34,7 @@
 Estatísticas do PC, sessões de programação com IA, música e controles por toque via USB ou Wi-Fi.</p>
 
 <p align="center">
-  <a href="https://ersinkoc.github.io/phonebox/"><b>Experimente a demonstração ao vivo</b></a> ·
-  <a href="https://github.com/ersinkoc/phonebox/releases/latest"><b>Baixar</b></a>
+  <a href="https://ersinkoc.github.io/phonebox/"><b>Experimente a demonstração ao vivo</b></a>
 </p>
 
 <p align="center"><img src="hero-0.6.png" width="900" alt="PhoneBox mostrando as páginas de automação, home e planner em três telefones Android"></p>
@@ -53,30 +52,20 @@ Estatísticas do PC, sessões de programação com IA, música e controles por t
 
 ## Quick start
 
-Use um telefone Android 5.0 ou posterior (recomenda-se o Android 6 ou posterior) e um computador com suporte.O agente inclui o tempo de execução do .NET.
+Use um telefone Android 5.0 ou posterior (recomenda-se o Android 6 ou posterior) e um computador com suporte. Para compilar, é preciso o SDK do .NET 10.
 
 ### 1. Instalar o agente de desktop
 
-No Windows 10/11 x64, execute o comando abaixo no PowerShell.
-
-```powershell
-irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex
-```
-
-No Linux ou macOS, execute o comando abaixo com seu usuário normal.
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash
-```
-
-O instalador verifica a soma de verificação da versão e abre a página de configurações. Ele também pode instalar o aplicativo do celular via USB. Execute-o novamente para atualizar ou reparar a instalação, mantendo configurações e pareamentos.
+> **Este é o PhoneDeck, um fork.** Os comandos de instalação do original foram retirados, porque instalam o programa
+> do autor original. Os scripts `setup.ps1` e `setup.sh` deste repositório foram desativados. Para usar o PhoneDeck,
+> [compile a sua própria cópia deste código](SETUP.md#other-ways-to-install).
 
 ### 2. Conecte o telefone
 
 Abra a página de configurações na bandeja Windows ou visite o endereço abaixo. <http://127.0.0.1:8765>
 
-- USB. Ative a depuração USB no celular, conecte um cabo de dados e autorize o computador. Use o instalador ou o botão de instalação do aplicativo no editor de configurações.
-- Wi-Fi. Instale o APK da versão mais recente. Ative o Wi-Fi nas configurações do agente, salve e reinicie. Selecione o pareamento via Wi-Fi, leia o código QR e confirme que o mesmo código aparece nos dois dispositivos.
+- USB. Ative a depuração USB no celular, conecte um cabo de dados e autorize o computador. Instale no celular o app que você compilou.
+- Wi-Fi. Instale no celular o APK que você compilou. Ative o Wi-Fi nas configurações do agente, salve e reinicie. Selecione o pareamento via Wi-Fi, leia o código QR e confirme que o mesmo código aparece nos dois dispositivos.
 
 ## Privacidade e segurança
 

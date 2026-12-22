@@ -5,6 +5,9 @@
 Run the Linux agent in QNAP Container Station, so a phone or tablet on the desk stays connected over Wi-Fi without
 a computer left on. The phone can be paired with the NAS and with your computer, and switch between them.
 
+> **Este é o PhoneDeck, um fork. Este guia não funciona nele.** O arquivo de instalação do guia original foi retirado,
+> porque baixava e instalava o programa do autor original dentro do contêiner.
+
 ## What works on a NAS
 
 The agent is the Linux one (see [What works where](SETUP.md#what-works-where)), seen from inside a container:
@@ -20,7 +23,7 @@ The agent is the Linux one (see [What works where](SETUP.md#what-works-where)), 
 
 - A QNAP NAS with Container Station on an x64 or ARM64 CPU. The Linux builds need glibc, so the container is Debian,
   not Alpine.
-- The PhoneBox app on the phone, installed from the [release page](https://github.com/ersinkoc/phonebox/releases/latest).
+- The app you built, installed on the phone.
 - The phone and the NAS on the same network, or both on [Tailscale](https://tailscale.com).
 - SSH on the NAS (**Control Panel › Network & File Services › Telnet / SSH**) with TCP port forwarding allowed, and an
   account that may log in over SSH (an administrator on QTS 5.2): the settings page is reached only through an SSH
@@ -28,57 +31,7 @@ The agent is the Linux one (see [What works where](SETUP.md#what-works-where)), 
 
 ## 1. Create the application
 
-In Container Station open **Applications › Create**, name it `phonebox`, paste the file below and click **Create**.
-
-```yaml
-services:
-  phonebox:
-    # The Linux agent needs glibc: Debian, not Alpine
-    image: debian:bookworm-slim
-    container_name: phonebox
-    # The Wi-Fi port 8766 is the NAS's own and the pairing QR code holds the NAS's LAN address.
-    # The settings page stays on the NAS's 127.0.0.1:8765; reach it with an SSH tunnel, never a proxy.
-    network_mode: host
-    restart: unless-stopped
-    volumes:
-      # The parent folder, not .../app: setup.sh renames app to app.old while it installs
-      - /share/Container/phonebox/share:/home/phonebox/.local/share/PhoneBox
-      - /share/Container/phonebox/config:/home/phonebox/.config/PhoneBox
-      # Docker widget only. Gives the agent root-equivalent access to the NAS: read docs/QNAP.md first
-      # - /var/run/docker.sock:/var/run/docker.sock
-    command:
-      - /bin/bash
-      - -lc
-      - |
-        set -e
-        if ! command -v curl >/dev/null || ! command -v unzip >/dev/null; then
-          export DEBIAN_FRONTEND=noninteractive
-          apt-get update
-          apt-get install -y --no-install-recommends curl ca-certificates unzip
-        fi
-        # setup.sh refuses to run as root, so setup and the agent run as the user phonebox
-        id -u phonebox >/dev/null 2>&1 || useradd -m -s /bin/bash phonebox
-        mkdir -p /home/phonebox/.local/share/PhoneBox /home/phonebox/.config/PhoneBox
-        chown -R phonebox:phonebox /home/phonebox
-        BIN=/home/phonebox/.local/share/PhoneBox/app/PhoneBoxAgent
-        if [ ! -x "$$BIN" ]; then
-          su - phonebox -c 'curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash -s -- --yes --no-phone --no-autostart --no-extras --no-start'
-        fi
-        if [ ! -x "$$BIN" ]; then
-          echo "PhoneBoxAgent was not installed in /home/phonebox/.local/share/PhoneBox/app; see the setup output above." >&2
-          exit 1
-        fi
-        exec su - phonebox -c "exec $$BIN"
-```
-
-The first start takes a minute or two: the container installs `curl`, `ca-certificates` and `unzip`, then runs
-[`setup.sh`](../setup.sh), the same installer as in [Quick start](SETUP.md#quick-start), which downloads the latest
-release and checks it against the release's SHA-256 checksums. Add `--version 0.9.32` to its options to install a
-given release instead. Settings and pairings are kept in `/share/Container/phonebox/config`, the agent and its log
-(`agent.log`) in `/share/Container/phonebox/share`.
-
-**Restart to apply** and the agent's own updates end the agent; `restart: unless-stopped` then starts the container
-again, which starts the agent. That takes a few seconds.
+Retirado no PhoneDeck (veja o aviso no começo). Os passos abaixo ficaram só como referência.
 
 ## 2. Open the settings
 
