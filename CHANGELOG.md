@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- **Device batteries: Razer BlackShark V3** (Windows): the headset's battery and charging state are read through its 2.4 GHz receiver, also while Razer Synapse runs, at most every five minutes. Its USB cable connection is not read.
 - **Computer battery on macOS and Linux** ([#1885](https://github.com/ersinkoc/phonebox/issues/1885), [#2073](https://github.com/ersinkoc/phonebox/pull/2073), thanks @mehmetnadir): the charge, *Charging* / *Plugged in* / *On battery* and the time left now work in a Metric tile, Gauge or Chart on every computer, not only on Windows.
 - **Fullscreen video in web page widgets** ([#1930](https://github.com/ersinkoc/phonebox/issues/1930), [#2077](https://github.com/ersinkoc/phonebox/pull/2077), thanks @Sawaid-hub): on Android, an embedded player's fullscreen button works; Back returns to the same page, and changing pages leaves fullscreen and stops that player.
 - **Translations reach the phones** ([#1864](https://github.com/ersinkoc/phonebox/issues/1864), [#2070](https://github.com/ersinkoc/phonebox/pull/2070), [#2083](https://github.com/ersinkoc/phonebox/pull/2083), thanks @vualdirr1): the corrections saved in Settings › System › Translations now show on the phones and in the browser panel. Texts that can be read two ways get a short context note, exports your corrections, and `tools/merge-translations.js` turns that export into a pull request.
