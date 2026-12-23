@@ -333,6 +333,50 @@ public class BatteryTests
         Assert.Null(BatteryMonitor.ParseRazerBarracudaReply(reply, BatteryMonitor.RazerPaCmdCharging));
     }
 
+    [Fact]
+    public void RazerV3Protocol_BuildsReadQueriesAndParsesPublishedReplies()
+    {
+        var battery = BatteryMonitor.BuildRazerV3QueryFrame(BatteryMonitor.RazerPaCmdBattery);
+        var charging = BatteryMonitor.BuildRazerV3QueryFrame(BatteryMonitor.RazerPaCmdCharging);
+        Assert.Equal(Report("020060000000040000 8021", crc: 0xC7), battery);
+        Assert.Equal(Report("020060000000040000 802A", crc: 0xCC), charging);
+
+        // Replies from the Synapse captures in HeyOkay/HaloBattery #292 (97 %, not charging) and #367 (88 %).
+        Assert.Equal((byte)97, BatteryMonitor.ParseRazerV3Reply(Report("020260000000050000 8021010161"), 0x21));
+        Assert.Equal((byte)88, BatteryMonitor.ParseRazerV3Reply(Report("020260000000050000 8021010158"), 0x21));
+        Assert.Equal((byte)0, BatteryMonitor.ParseRazerV3Reply(Report("020260000000050000 802A010100"), 0x2A));
+        Assert.Null(BatteryMonitor.ParseRazerV3Reply(Report("020260000000050000 802A0104FF"), 0x2A)); // wake reply
+        Assert.Null(BatteryMonitor.ParseRazerV3Reply(Report("020260000000060000 0020020201"), 0x21)); // link-up push
+
+        static byte[] Report(string head, byte crc = 0)
+        {
+            var report = new byte[BatteryMonitor.RazerPaReportLength];
+            Convert.FromHexString(head.Replace(" ", "")).CopyTo(report, 0);
+            if (crc != 0) report[62] = crc;
+            return report;
+        }
+    }
+
+    [Theory]
+    [InlineData(97, 0, 97, false)]
+    [InlineData(40, 1, 40, true)]
+    [InlineData(40, 0xFF, 40, null)]
+    [InlineData(0xFF, 0, null, null)]
+    [InlineData(0, 0, null, null)]
+    public void QueryRazerV3_ShowsOnlyWhatTheHeadsetSays(int battery, int flag, int? level, bool? charging)
+    {
+        var asked = new List<byte>();
+        var reading = BatteryMonitor.QueryRazerV3(cmd =>
+        {
+            asked.Add(cmd);
+            return (byte)(cmd == BatteryMonitor.RazerPaCmdBattery ? battery : flag);
+        });
+
+        Assert.Equal(level, reading?.Level);
+        Assert.Equal(charging, reading?.Charging);
+        Assert.Equal(level is null ? new byte[] { 0x21 } : [0x21, 0x2A], asked);
+    }
+
     [Theory]
     [InlineData(0x00AB, "mouse")]
     [InlineData(0x00C1, "mouse")]
