@@ -35,7 +35,8 @@ public sealed partial class BatteryMonitor
     private static readonly HashSet<int> RazerPaPids = [0x0555, RazerBarracudaPid];
     private static readonly ConcurrentDictionary<int, byte> PreferredRazerTxByPid = new();
 
-    internal static IEnumerable<int> RazerFeaturePids => RazerDevices.Keys.Where(pid => !RazerPaPids.Contains(pid));
+    internal static IEnumerable<int> RazerFeaturePids
+        => RazerDevices.Keys.Where(pid => !RazerPaPids.Contains(pid) && pid != RazerBlackSharkV3Pid);
 
     private static readonly Dictionary<int, (string Name, string Kind)> RazerDevices = new()
     {
@@ -104,6 +105,8 @@ public sealed partial class BatteryMonitor
         // Headsets (PA protocol)
         [RazerBarracudaPid] = ("Razer Barracuda Pro (2.4 GHz)", "headphones"),
         [0x0555] = ("Razer BlackShark V2 Pro", "headphones"),
+        // Headset with its own protocol (BatteryMonitor.RazerV3.cs)
+        [RazerBlackSharkV3Pid] = ("Razer BlackShark V3", "headphones"),
     };
 
     /// <summary>Builds a 91-byte HID Feature report querying a Razer power property (0x07 / 0x80 or 0x84).</summary>
@@ -239,7 +242,7 @@ public sealed partial class BatteryMonitor
         long? deadlineMs = null,
         Func<long>? clock = null)
     {
-        if (!RazerDevices.ContainsKey(pid) || RazerPaPids.Contains(pid))
+        if (!RazerDevices.ContainsKey(pid) || RazerPaPids.Contains(pid) || pid == RazerBlackSharkV3Pid)
             return (null, null, null);
 
         var now = clock ?? (() => Environment.TickCount64);
@@ -376,6 +379,13 @@ public sealed partial class BatteryMonitor
                                 if (pid == RazerBarracudaPid || !synapseRunning.Value)
                                     dev = ReadRazerPaDevice(path, handle, pid, deadline);
                             }
+                        }
+                        else if (pid == RazerBlackSharkV3Pid)
+                        {
+                            if (caps.UsagePage == 0xFF14
+                                && caps.InputReportByteLength == RazerPaReportLength
+                                && caps.OutputReportByteLength == RazerPaReportLength)
+                                dev = ReadRazerV3Device(path, physicalId, deadline, ref lastError);
                         }
                         else if (caps.FeatureReportByteLength == RazerReportLength)
                         {
